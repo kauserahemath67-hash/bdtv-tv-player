@@ -2878,13 +2878,18 @@
   },
   {
     "name": "iFilm Arabic",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX-pr3EzHG3WxWkr8BsO4eIxRwu1h3KXuH1ebbs9BlrXa65Ev0Ps1DOnc&s=10",
     "category": "Movies",
     "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-144",
-    "order": 210
+    "order": 210,
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
   },
   {
     "name": "iFilm English",
