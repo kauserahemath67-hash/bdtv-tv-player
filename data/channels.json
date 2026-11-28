@@ -3853,10 +3853,10 @@
     "id": "ch-1794166482825-256",
     "order": 294,
     "manual_override": false,
-    "use_proxy": true,
+    "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://103.151.60.162:2122/play/bbei/webabr.m3u8?device=web-l86rzfyp&token=w.1795934243.hzDxIwcoAXSa3a3n1zgwI9"
   },
   {
     "name": "Zee Cafe",
