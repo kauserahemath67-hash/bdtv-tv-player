@@ -105,11 +105,11 @@
     "backup_url": "http://103.114.11.37:8081/Sony-sports-2/index.m3u8?token=sbox"
   },
   {
-    "id": "ch-1795537416536",
-    "name": "Sony Sports 3",
+    "id": "ch-1795888596533",
+    "name": "T Sports 3",
     "category": "Sports",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
     "is_pinned": true,
     "order": 8,
     "status": "ONLINE",
@@ -120,11 +120,11 @@
     "proxy_user_agent": null
   },
   {
-    "id": "ch-1795888596533",
-    "name": "T Sports 3",
+    "id": "ch-1795537416536",
+    "name": "Sony Sports 3",
     "category": "Sports",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8",
     "is_pinned": true,
     "order": 9,
     "status": "ONLINE",
