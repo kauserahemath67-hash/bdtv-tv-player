@@ -57,7 +57,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8"
   },
   {
     "name": "Willow Sports",
@@ -326,7 +326,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/16.m3u8"
   },
   {
     "id": "ch-1794743404567",
@@ -356,7 +356,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/48.m3u8"
   },
   {
     "name": "Matribhumi Tv",
@@ -489,7 +489,7 @@
     "order": 33,
     "manual_override": false,
     "use_proxy": false,
-    "backup_url": null,
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/37.m3u8",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -504,7 +504,7 @@
     "order": 34,
     "manual_override": false,
     "use_proxy": false,
-    "backup_url": null,
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/42.m3u8",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -534,7 +534,7 @@
     "order": 36,
     "manual_override": false,
     "use_proxy": false,
-    "backup_url": null,
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/41.m3u8",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -564,7 +564,7 @@
     "order": 38,
     "manual_override": false,
     "use_proxy": true,
-    "backup_url": null,
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/45.m3u8",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -611,7 +611,7 @@
     "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/40.m3u8"
   },
   {
     "name": "Star News",
@@ -743,7 +743,7 @@
     "order": 50,
     "manual_override": false,
     "use_proxy": false,
-    "backup_url": null,
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/58.m3u8",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -788,7 +788,7 @@
     "order": 53,
     "manual_override": false,
     "use_proxy": false,
-    "backup_url": null,
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/59.m3u8",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -820,7 +820,7 @@
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/62.m3u8"
   },
   {
     "name": "Enterr10",
@@ -955,7 +955,7 @@
     "use_proxy": true,
     "proxy_referer": "https://app24.jagobd.com.bd/",
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/46.m3u8"
   },
   {
     "name": "Ananda Tv",
@@ -1073,7 +1073,7 @@
     "order": 72,
     "manual_override": false,
     "use_proxy": false,
-    "backup_url": null,
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/44.m3u8",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -1615,7 +1615,7 @@
     "use_proxy": true,
     "proxy_referer": "https://byphdgllyk.gpcdn.net/",
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/47.m3u8"
   },
   {
     "name": "SRK TV",
@@ -1660,7 +1660,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/55.m3u8"
   },
   {
     "name": "Pogo",
@@ -1673,7 +1673,7 @@
     "order": 112,
     "manual_override": false,
     "use_proxy": true,
-    "backup_url": null,
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -2068,7 +2068,7 @@
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/52.m3u8"
   },
   {
     "name": "Animal Planet HD",
@@ -3902,5 +3902,365 @@
     "backup_url": null,
     "proxy_referer": null,
     "proxy_user_agent": null
+  },
+  {
+    "name": "beIN Sports 1 HD",
+    "logo": "https://i.postimg.cc/rFLZ8Nvc/BEIN-SPORTS-1.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/30.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-100",
+    "order": 298,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "beIN Sports 2 HD",
+    "logo": "https://i.postimg.cc/PqcK0Wm9/BEIN-SPORTS-2.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/31.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-101",
+    "order": 299,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "beIN Sports 3 HD",
+    "logo": "https://i.postimg.cc/ZnPc9X15/BEIN-SPORTS-3.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/32.m3u8",
+    "status": "OFFLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-102",
+    "order": 300,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "beIN Sports Arabic HD",
+    "logo": "https://i.postimg.cc/QCqQN1TJ/BEIN-SPORTS-ARABIC.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/33.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-103",
+    "order": 301,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "beIN Sports Extra HD",
+    "logo": "https://i.postimg.cc/NF23WG2g/Be-IN-Sports-XTRA.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/34.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-104",
+    "order": 302,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Sky Sports Cricket",
+    "logo": "https://i.postimg.cc/SRvBV9nN/SKY-SPORTS-CRICKET.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/25.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-105",
+    "order": 303,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "TNT Sports 2 HD",
+    "logo": "https://i.postimg.cc/tghtvK48/TNT-Sports-2.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/28.m3u8",
+    "status": "OFFLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-106",
+    "order": 304,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "TNT Sports 3 HD",
+    "logo": "https://i.postimg.cc/Wp9my6s3/TNT-Sports-3.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/29.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-107",
+    "order": 305,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Star Sports Select 1 HD",
+    "logo": "https://i.postimg.cc/85sw40LV/Star-Sports-Select-1.jpg",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-108",
+    "order": 306,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Star Sports Select 2 HD",
+    "logo": "https://i.postimg.cc/2jsTdTyR/Star-Sports-Select-2.jpg",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-109",
+    "order": 307,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Star Sports 3",
+    "logo": "https://i.postimg.cc/mrLmzDDk/Star-Sports-3.jpg",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/9.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-110",
+    "order": 308,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Fox Cricket",
+    "logo": "https://i.postimg.cc/XvktmmZY/fox-cricket.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-111",
+    "order": 309,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Cricbuzz",
+    "logo": "https://i.postimg.cc/VvdTSNKN/CRICBUZZ.webp",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-112",
+    "order": 310,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Unite8 Sports 1 HD",
+    "logo": "https://i.postimg.cc/nhVXfN2N/Unite8-Sports-1.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/35.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-113",
+    "order": 311,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Ten Sports HD",
+    "logo": "https://i.postimg.cc/DZzpDZk4/Ten-Sports.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/18.m3u8",
+    "status": "OFFLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-114",
+    "order": 312,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Willow 2",
+    "logo": "https://i.postimg.cc/CKpVWbmd/WILLOW-SPORTS.png",
+    "category": "Sports",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8",
+    "status": "OFFLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-115",
+    "order": 313,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Star Plus",
+    "logo": "https://i.postimg.cc/B64ymc43/Star-Plus.jpg",
+    "category": "Entertainment",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/53.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-116",
+    "order": 314,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Star Movies HD",
+    "logo": "https://i.postimg.cc/SQZ5GM52/Star-Movies.jpg",
+    "category": "Movies",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/54.m3u8",
+    "status": "OFFLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-117",
+    "order": 315,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Zee Bangla Sonar",
+    "logo": "https://i.postimg.cc/qMBpXCY8/channels4-profile.jpg",
+    "category": "Entertainment",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/66.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-118",
+    "order": 316,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Jalsha Movies HD",
+    "logo": "https://i.postimg.cc/Y2ytDB7c/Jalsha-Movies.jpg",
+    "category": "Entertainment",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/65.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-119",
+    "order": 317,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Enter 10 Bangla",
+    "logo": "https://i.postimg.cc/CLc3cGpJ/ENTER-10-BANGLA.jpg",
+    "category": "Entertainment",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/61.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-120",
+    "order": 318,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Discovery Bangla",
+    "logo": "https://i.postimg.cc/bJbPMs9m/Discovery.png",
+    "category": "Entertainment",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-121",
+    "order": 319,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Sony Yay",
+    "logo": "https://i.postimg.cc/prj6qbB9/SONY-YAY.jpg",
+    "category": "International",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-122",
+    "order": 320,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "Nick Bangla",
+    "logo": "https://i.postimg.cc/9XvQFHny/Nick-Bangla.jpg",
+    "category": "International",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-123",
+    "order": 321,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
   }
 ]
