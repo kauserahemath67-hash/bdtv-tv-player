@@ -120,6 +120,21 @@
     "proxy_user_agent": null
   },
   {
+    "id": "ch-1795888596533",
+    "name": "T Sports 3",
+    "category": "Sports",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
+    "is_pinned": true,
+    "order": 9,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
     "name": "Sony Sports 5",
     "logo": "https://assets-prod.services.toffeelive.com/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png",
     "category": "Sports",
@@ -127,27 +142,12 @@
     "status": "ONLINE",
     "is_pinned": true,
     "id": "ch-1794166482825-6",
-    "order": 9,
+    "order": 10,
     "manual_override": true,
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8?edge-cache-token=Expires=1795530623~Starts=1795527023~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=NQsU72Vf8ihFAoMeb3DONQjmIIEQMn2cFw6GKgrxy-PjAqTwjDX_gRBUc1x8bYWoc4FXF5ni_v_vnlNN2EofDQ"
-  },
-  {
-    "id": "ch-1795888596533",
-    "name": "T Sports 3",
-    "category": "Sports",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
-    "is_pinned": true,
-    "order": 10,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
   },
   {
     "name": "PTV Sports",
