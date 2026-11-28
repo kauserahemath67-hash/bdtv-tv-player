@@ -1627,7 +1627,7 @@
     "id": "ch-1794166482825-56",
     "order": 109,
     "manual_override": false,
-    "use_proxy": true,
+    "use_proxy": false,
     "proxy_referer": "https://srktv.net/",
     "proxy_user_agent": null,
     "backup_url": "https://srktv.net/srktvhls/cdnlive_srktv.m3u8"
