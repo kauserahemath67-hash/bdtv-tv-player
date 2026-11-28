@@ -589,7 +589,7 @@
     "category": "Sports",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
     "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8",
-    "is_pinned": false,
+    "is_pinned": true,
     "order": 40,
     "status": "ONLINE",
     "manual_override": false,
