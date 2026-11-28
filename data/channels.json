@@ -3298,13 +3298,18 @@
   },
   {
     "name": "NOST",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NOST-1080x1080.jpg/250px-NOST-1080x1080.jpg",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Sxg0BRVuycg2hRwOAE4Pmug1Iyi5p4PRKSd-_RdMjstenZeZdr0Ts1ji&s=10",
     "category": "Movies",
     "url": "https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-184",
-    "order": 247
+    "order": 247,
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
   },
   {
     "name": "Nostalgia TV",
