@@ -857,7 +857,7 @@
     "name": "NTV",
     "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560841094.png",
     "category": "News",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/43.m3u8",
+    "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-55",
@@ -866,7 +866,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8"
+    "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/43.m3u8"
   },
   {
     "name": "Channel 24 HD",
