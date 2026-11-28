@@ -494,8 +494,8 @@
     "backup_url": ""
   },
   {
-    "name": "https://upload.wikimedia.org/wikipedia/en/f/f4/Fox_Cricket_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-    "logo": "https://i.postimg.cc/XvktmmZY/fox-cricket.png",
+    "name": "Fox Cricket",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f4/Fox_Cricket_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
     "category": "Sports",
     "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8",
     "status": "ONLINE",
