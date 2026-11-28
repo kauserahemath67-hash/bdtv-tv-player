@@ -4367,5 +4367,20 @@
     "backup_url": "http://103.151.60.162:2122/play/bxyc/webabr.m3u8?device=web-l86rzfyp&token=w.1795935083.0s5WMTg_WL1nLMzzq9FCE0",
     "proxy_referer": null,
     "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1795892278287",
+    "name": "Movies Now HD",
+    "category": "Movies",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/63c6e6919e9ed0aa7a6fc1a3cffd5243.png",
+    "url": "http://103.151.60.162:2122/play/b3yb/web.m3u8?device=web-l86rzfyp&token=w.1795935413.vilDHZD8BRbMEiZHT14O4I",
+    "is_pinned": false,
+    "order": 329,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": "http://103.151.60.162:2122/play/b3yb/webabr.m3u8?device=web-l86rzfyp&token=w.1795935413.vilDHZD8BRbMEiZHT14O4I",
+    "proxy_referer": null,
+    "proxy_user_agent": null
   }
 ]
