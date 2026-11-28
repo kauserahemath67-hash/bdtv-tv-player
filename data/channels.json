@@ -4087,16 +4087,16 @@
     "name": "SONIC",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONIC/images/LOGO_HD/image.png",
     "category": "International",
-    "url": "https://alixbd.com/proxy/proxy.php?id=d82a5a6c181f6314389650092db15b7361ae",
+    "url": "http://103.151.60.162:2122/play/bqpd/web.m3u8?device=web-l86rzfyp&token=w.1795935203.wEYD8b4jfx_NqSS7fWLR1I",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-318",
     "order": 310,
-    "manual_override": true,
+    "manual_override": false,
     "use_proxy": false,
     "proxy_referer": "https://iptvcable.netlify.app/",
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://103.151.60.162:2122/play/bqpd/webabr.m3u8?device=web-l86rzfyp&token=w.1795935203.wEYD8b4jfx_NqSS7fWLR1I"
   },
   {
     "name": "CCTV-8",
