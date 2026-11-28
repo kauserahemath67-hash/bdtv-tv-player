@@ -1933,441 +1933,6 @@
     "backup_url": ""
   },
   {
-    "name": "KidsFlix",
-    "logo": "https://i.imgur.com/4Pn0ADQ.png",
-    "category": "International",
-    "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-81",
-    "order": 130,
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1794678538676",
-    "name": "24/7 Anime",
-    "category": "International",
-    "logo": "https://d2y2efdi5wgkcl.cloudfront.net/fit-in/1600x900/media-io/2025/5/8/anime_24_7_thumbnail.db105fd9.png",
-    "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
-    "is_pinned": false,
-    "order": 131,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1794495123851",
-    "name": "ADN TV+",
-    "category": "International",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKrUszVDsrzu0vFKPRGHwZXKSfY-UEZFpv0sbUdb2ordxzWSZV8yTpH1L5&s=10",
-    "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8",
-    "is_pinned": false,
-    "order": 132,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "name": "Animal Planet",
-    "logo": "https://logos-world.net/wp-content/uploads/2023/04/Animal-Planet-Logo.png",
-    "category": "International",
-    "url": "http://103.151.60.162:2122/play/bjc1/web.m3u8?device=web-l86rzfyp&token=w.1795936673.IpYPcA0f5VZ8DFSv76w23M",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-79",
-    "order": 133,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": "http://103.151.60.162:2122/play/bjc1/webabr.m3u8?device=web-l86rzfyp&token=w.1795936673.IpYPcA0f5VZ8DFSv76w23M"
-  },
-  {
-    "name": "Anime x HIDIVE",
-    "logo": "https://i.imgur.com/v0BlxCa.png",
-    "category": "International",
-    "url": "https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-317",
-    "order": 134,
-    "manual_override": false,
-    "use_proxy": true,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": null
-  },
-  {
-    "name": "Cartoon Network HD +",
-    "logo": "https://assets-prod.services.toffeelive.com/1y6e-JQBv9knK3AHNDWb/posters/ee9ba01b-1bcf-436b-b273-7b857f0810fb.webp",
-    "category": "International",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/57.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-285",
-    "order": 135,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": "https://alixbd.com/playlistconfig/",
-    "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8?edge-cache-token=Expires=1795530623~Starts=1795527023~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=NQsU72Vf8ihFAoMeb3DONQjmIIEQMn2cFw6GKgrxy-PjAqTwjDX_gRBUc1x8bYWoc4FXF5ni_v_vnlNN2EofDQ"
-  },
-  {
-    "name": "CCTV-8",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBO8UqIs3A2Qx9wEU-jnSP4kx5MjvZOfk3ICZjHjOlng&s=10",
-    "category": "International",
-    "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-320",
-    "order": 136,
-    "manual_override": true,
-    "use_proxy": true,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": null
-  },
-  {
-    "name": "Deepto TV HD",
-    "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png",
-    "category": "International",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/47.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-53",
-    "order": 137,
-    "manual_override": true,
-    "use_proxy": false,
-    "proxy_referer": "https://byphdgllyk.gpcdn.net/",
-    "proxy_user_agent": null,
-    "backup_url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8"
-  },
-  {
-    "name": "Discovery Kids",
-    "logo": "https://assets-prod.services.toffeelive.com/1i6e-JQBv9knK3AHHTXR/posters/325887a7-84ea-4cf9-a6fd-6111ddc25671.webp",
-    "category": "International",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1795530623~Starts=1795527023~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=NQsU72Vf8ihFAoMeb3DONQjmIIEQMn2cFw6GKgrxy-PjAqTwjDX_gRBUc1x8bYWoc4FXF5ni_v_vnlNN2EofDQ",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-287",
-    "order": 138,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": null
-  },
-  {
-    "name": "Dorama",
-    "logo": "https://i.imgur.com/ZH5LuXU.png",
-    "category": "International",
-    "url": "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-121",
-    "order": 139,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": null
-  },
-  {
-    "name": "Duronto Tv",
-    "logo": "https://mir-s3-cdn-cf.behance.net/projects/202/085a3357868699.Y3JvcCw3MTksNTYzLDMyMSw4Mw.jpg",
-    "category": "International",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/55.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-70",
-    "order": 140,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": "https://livetv.shamon-cable.net:8443/Duronto/index.m3u8"
-  },
-  {
-    "id": "ch-1794678757128",
-    "name": "ETV Bal Bharat HD ⭐",
-    "category": "International",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ24rWIj_3ou1es5Wop3AN4vWSbO874UXSVSwonYIZ3kw&s=10",
-    "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/355286.ts",
-    "is_pinned": false,
-    "order": 141,
-    "status": "ONLINE",
-    "manual_override": true,
-    "use_proxy": false,
-    "backup_url": "http://1204786.2734260009.growthtry.com/live/YqXTywueEV/damp2purchase/355286.ts",
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1794677749742",
-    "name": "FilmRise Anime",
-    "category": "International",
-    "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fcff7361f-e0ba-4aeb-9251-9530f4eb1d80%2FFilmRise_Anime_1500x1000_Light_Logo.png",
-    "url": "https://dvu7aia8rjlfm.cloudfront.net/master.m3u8",
-    "is_pinned": false,
-    "order": 142,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1794415100549",
-    "name": "Hi-YAH!",
-    "category": "International",
-    "logo": "https://dr56wvhu2c8zo.cloudfront.net/hi-yahtv/assets/4f35a43c-50ed-4ba3-a1ac-41af0f16b7fb.png",
-    "url": "https://linear-59.frequency.stream/dist/xumo/59/hls/master/playlist_1024x576.m3u8",
-    "is_pinned": false,
-    "order": 143,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1794508233927",
-    "name": "Naruto Shippuden",
-    "category": "International",
-    "logo": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png",
-    "url": "https://jmp2.uk/plu-64c92f965580090008084968.m3u8",
-    "is_pinned": false,
-    "order": 144,
-    "status": "ONLINE",
-    "manual_override": true,
-    "use_proxy": true,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1795891341782",
-    "name": "Nat Geo Wild HD",
-    "category": "International",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYw75ZuRza12CI5FoGk85ys0mW9sIwLjamSSe_RmL5RlXtzwi48kql7jmF&s=10",
-    "url": "http://103.151.60.162:2122/play/bmoe/web.m3u8?device=web-l86rzfyp&token=w.1795934513.c71GZMYZNB15Zc_ioSM1l5",
-    "is_pinned": false,
-    "order": 145,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1795891953906",
-    "name": "Nick",
-    "category": "International",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdDfsaMt1uDDm-vRs8JfIpU0xXkICg3fkRaT2s58r10spNcNZMxFb0GPRX&s=10",
-    "url": "http://103.151.60.162:2122/play/bxyc/web.m3u8?device=web-l86rzfyp&token=w.1795935083.0s5WMTg_WL1nLMzzq9FCE0",
-    "is_pinned": false,
-    "order": 146,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": "http://103.151.60.162:2122/play/bxyc/webabr.m3u8?device=web-l86rzfyp&token=w.1795935083.0s5WMTg_WL1nLMzzq9FCE0",
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "name": "Nick Bangla",
-    "logo": "https://i.postimg.cc/9XvQFHny/Nick-Bangla.jpg",
-    "category": "International",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1795884850445-123",
-    "order": 147,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": ""
-  },
-  {
-    "id": "ch-1795891725078",
-    "name": "Nickelodeon",
-    "category": "International",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZckwHaaEUk_NT1zBLyYOgJSipQyZi_SE9t6YTJmCyqwbSUdC9e7bU_26T&s=10",
-    "url": "http://103.151.60.162:2122/play/buon/web.m3u8?device=web-l86rzfyp&token=w.1795934904.tWGux1mICPQ_O9J_qZKd7L",
-    "is_pinned": false,
-    "order": 148,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": "http://103.151.60.162:2122/play/buon/webabr.m3u8?device=web-l86rzfyp&token=w.1795934904.tWGux1mICPQ_O9J_qZKd7L",
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1794415058701",
-    "name": "NonStop Kung Fu",
-    "category": "International",
-    "logo": "https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png",
-    "url": "https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8",
-    "is_pinned": false,
-    "order": 149,
-    "status": "ONLINE",
-    "manual_override": true,
-    "use_proxy": true,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "name": "Pogo",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD80Tvj2_ESehLOITsqiSg0KGsj_mSgLQ1UPXnkHLMM7sVKv-2Iz_YegeJ&s=10",
-    "category": "International",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-72",
-    "order": 150,
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": "https://amg01448-samsungin-pogo-samsungin-dzccl.amagi.tv/playlist/amg01448-samsungin-pogo-samsungin/playlist.m3u8",
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1794677954483",
-    "name": "Pokémon",
-    "category": "International",
-    "logo": "https://images.pluto.tv/channels/6675c7868768aa0008d7f1c7/colorLogoPNG.png",
-    "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6675c7868768aa0008d7f1c7/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjY2MTUzYmEyLTM0NGEtNDVhZC04Zjg2LWE2YzU5ODFkYWYyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI1NzFmNzM0NC1lNzFmLTExZjEtYmUwYi0yMjBhZGQ4M2RiMDAiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNzg0ODhlNzktZDRjOS00N2U4LWJjMWMtODQ5YTM3NTE5NGQ0IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6Ijc4NDg4ZTc5LWQ0YzktNDdlOC1iYzFjLTg0OWEzNzUxOTRkNCIsImZ3VmNJRDJDb3BwYSI6Ijc4NDg4ZTc5LWQ0YzktNDdlOC1iYzFjLTg0OWEzNzUxOTRkNCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNzg0ODhlNzktZDRjOS00N2U4LWJjMWMtODQ5YTM3NTE5NGQ0IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwOSwxMDAwMCJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NTQyNTcyMTY4NywiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOk56ZzBPRGhsTnprdFpEUmpPUzAwTjJVNExXSmpNV010T0RRNVlUTTNOVEU1TkdRMCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTU1MTIxMjEsImlhdCI6MTc5NTQyNTcyMSwianRpIjoiOWIxNTg2NzgtYTMwOS00ZDU0LWIwMTQtMzk2MmNkODJlNjMyIn0.XLs_HvjSDOzzS6OlVKRiMIyKL70ZE7N-XyscT8LPUss&includeExtendedEvents=true",
-    "is_pinned": false,
-    "order": 151,
-    "status": "ONLINE",
-    "manual_override": true,
-    "use_proxy": true,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1794677674974",
-    "name": "RetroCrush",
-    "category": "International",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ulG85jTQOgbHuZ-7aKeSxxq9OFEL1LaXzZ9XEQ06ZlpPd0IMc2FB4V9X&s=10",
-    "url": "https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8",
-    "is_pinned": false,
-    "order": 152,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "name": "SONIC",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONIC/images/LOGO_HD/image.png",
-    "category": "International",
-    "url": "http://103.151.60.162:2122/play/bqpd/web.m3u8?device=web-l86rzfyp&token=w.1795935203.wEYD8b4jfx_NqSS7fWLR1I",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-318",
-    "order": 153,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": "https://iptvcable.netlify.app/",
-    "proxy_user_agent": null,
-    "backup_url": "http://103.151.60.162:2122/play/bqpd/webabr.m3u8?device=web-l86rzfyp&token=w.1795935203.wEYD8b4jfx_NqSS7fWLR1I"
-  },
-  {
-    "name": "Sony Yay",
-    "logo": "https://i.postimg.cc/prj6qbB9/SONY-YAY.jpg",
-    "category": "International",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1795884850445-122",
-    "order": 154,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": ""
-  },
-  {
-    "name": "SRK TV",
-    "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1779607122445.png",
-    "category": "International",
-    "url": "http://103.114.11.37:8081/SRKTV/index.m3u8?token=sbox",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-56",
-    "order": 155,
-    "manual_override": false,
-    "use_proxy": false,
-    "proxy_referer": "https://srktv.net/",
-    "proxy_user_agent": null,
-    "backup_url": "https://srktv.net/srktvhls/cdnlive_srktv.m3u8"
-  },
-  {
-    "id": "ch-1794678862486",
-    "name": "Super Hungama",
-    "category": "International",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYNPjSIkhgYS_IAwh9RiBLA-uRDRfBnNhjbbUvMAU1KU34qMmG3tiZoQ&s=10",
-    "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/66162.ts",
-    "is_pinned": false,
-    "order": 156,
-    "status": "ONLINE",
-    "manual_override": true,
-    "use_proxy": true,
-    "backup_url": "http://1204786.2734260009.growthtry.com/live/YqXTywueEV/damp2purchase/66162.ts",
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "name": "Wu Tang Collection",
-    "logo": "https://i.imgur.com/sz55sBl.png",
-    "category": "International",
-    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1794166482825-251",
-    "order": 157,
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
-    "id": "ch-1795891518607",
-    "name": "WWE 24/7",
-    "category": "International",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGMm0ClqfPl1y_hiUfiA-IWdNhtNT-lsFdogky7mUAuw&s=10",
-    "url": "http://103.151.60.162:2122/play/bifa/web.m3u8?device=web-l86rzfyp&token=w.1795934590.OlUWxgilwAojf--wUk7P8o",
-    "is_pinned": false,
-    "order": 158,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": "http://103.151.60.162:2122/play/bifa/webabr.m3u8?device=web-l86rzfyp&token=w.1795934590.OlUWxgilwAojf--wUk7P8o",
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
     "name": "& Pictures HD",
     "logo": "https://assets-prod.services.toffeelive.com/QMwWnZUBtpl-Sbt7S2sx/posters/8cad9a82-842a-47bf-a060-f17011f11c07.png",
     "category": "Movies",
@@ -2375,7 +1940,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-315",
-    "order": 159,
+    "order": 130,
     "manual_override": true,
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
@@ -2390,7 +1955,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-83",
-    "order": 160
+    "order": 131
   },
   {
     "name": "30A TV Classic Movies",
@@ -2400,7 +1965,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-84",
-    "order": 161
+    "order": 132
   },
   {
     "name": "Afra Film",
@@ -2410,7 +1975,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-85",
-    "order": 162,
+    "order": 133,
     "manual_override": false,
     "use_proxy": true,
     "proxy_referer": "https://afrafhls.wns.live/",
@@ -2425,7 +1990,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-86",
-    "order": 163
+    "order": 134
   },
   {
     "name": "Allo Cine",
@@ -2435,7 +2000,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-87",
-    "order": 164
+    "order": 135
   },
   {
     "name": "ARTFLIX Movie",
@@ -2445,7 +2010,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-88",
-    "order": 165
+    "order": 136
   },
   {
     "name": "Asianet Movies",
@@ -2455,7 +2020,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-89",
-    "order": 166
+    "order": 137
   },
   {
     "name": "Aurora Media Films",
@@ -2465,7 +2030,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-90",
-    "order": 167
+    "order": 138
   },
   {
     "name": "B4U Bhojpuri Plus",
@@ -2475,7 +2040,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-91",
-    "order": 168
+    "order": 139
   },
   {
     "id": "ch-1794415632665",
@@ -2484,7 +2049,7 @@
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/63ca523d57c534aae4b50f9cd4d2a80c.png",
     "url": "https://amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv/playlist.m3u8",
     "is_pinned": false,
-    "order": 169,
+    "order": 140,
     "status": "ONLINE",
     "manual_override": false,
     "use_proxy": false,
@@ -2500,7 +2065,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-92",
-    "order": 170,
+    "order": 141,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -2515,7 +2080,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-93",
-    "order": 171
+    "order": 142
   },
   {
     "name": "Bhojpuri Movies",
@@ -2525,7 +2090,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-187",
-    "order": 172
+    "order": 143
   },
   {
     "name": "Bollywood Classic Romania",
@@ -2535,7 +2100,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-94",
-    "order": 173
+    "order": 144
   },
   {
     "name": "Bollywood HD Russia",
@@ -2545,7 +2110,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-95",
-    "order": 174
+    "order": 145
   },
   {
     "name": "Boreal",
@@ -2555,7 +2120,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-96",
-    "order": 175
+    "order": 146
   },
   {
     "name": "Cafe Film",
@@ -2565,7 +2130,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-97",
-    "order": 176
+    "order": 147
   },
   {
     "name": "Canal Cine Dios",
@@ -2575,7 +2140,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-98",
-    "order": 177,
+    "order": 148,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -2589,7 +2154,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-99",
-    "order": 178
+    "order": 149
   },
   {
     "name": "CINDIE TV",
@@ -2599,7 +2164,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-100",
-    "order": 179
+    "order": 150
   },
   {
     "name": "Cine Friki",
@@ -2609,7 +2174,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-101",
-    "order": 180
+    "order": 151
   },
   {
     "name": "Cine Nanar",
@@ -2619,7 +2184,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-102",
-    "order": 181
+    "order": 152
   },
   {
     "name": "Cine Romantico",
@@ -2629,7 +2194,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-103",
-    "order": 182
+    "order": 153
   },
   {
     "name": "Cine Western",
@@ -2639,7 +2204,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-104",
-    "order": 183
+    "order": 154
   },
   {
     "name": "Cinemaraton Plus",
@@ -2649,7 +2214,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-106",
-    "order": 184
+    "order": 155
   },
   {
     "name": "CineWow",
@@ -2659,7 +2224,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-107",
-    "order": 185
+    "order": 156
   },
   {
     "name": "City Eden KinoAction",
@@ -2669,7 +2234,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-108",
-    "order": 186,
+    "order": 157,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -2683,7 +2248,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-109",
-    "order": 187,
+    "order": 158,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -2697,7 +2262,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-110",
-    "order": 188
+    "order": 159
   },
   {
     "name": "City Eden KinoDetektiv",
@@ -2707,7 +2272,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-111",
-    "order": 189
+    "order": 160
   },
   {
     "name": "City Eden KinoFantastika",
@@ -2717,7 +2282,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-112",
-    "order": 190
+    "order": 161
   },
   {
     "name": "City Eden KinoKlassika",
@@ -2727,7 +2292,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-113",
-    "order": 191,
+    "order": 162,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -2741,7 +2306,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-114",
-    "order": 192
+    "order": 163
   },
   {
     "name": "City Eden KinoMistika",
@@ -2751,7 +2316,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-115",
-    "order": 193
+    "order": 164
   },
   {
     "name": "Classic Cinema",
@@ -2761,7 +2326,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-116",
-    "order": 194,
+    "order": 165,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -2775,7 +2340,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-117",
-    "order": 195
+    "order": 166
   },
   {
     "name": "Colors Cineplex",
@@ -2785,7 +2350,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-118",
-    "order": 196
+    "order": 167
   },
   {
     "name": "Cosmos Tv",
@@ -2795,7 +2360,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-119",
-    "order": 197,
+    "order": 168,
     "manual_override": false,
     "use_proxy": true,
     "proxy_referer": null,
@@ -2809,7 +2374,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-120",
-    "order": 198,
+    "order": 169,
     "manual_override": false,
     "use_proxy": true,
     "proxy_referer": null,
@@ -2823,7 +2388,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-122",
-    "order": 199
+    "order": 170
   },
   {
     "name": "Ebony TV",
@@ -2833,7 +2398,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-123",
-    "order": 200
+    "order": 171
   },
   {
     "name": "EBS Cinema",
@@ -2843,7 +2408,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-124",
-    "order": 201,
+    "order": 172,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -2857,7 +2422,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-125",
-    "order": 202
+    "order": 173
   },
   {
     "name": "Epic Bhojpuri Digital",
@@ -2867,7 +2432,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-126",
-    "order": 203
+    "order": 174
   },
   {
     "name": "ETV Cinema",
@@ -2877,7 +2442,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-127",
-    "order": 204
+    "order": 175
   },
   {
     "name": "FILMBOX+ Comedy Romania",
@@ -2887,7 +2452,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-128",
-    "order": 205
+    "order": 176
   },
   {
     "name": "FILMBOX+ Festival",
@@ -2897,7 +2462,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-129",
-    "order": 206
+    "order": 177
   },
   {
     "name": "FILMBOX+ Festival HD",
@@ -2907,7 +2472,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-130",
-    "order": 207
+    "order": 178
   },
   {
     "name": "FILMBOX+ Hits Romania",
@@ -2917,7 +2482,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-131",
-    "order": 208
+    "order": 179
   },
   {
     "name": "FILMBOX+ Love & Crime Romania",
@@ -2927,7 +2492,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-132",
-    "order": 209
+    "order": 180
   },
   {
     "name": "FILMBOX+ One Romania",
@@ -2937,7 +2502,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-133",
-    "order": 210
+    "order": 181
   },
   {
     "name": "FilmUA Live",
@@ -2947,7 +2512,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-134",
-    "order": 211
+    "order": 182
   },
   {
     "name": "FrightFlix",
@@ -2957,7 +2522,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-135",
-    "order": 212,
+    "order": 183,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -2971,7 +2536,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-136",
-    "order": 213
+    "order": 184
   },
   {
     "name": "Goldmines",
@@ -2981,7 +2546,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-137",
-    "order": 214,
+    "order": 185,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -2995,7 +2560,7 @@
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT52FeCdEl6Zoh_dW6Vka6r4LP0c2e4WYwtGirV03wZEQ&s=10",
     "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
     "is_pinned": false,
-    "order": 215,
+    "order": 186,
     "status": "ONLINE",
     "manual_override": false,
     "use_proxy": false,
@@ -3011,7 +2576,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-138",
-    "order": 216
+    "order": 187
   },
   {
     "name": "Gravitas Movies",
@@ -3021,7 +2586,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-139",
-    "order": 217
+    "order": 188
   },
   {
     "name": "Grjngo Western Movies",
@@ -3031,7 +2596,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-140",
-    "order": 218
+    "order": 189
   },
   {
     "name": "Hallmark Movies",
@@ -3041,7 +2606,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-141",
-    "order": 219
+    "order": 190
   },
   {
     "name": "Horoshee Kino",
@@ -3051,7 +2616,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-142",
-    "order": 220
+    "order": 191
   },
   {
     "name": "iFilm 2",
@@ -3061,7 +2626,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-143",
-    "order": 221,
+    "order": 192,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3076,7 +2641,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-144",
-    "order": 222,
+    "order": 193,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3091,7 +2656,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-145",
-    "order": 223,
+    "order": 194,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3106,7 +2671,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-146",
-    "order": 224,
+    "order": 195,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3121,7 +2686,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-147",
-    "order": 225
+    "order": 196
   },
   {
     "name": "Indywood TV",
@@ -3131,7 +2696,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-148",
-    "order": 226
+    "order": 197
   },
   {
     "name": "Itage TV",
@@ -3141,7 +2706,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-149",
-    "order": 227,
+    "order": 198,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -3155,7 +2720,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-150",
-    "order": 228,
+    "order": 199,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3170,7 +2735,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-151",
-    "order": 229
+    "order": 200
   },
   {
     "name": "Khushboo Bangla",
@@ -3180,7 +2745,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-71",
-    "order": 230,
+    "order": 201,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3195,7 +2760,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-152",
-    "order": 231
+    "order": 202
   },
   {
     "name": "Kinoteatr",
@@ -3205,7 +2770,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-153",
-    "order": 232
+    "order": 203
   },
   {
     "name": "Kuriakos Cine",
@@ -3215,7 +2780,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-154",
-    "order": 233
+    "order": 204
   },
   {
     "name": "Maah TV",
@@ -3225,7 +2790,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-155",
-    "order": 234
+    "order": 205
   },
   {
     "name": "Made In Hollywood",
@@ -3235,7 +2800,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-156",
-    "order": 235
+    "order": 206
   },
   {
     "name": "Maha Movie",
@@ -3245,7 +2810,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-157",
-    "order": 236,
+    "order": 207,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -3259,7 +2824,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-158",
-    "order": 237
+    "order": 208
   },
   {
     "name": "Manoranjan Grand",
@@ -3269,7 +2834,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-159",
-    "order": 238,
+    "order": 209,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3284,7 +2849,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-160",
-    "order": 239
+    "order": 210
   },
   {
     "name": "Maverick Black Cinema",
@@ -3294,7 +2859,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-161",
-    "order": 240
+    "order": 211
   },
   {
     "name": "Maxcine Family",
@@ -3304,7 +2869,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-165",
-    "order": 241,
+    "order": 212,
     "manual_override": true,
     "use_proxy": false,
     "proxy_referer": null,
@@ -3318,7 +2883,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-166",
-    "order": 242
+    "order": 213
   },
   {
     "name": "Mega Cine TV",
@@ -3328,7 +2893,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-167",
-    "order": 243
+    "order": 214
   },
   {
     "name": "Meta Film TV",
@@ -3338,7 +2903,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-168",
-    "order": 244
+    "order": 215
   },
   {
     "name": "Mix Hollywood",
@@ -3348,7 +2913,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-169",
-    "order": 245
+    "order": 216
   },
   {
     "name": "MN+",
@@ -3358,7 +2923,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-170",
-    "order": 246
+    "order": 217
   },
   {
     "name": "Movie Punjab",
@@ -3368,7 +2933,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-171",
-    "order": 247
+    "order": 218
   },
   {
     "id": "ch-1795892278287",
@@ -3377,7 +2942,7 @@
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/63c6e6919e9ed0aa7a6fc1a3cffd5243.png",
     "url": "http://103.151.60.162:2122/play/b3yb/web.m3u8?device=web-l86rzfyp&token=w.1795935413.vilDHZD8BRbMEiZHT14O4I",
     "is_pinned": false,
-    "order": 248,
+    "order": 219,
     "status": "ONLINE",
     "manual_override": false,
     "use_proxy": false,
@@ -3393,7 +2958,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-172",
-    "order": 249
+    "order": 220
   },
   {
     "name": "MovieSphere",
@@ -3403,7 +2968,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-173",
-    "order": 250
+    "order": 221
   },
   {
     "name": "MovieSphere AU",
@@ -3413,7 +2978,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-174",
-    "order": 251
+    "order": 222
   },
   {
     "name": "MovieSphere Gold WFXT",
@@ -3423,7 +2988,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-175",
-    "order": 252,
+    "order": 223,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3438,7 +3003,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-176",
-    "order": 253
+    "order": 224
   },
   {
     "name": "My Cinema Europe",
@@ -3448,7 +3013,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-177",
-    "order": 254
+    "order": 225
   },
   {
     "name": "MyTime Movie",
@@ -3458,7 +3023,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-179",
-    "order": 255
+    "order": 226
   },
   {
     "name": "MyTime Movie Network",
@@ -3468,7 +3033,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-178",
-    "order": 256
+    "order": 227
   },
   {
     "name": "Nashe Novoe Kino",
@@ -3478,7 +3043,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-180",
-    "order": 257,
+    "order": 228,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -3492,7 +3057,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-181",
-    "order": 258
+    "order": 229
   },
   {
     "name": "NH BollyFlix",
@@ -3502,7 +3067,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-182",
-    "order": 259,
+    "order": 230,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -3516,7 +3081,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-183",
-    "order": 260
+    "order": 231
   },
   {
     "name": "NOST",
@@ -3526,7 +3091,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-184",
-    "order": 261,
+    "order": 232,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3541,7 +3106,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-185",
-    "order": 262
+    "order": 233
   },
   {
     "name": "ON Movies",
@@ -3551,7 +3116,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-186",
-    "order": 263,
+    "order": 234,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -3565,7 +3130,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-188",
-    "order": 264
+    "order": 235
   },
   {
     "name": "Persiana Cinema",
@@ -3575,7 +3140,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-189",
-    "order": 265
+    "order": 236
   },
   {
     "name": "Persiana Family",
@@ -3585,7 +3150,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-190",
-    "order": 266
+    "order": 237
   },
   {
     "name": "Persiana Iranian",
@@ -3595,7 +3160,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-191",
-    "order": 267
+    "order": 238
   },
   {
     "name": "Persiana Korea",
@@ -3605,7 +3170,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-192",
-    "order": 268
+    "order": 239
   },
   {
     "name": "Persiana Plus",
@@ -3615,7 +3180,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-193",
-    "order": 269
+    "order": 240
   },
   {
     "name": "Pitaara",
@@ -3625,7 +3190,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-194",
-    "order": 270
+    "order": 241
   },
   {
     "name": "Pocket Films",
@@ -3635,7 +3200,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-195",
-    "order": 271
+    "order": 242
   },
   {
     "name": "Popcorn Central",
@@ -3645,7 +3210,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-196",
-    "order": 272
+    "order": 243
   },
   {
     "name": "Public Movies",
@@ -3655,7 +3220,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-197",
-    "order": 273
+    "order": 244
   },
   {
     "name": "Punjabi Shorts",
@@ -3665,7 +3230,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-198",
-    "order": 274
+    "order": 245
   },
   {
     "name": "Rakuten TV Family Movies UK",
@@ -3675,7 +3240,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-215",
-    "order": 275
+    "order": 246
   },
   {
     "name": "Rotana Cinema Egypt",
@@ -3685,7 +3250,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-220",
-    "order": 276
+    "order": 247
   },
   {
     "name": "Rotana Cinema KSA",
@@ -3695,7 +3260,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-221",
-    "order": 277
+    "order": 248
   },
   {
     "name": "Runtime Espanol",
@@ -3705,7 +3270,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-222",
-    "order": 278
+    "order": 249
   },
   {
     "name": "ScreamIN",
@@ -3715,7 +3280,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-223",
-    "order": 279
+    "order": 250
   },
   {
     "name": "Shemaroo Josh",
@@ -3725,7 +3290,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-224",
-    "order": 280,
+    "order": 251,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3740,7 +3305,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-225",
-    "order": 281
+    "order": 252
   },
   {
     "name": "Silk Way Cinema",
@@ -3750,7 +3315,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-226",
-    "order": 282
+    "order": 253
   },
   {
     "name": "SL 1",
@@ -3760,7 +3325,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-227",
-    "order": 283
+    "order": 254
   },
   {
     "name": "SL 2",
@@ -3770,7 +3335,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-228",
-    "order": 284
+    "order": 255
   },
   {
     "name": "Smotrim 100% Klassika",
@@ -3780,7 +3345,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-229",
-    "order": 285
+    "order": 256
   },
   {
     "name": "Soneri Cinema",
@@ -3790,7 +3355,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-231",
-    "order": 286
+    "order": 257
   },
   {
     "name": "Sony One Favoris",
@@ -3800,7 +3365,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-233",
-    "order": 287
+    "order": 258
   },
   {
     "name": "Sony One Hits Action",
@@ -3810,7 +3375,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-234",
-    "order": 288
+    "order": 259
   },
   {
     "name": "Sony One Hits Comedie",
@@ -3820,7 +3385,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-235",
-    "order": 289
+    "order": 260
   },
   {
     "name": "South Station",
@@ -3830,7 +3395,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-236",
-    "order": 290
+    "order": 261
   },
   {
     "name": "Star Cinema",
@@ -3840,7 +3405,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-237",
-    "order": 291,
+    "order": 262,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3855,7 +3420,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-238",
-    "order": 292,
+    "order": 263,
     "manual_override": false,
     "use_proxy": true,
     "backup_url": null,
@@ -3869,7 +3434,7 @@
     "logo": "https://yt3.googleusercontent.com/ytc/AIdro_muYk3H6cceCnfb1MkJ0MP0ZFyLlIElpCXstEyfm-svPO0=s900-c-k-c0x00ffffff-no-rj",
     "url": "http://103.151.60.162:2122/play/bxaa/web.m3u8?device=web-l86rzfyp&token=w.1795936853.o6us-nvn1nRIjCRVMEmVWQ",
     "is_pinned": false,
-    "order": 293,
+    "order": 264,
     "status": "ONLINE",
     "manual_override": false,
     "use_proxy": false,
@@ -3884,7 +3449,7 @@
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnR2fBrHHukTciGX9NZPq6Mzbftb2h7VKjiL1HH23VuA&s=10",
     "url": "http://103.151.60.162:2122/play/btmz/web.m3u8?device=web-l86rzfyp&token=w.1795935293.MTd1fx8WVbkSQtFKgd5XaH",
     "is_pinned": false,
-    "order": 294,
+    "order": 265,
     "status": "ONLINE",
     "manual_override": false,
     "use_proxy": false,
@@ -3900,7 +3465,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-239",
-    "order": 295
+    "order": 266
   },
   {
     "name": "Star Movies HD",
@@ -3910,7 +3475,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1795884850445-117",
-    "order": 296,
+    "order": 267,
     "manual_override": true,
     "use_proxy": false,
     "proxy_referer": null,
@@ -3925,7 +3490,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-240",
-    "order": 297,
+    "order": 268,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3940,7 +3505,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-241",
-    "order": 298,
+    "order": 269,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -3955,7 +3520,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-242",
-    "order": 299,
+    "order": 270,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3970,7 +3535,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-243",
-    "order": 300,
+    "order": 271,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -3985,7 +3550,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-245",
-    "order": 301,
+    "order": 272,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -4000,7 +3565,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-246",
-    "order": 302
+    "order": 273
   },
   {
     "name": "TVS Drive In Movie",
@@ -4010,7 +3575,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-247",
-    "order": 303,
+    "order": 274,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4025,7 +3590,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-248",
-    "order": 304,
+    "order": 275,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -4040,7 +3605,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-249",
-    "order": 305
+    "order": 276
   },
   {
     "name": "Whiplash Cinema",
@@ -4050,7 +3615,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-250",
-    "order": 306,
+    "order": 277,
     "manual_override": false,
     "use_proxy": false,
     "backup_url": null,
@@ -4065,7 +3630,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-252",
-    "order": 307,
+    "order": 278,
     "manual_override": false,
     "use_proxy": true,
     "proxy_referer": "https://stmv6.voxtvhd.com.br/",
@@ -4079,7 +3644,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-255",
-    "order": 308,
+    "order": 279,
     "manual_override": false,
     "use_proxy": true,
     "proxy_referer": "https://server.zillarbarta.com/",
@@ -4093,7 +3658,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-302",
-    "order": 309,
+    "order": 280,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
@@ -4108,7 +3673,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-256",
-    "order": 310,
+    "order": 281,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4123,7 +3688,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-313",
-    "order": 311,
+    "order": 282,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4137,7 +3702,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-258",
-    "order": 312,
+    "order": 283,
     "manual_override": false,
     "use_proxy": true,
     "proxy_referer": "https://stream.ichibansys.com:3230/",
@@ -4151,7 +3716,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-60",
-    "order": 313
+    "order": 284
   },
   {
     "name": "Animal Planet HD",
@@ -4161,7 +3726,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-307",
-    "order": 314,
+    "order": 285,
     "manual_override": true,
     "use_proxy": true,
     "proxy_referer": null,
@@ -4175,7 +3740,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-281",
-    "order": 315,
+    "order": 286,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4189,7 +3754,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-310",
-    "order": 316,
+    "order": 287,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
@@ -4204,7 +3769,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-311",
-    "order": 317,
+    "order": 288,
     "manual_override": true,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4218,7 +3783,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-278",
-    "order": 318,
+    "order": 289,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4232,7 +3797,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-280",
-    "order": 319,
+    "order": 290,
     "manual_override": true,
     "use_proxy": false,
     "proxy_referer": "https://app24.jagobd.com.bd/",
@@ -4247,7 +3812,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-312",
-    "order": 320,
+    "order": 291,
     "manual_override": true,
     "use_proxy": true,
     "proxy_referer": null,
@@ -4261,7 +3826,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-279",
-    "order": 321,
+    "order": 292,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4275,7 +3840,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-284",
-    "order": 322,
+    "order": 293,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4289,7 +3854,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-283",
-    "order": 323,
+    "order": 294,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4303,7 +3868,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-308",
-    "order": 324,
+    "order": 295,
     "manual_override": true,
     "use_proxy": true,
     "proxy_referer": null,
@@ -4317,7 +3882,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-296",
-    "order": 325,
+    "order": 296,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
@@ -4332,7 +3897,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-290",
-    "order": 326,
+    "order": 297,
     "manual_override": false,
     "use_proxy": true,
     "proxy_referer": null,
@@ -4346,7 +3911,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-68",
-    "order": 327,
+    "order": 298,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4360,7 +3925,7 @@
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png",
     "url": "https://mcncdndigital.com/balleballetv/index.m3u8",
     "is_pinned": false,
-    "order": 328,
+    "order": 299,
     "status": "ONLINE",
     "manual_override": false,
     "use_proxy": false,
@@ -4376,7 +3941,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-67",
-    "order": 329,
+    "order": 300,
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
@@ -4390,12 +3955,447 @@
     "logo": "https://static.vecteezy.com/system/resources/previews/009/020/540/non_2x/yaf-logo-yaf-letter-yaf-letter-logo-design-initials-yaf-logo-linked-with-circle-and-uppercase-monogram-logo-yaf-typography-for-technology-business-and-real-estate-brand-vector.jpg",
     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8",
     "is_pinned": false,
-    "order": 330,
+    "order": 301,
     "status": "ONLINE",
     "manual_override": false,
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": null
+  },
+  {
+    "name": "KidsFlix",
+    "logo": "https://i.imgur.com/4Pn0ADQ.png",
+    "category": "International",
+    "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-81",
+    "order": 302,
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1794678538676",
+    "name": "24/7 Anime",
+    "category": "International",
+    "logo": "https://d2y2efdi5wgkcl.cloudfront.net/fit-in/1600x900/media-io/2025/5/8/anime_24_7_thumbnail.db105fd9.png",
+    "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
+    "is_pinned": false,
+    "order": 303,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1794495123851",
+    "name": "ADN TV+",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKrUszVDsrzu0vFKPRGHwZXKSfY-UEZFpv0sbUdb2ordxzWSZV8yTpH1L5&s=10",
+    "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8",
+    "is_pinned": false,
+    "order": 304,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "name": "Animal Planet",
+    "logo": "https://logos-world.net/wp-content/uploads/2023/04/Animal-Planet-Logo.png",
+    "category": "International",
+    "url": "http://103.151.60.162:2122/play/bjc1/web.m3u8?device=web-l86rzfyp&token=w.1795936673.IpYPcA0f5VZ8DFSv76w23M",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-79",
+    "order": 305,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": "http://103.151.60.162:2122/play/bjc1/webabr.m3u8?device=web-l86rzfyp&token=w.1795936673.IpYPcA0f5VZ8DFSv76w23M"
+  },
+  {
+    "name": "Anime x HIDIVE",
+    "logo": "https://i.imgur.com/v0BlxCa.png",
+    "category": "International",
+    "url": "https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-317",
+    "order": 306,
+    "manual_override": false,
+    "use_proxy": true,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": null
+  },
+  {
+    "name": "Cartoon Network HD +",
+    "logo": "https://assets-prod.services.toffeelive.com/1y6e-JQBv9knK3AHNDWb/posters/ee9ba01b-1bcf-436b-b273-7b857f0810fb.webp",
+    "category": "International",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/57.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-285",
+    "order": 307,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": "https://alixbd.com/playlistconfig/",
+    "proxy_user_agent": null,
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8?edge-cache-token=Expires=1795530623~Starts=1795527023~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=NQsU72Vf8ihFAoMeb3DONQjmIIEQMn2cFw6GKgrxy-PjAqTwjDX_gRBUc1x8bYWoc4FXF5ni_v_vnlNN2EofDQ"
+  },
+  {
+    "name": "CCTV-8",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBO8UqIs3A2Qx9wEU-jnSP4kx5MjvZOfk3ICZjHjOlng&s=10",
+    "category": "International",
+    "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-320",
+    "order": 308,
+    "manual_override": true,
+    "use_proxy": true,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": null
+  },
+  {
+    "name": "Deepto TV HD",
+    "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png",
+    "category": "International",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/47.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-53",
+    "order": 309,
+    "manual_override": true,
+    "use_proxy": false,
+    "proxy_referer": "https://byphdgllyk.gpcdn.net/",
+    "proxy_user_agent": null,
+    "backup_url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8"
+  },
+  {
+    "name": "Discovery Kids",
+    "logo": "https://assets-prod.services.toffeelive.com/1i6e-JQBv9knK3AHHTXR/posters/325887a7-84ea-4cf9-a6fd-6111ddc25671.webp",
+    "category": "International",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1795530623~Starts=1795527023~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMWY1YzdmNDItZWJkMi00ZmUwLWJlYWItNWM5ZTIzMDc3ZmI1In0~Signature=NQsU72Vf8ihFAoMeb3DONQjmIIEQMn2cFw6GKgrxy-PjAqTwjDX_gRBUc1x8bYWoc4FXF5ni_v_vnlNN2EofDQ",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-287",
+    "order": 310,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": null
+  },
+  {
+    "name": "Dorama",
+    "logo": "https://i.imgur.com/ZH5LuXU.png",
+    "category": "International",
+    "url": "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-121",
+    "order": 311,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": null
+  },
+  {
+    "name": "Duronto Tv",
+    "logo": "https://mir-s3-cdn-cf.behance.net/projects/202/085a3357868699.Y3JvcCw3MTksNTYzLDMyMSw4Mw.jpg",
+    "category": "International",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/55.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-70",
+    "order": 312,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": "https://livetv.shamon-cable.net:8443/Duronto/index.m3u8"
+  },
+  {
+    "id": "ch-1794678757128",
+    "name": "ETV Bal Bharat HD ⭐",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ24rWIj_3ou1es5Wop3AN4vWSbO874UXSVSwonYIZ3kw&s=10",
+    "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/355286.ts",
+    "is_pinned": false,
+    "order": 313,
+    "status": "ONLINE",
+    "manual_override": true,
+    "use_proxy": false,
+    "backup_url": "http://1204786.2734260009.growthtry.com/live/YqXTywueEV/damp2purchase/355286.ts",
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1794677749742",
+    "name": "FilmRise Anime",
+    "category": "International",
+    "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fcff7361f-e0ba-4aeb-9251-9530f4eb1d80%2FFilmRise_Anime_1500x1000_Light_Logo.png",
+    "url": "https://dvu7aia8rjlfm.cloudfront.net/master.m3u8",
+    "is_pinned": false,
+    "order": 314,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1794415100549",
+    "name": "Hi-YAH!",
+    "category": "International",
+    "logo": "https://dr56wvhu2c8zo.cloudfront.net/hi-yahtv/assets/4f35a43c-50ed-4ba3-a1ac-41af0f16b7fb.png",
+    "url": "https://linear-59.frequency.stream/dist/xumo/59/hls/master/playlist_1024x576.m3u8",
+    "is_pinned": false,
+    "order": 315,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1794508233927",
+    "name": "Naruto Shippuden",
+    "category": "International",
+    "logo": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png",
+    "url": "https://jmp2.uk/plu-64c92f965580090008084968.m3u8",
+    "is_pinned": false,
+    "order": 316,
+    "status": "ONLINE",
+    "manual_override": true,
+    "use_proxy": true,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1795891341782",
+    "name": "Nat Geo Wild HD",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYw75ZuRza12CI5FoGk85ys0mW9sIwLjamSSe_RmL5RlXtzwi48kql7jmF&s=10",
+    "url": "http://103.151.60.162:2122/play/bmoe/web.m3u8?device=web-l86rzfyp&token=w.1795934513.c71GZMYZNB15Zc_ioSM1l5",
+    "is_pinned": false,
+    "order": 317,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1795891953906",
+    "name": "Nick",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdDfsaMt1uDDm-vRs8JfIpU0xXkICg3fkRaT2s58r10spNcNZMxFb0GPRX&s=10",
+    "url": "http://103.151.60.162:2122/play/bxyc/web.m3u8?device=web-l86rzfyp&token=w.1795935083.0s5WMTg_WL1nLMzzq9FCE0",
+    "is_pinned": false,
+    "order": 318,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": "http://103.151.60.162:2122/play/bxyc/webabr.m3u8?device=web-l86rzfyp&token=w.1795935083.0s5WMTg_WL1nLMzzq9FCE0",
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "name": "Nick Bangla",
+    "logo": "https://i.postimg.cc/9XvQFHny/Nick-Bangla.jpg",
+    "category": "International",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-123",
+    "order": 319,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "id": "ch-1795891725078",
+    "name": "Nickelodeon",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZckwHaaEUk_NT1zBLyYOgJSipQyZi_SE9t6YTJmCyqwbSUdC9e7bU_26T&s=10",
+    "url": "http://103.151.60.162:2122/play/buon/web.m3u8?device=web-l86rzfyp&token=w.1795934904.tWGux1mICPQ_O9J_qZKd7L",
+    "is_pinned": false,
+    "order": 320,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": "http://103.151.60.162:2122/play/buon/webabr.m3u8?device=web-l86rzfyp&token=w.1795934904.tWGux1mICPQ_O9J_qZKd7L",
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1794415058701",
+    "name": "NonStop Kung Fu",
+    "category": "International",
+    "logo": "https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png",
+    "url": "https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8",
+    "is_pinned": false,
+    "order": 321,
+    "status": "ONLINE",
+    "manual_override": true,
+    "use_proxy": true,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "name": "Pogo",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD80Tvj2_ESehLOITsqiSg0KGsj_mSgLQ1UPXnkHLMM7sVKv-2Iz_YegeJ&s=10",
+    "category": "International",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-72",
+    "order": 322,
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": "https://amg01448-samsungin-pogo-samsungin-dzccl.amagi.tv/playlist/amg01448-samsungin-pogo-samsungin/playlist.m3u8",
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1794677954483",
+    "name": "Pokémon",
+    "category": "International",
+    "logo": "https://images.pluto.tv/channels/6675c7868768aa0008d7f1c7/colorLogoPNG.png",
+    "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6675c7868768aa0008d7f1c7/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjY2MTUzYmEyLTM0NGEtNDVhZC04Zjg2LWE2YzU5ODFkYWYyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI1NzFmNzM0NC1lNzFmLTExZjEtYmUwYi0yMjBhZGQ4M2RiMDAiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiNzg0ODhlNzktZDRjOS00N2U4LWJjMWMtODQ5YTM3NTE5NGQ0IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6Ijc4NDg4ZTc5LWQ0YzktNDdlOC1iYzFjLTg0OWEzNzUxOTRkNCIsImZ3VmNJRDJDb3BwYSI6Ijc4NDg4ZTc5LWQ0YzktNDdlOC1iYzFjLTg0OWEzNzUxOTRkNCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiNzg0ODhlNzktZDRjOS00N2U4LWJjMWMtODQ5YTM3NTE5NGQ0IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwOSwxMDAwMCJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5NTQyNTcyMTY4NywiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOk56ZzBPRGhsTnprdFpEUmpPUzAwTjJVNExXSmpNV010T0RRNVlUTTNOVEU1TkdRMCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTU1MTIxMjEsImlhdCI6MTc5NTQyNTcyMSwianRpIjoiOWIxNTg2NzgtYTMwOS00ZDU0LWIwMTQtMzk2MmNkODJlNjMyIn0.XLs_HvjSDOzzS6OlVKRiMIyKL70ZE7N-XyscT8LPUss&includeExtendedEvents=true",
+    "is_pinned": false,
+    "order": 323,
+    "status": "ONLINE",
+    "manual_override": true,
+    "use_proxy": true,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1794677674974",
+    "name": "RetroCrush",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ulG85jTQOgbHuZ-7aKeSxxq9OFEL1LaXzZ9XEQ06ZlpPd0IMc2FB4V9X&s=10",
+    "url": "https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8",
+    "is_pinned": false,
+    "order": 324,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "name": "SONIC",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONIC/images/LOGO_HD/image.png",
+    "category": "International",
+    "url": "http://103.151.60.162:2122/play/bqpd/web.m3u8?device=web-l86rzfyp&token=w.1795935203.wEYD8b4jfx_NqSS7fWLR1I",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-318",
+    "order": 325,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": "https://iptvcable.netlify.app/",
+    "proxy_user_agent": null,
+    "backup_url": "http://103.151.60.162:2122/play/bqpd/webabr.m3u8?device=web-l86rzfyp&token=w.1795935203.wEYD8b4jfx_NqSS7fWLR1I"
+  },
+  {
+    "name": "Sony Yay",
+    "logo": "https://i.postimg.cc/prj6qbB9/SONY-YAY.jpg",
+    "category": "International",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1795884850445-122",
+    "order": 326,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": null,
+    "proxy_user_agent": null,
+    "backup_url": ""
+  },
+  {
+    "name": "SRK TV",
+    "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1779607122445.png",
+    "category": "International",
+    "url": "http://103.114.11.37:8081/SRKTV/index.m3u8?token=sbox",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-56",
+    "order": 327,
+    "manual_override": false,
+    "use_proxy": false,
+    "proxy_referer": "https://srktv.net/",
+    "proxy_user_agent": null,
+    "backup_url": "https://srktv.net/srktvhls/cdnlive_srktv.m3u8"
+  },
+  {
+    "id": "ch-1794678862486",
+    "name": "Super Hungama",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYNPjSIkhgYS_IAwh9RiBLA-uRDRfBnNhjbbUvMAU1KU34qMmG3tiZoQ&s=10",
+    "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/66162.ts",
+    "is_pinned": false,
+    "order": 328,
+    "status": "ONLINE",
+    "manual_override": true,
+    "use_proxy": true,
+    "backup_url": "http://1204786.2734260009.growthtry.com/live/YqXTywueEV/damp2purchase/66162.ts",
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "name": "Wu Tang Collection",
+    "logo": "https://i.imgur.com/sz55sBl.png",
+    "category": "International",
+    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1794166482825-251",
+    "order": 329,
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1795891518607",
+    "name": "WWE 24/7",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGMm0ClqfPl1y_hiUfiA-IWdNhtNT-lsFdogky7mUAuw&s=10",
+    "url": "http://103.151.60.162:2122/play/bifa/web.m3u8?device=web-l86rzfyp&token=w.1795934590.OlUWxgilwAojf--wUk7P8o",
+    "is_pinned": false,
+    "order": 330,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": "http://103.151.60.162:2122/play/bifa/webabr.m3u8?device=web-l86rzfyp&token=w.1795934590.OlUWxgilwAojf--wUk7P8o",
+    "proxy_referer": null,
+    "proxy_user_agent": null
   }
 ]
