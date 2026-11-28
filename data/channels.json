@@ -4337,5 +4337,20 @@
     "backup_url": "http://103.151.60.162:2122/play/buon/webabr.m3u8?device=web-l86rzfyp&token=w.1795934904.tWGux1mICPQ_O9J_qZKd7L",
     "proxy_referer": null,
     "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1795891953906",
+    "name": "Nick",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdDfsaMt1uDDm-vRs8JfIpU0xXkICg3fkRaT2s58r10spNcNZMxFb0GPRX&s=10",
+    "url": "http://103.151.60.162:2122/play/bxyc/web.m3u8?device=web-l86rzfyp&token=w.1795935083.0s5WMTg_WL1nLMzzq9FCE0",
+    "is_pinned": false,
+    "order": 327,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": "http://103.151.60.162:2122/play/bxyc/webabr.m3u8?device=web-l86rzfyp&token=w.1795935083.0s5WMTg_WL1nLMzzq9FCE0",
+    "proxy_referer": null,
+    "proxy_user_agent": null
   }
 ]
