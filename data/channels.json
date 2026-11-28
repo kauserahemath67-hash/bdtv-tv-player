@@ -761,7 +761,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "https://box.bbaria.net:8083/Channel9/video.m3u8"
   },
   {
     "name": "DBC News HD",
