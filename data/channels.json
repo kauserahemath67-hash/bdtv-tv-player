@@ -4322,5 +4322,20 @@
     "backup_url": "http://103.151.60.162:2122/play/bifa/webabr.m3u8?device=web-l86rzfyp&token=w.1795934590.OlUWxgilwAojf--wUk7P8o",
     "proxy_referer": null,
     "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1795891725078",
+    "name": "Nickelodeon",
+    "category": "International",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZckwHaaEUk_NT1zBLyYOgJSipQyZi_SE9t6YTJmCyqwbSUdC9e7bU_26T&s=10",
+    "url": "http://103.151.60.162:2122/play/buon/web.m3u8?device=web-l86rzfyp&token=w.1795934904.tWGux1mICPQ_O9J_qZKd7L",
+    "is_pinned": false,
+    "order": 326,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": "http://103.151.60.162:2122/play/buon/webabr.m3u8?device=web-l86rzfyp&token=w.1795934904.tWGux1mICPQ_O9J_qZKd7L",
+    "proxy_referer": null,
+    "proxy_user_agent": null
   }
 ]
