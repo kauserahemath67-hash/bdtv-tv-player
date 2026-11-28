@@ -4352,5 +4352,20 @@
     "backup_url": "http://103.151.60.162:2122/play/bxyc/webabr.m3u8?device=web-l86rzfyp&token=w.1795935083.0s5WMTg_WL1nLMzzq9FCE0",
     "proxy_referer": null,
     "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1795892146441",
+    "name": "STAR GOLD HD",
+    "category": "Entertainment",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnR2fBrHHukTciGX9NZPq6Mzbftb2h7VKjiL1HH23VuA&s=10",
+    "url": "http://103.151.60.162:2122/play/btmz/web.m3u8?device=web-l86rzfyp&token=w.1795935293.MTd1fx8WVbkSQtFKgd5XaH",
+    "is_pinned": false,
+    "order": 328,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": "http://103.151.60.162:2122/play/btmz/webabr.m3u8?device=web-l86rzfyp&token=w.1795935293.MTd1fx8WVbkSQtFKgd5XaH",
+    "proxy_referer": null,
+    "proxy_user_agent": null
   }
 ]
