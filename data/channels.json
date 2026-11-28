@@ -240,6 +240,21 @@
     "backup_url": null
   },
   {
+    "id": "ch-1795888596533",
+    "name": "T Sports 2",
+    "category": "Sports",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
+    "is_pinned": true,
+    "order": 17,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
+  },
+  {
     "name": "ESPN 3",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeyyU9sigtvRQsP2iJOOGD8YgMhyyYZLu8xrXBh5QlBrk2S_FNXEn6XV8&s=10",
     "category": "Sports",
@@ -247,27 +262,12 @@
     "status": "ONLINE",
     "is_pinned": true,
     "id": "ch-1794166482825-262",
-    "order": 17,
+    "order": 18,
     "manual_override": false,
     "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": null
-  },
-  {
-    "id": "ch-1795888596533",
-    "name": "T Sports 2",
-    "category": "Sports",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
-    "is_pinned": true,
-    "order": 18,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
   },
   {
     "name": "ESPN Premium",
