@@ -1921,7 +1921,7 @@
     "name": "Enter 10 Bangla",
     "logo": "https://i.postimg.cc/CLc3cGpJ/ENTER-10-BANGLA.jpg",
     "category": "Entertainment",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/61.m3u8",
+    "url": "http://103.151.60.162:2122/play/boe4/web.m3u8?device=web-l86rzfyp&token=w.1795936193.KSXCssLETzxrpX1jqcUSRT",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1795884850445-120",
@@ -1930,7 +1930,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": ""
+    "backup_url": null
   },
   {
     "name": "Discovery Bangla",
