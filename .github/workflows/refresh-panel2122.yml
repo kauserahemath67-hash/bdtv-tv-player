@@ -1,0 +1,33 @@
+name: Refresh panel 2122 tokens
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the data-storage branch
+        uses: actions/checkout@v4
+        with:
+          ref: data-storage
+
+      - name: Refresh panel 2122 tokens in data/channels.json
+        run: python3 tools/refresh_panel2122.py data/channels.json
+
+      - name: Commit and push if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain -- data/channels.json)" ]; then
+            echo "No changes - panel tokens already fresh."
+          else
+            git add data/channels.json
+            git commit -m "chore: refresh panel 2122 tokens"
+            git push origin HEAD:data-storage
+          fi
