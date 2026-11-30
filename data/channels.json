@@ -1592,7 +1592,7 @@
     "logo": "https://static.wikia.nocookie.net/etv-gspn-bangla/images/4/48/Sananda_TV_logo_%282011%29.png",
     "category": "Entertainment",
     "url": "http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8",
-    "status": "OFFLINE",
+    "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-18",
     "order": 107,
