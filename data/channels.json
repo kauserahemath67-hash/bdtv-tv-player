@@ -3119,11 +3119,11 @@
     "logo": "https://i.ibb.co/fdbgvtT8/IMG-2523.webp",
     "category": "Movies",
     "url": "https://freem3u.xyz/api/live/play.m3u8?vid=181",
-    "status": "ONLINE",
+    "status": "OFFLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-186",
     "order": 234,
-    "manual_override": false,
+    "manual_override": true,
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null
@@ -3243,10 +3243,11 @@
     "logo": "https://i.imgur.com/Meew6eX.png",
     "category": "Movies",
     "url": "https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8",
-    "status": "ONLINE",
+    "status": "OFFLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-215",
-    "order": 246
+    "order": 246,
+    "manual_override": true
   },
   {
     "name": "Rotana Cinema Egypt",
@@ -3441,8 +3442,8 @@
     "url": "http://103.151.60.162:2122/play/bxaa/web.m3u8?device=web-l86rzfyp&token=w.1795936853.o6us-nvn1nRIjCRVMEmVWQ",
     "is_pinned": false,
     "order": 264,
-    "status": "ONLINE",
-    "manual_override": false,
+    "status": "OFFLINE",
+    "manual_override": true,
     "use_proxy": false,
     "backup_url": "http://103.151.60.162:2122/play/bxaa/webabr.m3u8?device=web-l86rzfyp&token=w.1795936853.o6us-nvn1nRIjCRVMEmVWQ",
     "proxy_referer": null,
