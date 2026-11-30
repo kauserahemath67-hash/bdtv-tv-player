@@ -362,8 +362,8 @@
     "name": "TEN 3",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png",
     "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/b22h/web.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3",
-    "status": "OFFLINE",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8",
+    "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796023959930-722",
     "order": 25,
@@ -371,14 +371,14 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "http://103.151.60.162:2122/play/b22h/webabr.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3"
+    "backup_url": "http://103.151.60.162:2122/play/b22h/web.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3"
   },
   {
     "name": "TEN 5 HD",
     "logo": "https://assets-prod.services.toffeelive.com/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png",
     "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/b1au/web.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3",
-    "status": "OFFLINE",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/15.m3u8",
+    "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796023959930-723",
     "order": 26,
@@ -386,7 +386,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "http://103.151.60.162:2122/play/b1au/webabr.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3"
+    "backup_url": "http://103.151.60.162:2122/play/b1au/web.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3"
   },
   {
     "name": "ThePapare 1",
@@ -453,7 +453,7 @@
     "logo": "https://i.postimg.cc/PqcK0Wm9/BEIN-SPORTS-2.png",
     "category": "Sports",
     "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/31.m3u8",
-    "status": "OFFLINE",
+    "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1795884850445-101",
     "order": 31,
@@ -527,8 +527,8 @@
     "name": "Eurosport HD",
     "logo": "https://assets-prod.services.toffeelive.com/Uy6Q-JQBv9knK3AHcDUQ/posters/01709bcd-6d53-4710-a64f-bc49cecf1d61.webp",
     "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/bae0/web.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3",
-    "status": "OFFLINE",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/16.m3u8",
+    "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-282",
     "order": 36,
@@ -536,7 +536,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": null
+    "backup_url": "http://103.151.60.162:2122/play/bae0/web.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3"
   },
   {
     "name": "Fox Cricket",
