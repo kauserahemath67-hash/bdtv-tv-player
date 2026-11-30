@@ -1,0 +1,38 @@
+name: RS Live Channel
+
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the data branch
+        uses: actions/checkout@v4
+        with:
+          ref: data-storage
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh managed channel links from RS Live
+        run: python3 tools/refresh_rs_live.py data/channels.json
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- data/channels.json; then
+            echo "No changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add data/channels.json
+            git commit -m "RS Live Channel: refresh links"
+            git push
+          fi
