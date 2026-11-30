@@ -2317,10 +2317,11 @@
     "logo": "https://i.imgur.com/s1Pid0K.png",
     "category": "Movies",
     "url": "https://cityeden.catcast.tv/content/40783/index.m3u8",
-    "status": "ONLINE",
+    "status": "OFFLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-115",
-    "order": 164
+    "order": 164,
+    "manual_override": true
   },
   {
     "name": "Classic Cinema",
@@ -2513,10 +2514,11 @@
     "logo": "https://i.imgur.com/kizTBgS.png",
     "category": "Movies",
     "url": "https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8",
-    "status": "ONLINE",
+    "status": "OFFLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-134",
-    "order": 182
+    "order": 182,
+    "manual_override": true
   },
   {
     "name": "FrightFlix",
@@ -2947,8 +2949,8 @@
     "url": "http://103.151.60.162:2122/play/b3yb/web.m3u8?device=web-l86rzfyp&token=w.1795935413.vilDHZD8BRbMEiZHT14O4I",
     "is_pinned": false,
     "order": 219,
-    "status": "ONLINE",
-    "manual_override": false,
+    "status": "OFFLINE",
+    "manual_override": true,
     "use_proxy": false,
     "backup_url": "http://103.151.60.162:2122/play/b3yb/webabr.m3u8?device=web-l86rzfyp&token=w.1795935413.vilDHZD8BRbMEiZHT14O4I",
     "proxy_referer": null,
