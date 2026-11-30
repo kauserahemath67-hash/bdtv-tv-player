@@ -83,72 +83,6 @@ async function fetchWithRedirects(targetUrl, headers, maxRedirects = 5) {
   throw new Error('Too many redirects');
 }
 
-
-// ── Panel 2122 (EasyISP24) session handling ─────────────────────────────
-// This panel's session token only works for the network/session that
-// minted it, and a freshly minted token can take a few seconds to become
-// active. So the proxy keeps its OWN session (own device id + token),
-// mints it from this server, substitutes it into every panel URL, and
-// retries patiently on 403.
-const PANEL_HOST = '103.151.60.162:2122';
-const PANEL_DEVICE = 'web-bdtvproxy';
-const PANEL_TOKEN_TTL_MS = 120000;
-let panelSession = { token: null, fetchedAt: 0 };
-
-async function fetchPanelToken() {
-  const res = await fetch('http://' + PANEL_HOST + '/watch/list', {
-    headers: { 'User-Agent': 'Mozilla/5.0' },
-    signal: AbortSignal.timeout(10000)
-  });
-  if (!res.ok) throw new Error('Panel list failed: ' + res.status);
-  const data = await res.json();
-  if (!data || !data.token) throw new Error('Panel list returned no token');
-  panelSession = { token: data.token, fetchedAt: Date.now() };
-  return panelSession.token;
-}
-
-async function getPanelToken(forceRefresh) {
-  if (!forceRefresh && panelSession.token && (Date.now() - panelSession.fetchedAt) < PANEL_TOKEN_TTL_MS) {
-    return panelSession.token;
-  }
-  return fetchPanelToken();
-}
-
-function applyPanelSession(rawUrl, token) {
-  let out = rawUrl;
-  if (/[?&]device=/.test(out)) {
-    out = out.replace(/([?&])device=[^&]+/, '$1device=' + PANEL_DEVICE);
-  } else {
-    out += (out.includes('?') ? '&' : '?') + 'device=' + PANEL_DEVICE;
-  }
-  if (/[?&]token=/.test(out)) {
-    out = out.replace(/([?&])token=[^&]+/, '$1token=' + encodeURIComponent(token));
-  } else {
-    out += '&token=' + encodeURIComponent(token);
-  }
-  return out;
-}
-
-function panelWait(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-// Fetch a panel URL with the proxy's own session. On 403: wait and retry
-// the same token (it may still be activating), then re-mint and retry.
-async function fetchPanelWithRetry(rawUrl, headers) {
-  let token = await getPanelToken(false);
-  let url = applyPanelSession(rawUrl, token);
-  let fetched = await fetchWithRedirects(url, headers, 5);
-  if (fetched.res.status !== 403) return fetched;
-  await panelWait(2500);
-  fetched = await fetchWithRedirects(url, headers, 5);
-  if (fetched.res.status !== 403) return fetched;
-  token = await getPanelToken(true);
-  url = applyPanelSession(rawUrl, token);
-  await panelWait(1500);
-  return fetchWithRedirects(url, headers, 5);
-}
-
 module.exports = async (req, res) => {
   // Ensure helper methods on response object if not already present
   if (typeof res.status !== 'function') {
@@ -217,10 +151,6 @@ module.exports = async (req, res) => {
     return res.status(400).send('Invalid target URL format');
   }
 
-  // Panel 2122 URLs are fetched with this proxy's own session (see above)
-  const rawTargetUrl = targetUrl;
-  const isPanelUrl = targetUrl.includes(PANEL_HOST);
-
   // 3. Prepare upstream headers
   const upstreamHeaders = {};
   if (channel.proxy_referer) {
@@ -241,9 +171,7 @@ module.exports = async (req, res) => {
   let upstreamRes;
   let finalUrl;
   try {
-    const fetched = isPanelUrl
-      ? await fetchPanelWithRetry(rawTargetUrl, upstreamHeaders)
-      : await fetchWithRedirects(targetUrl, upstreamHeaders, 5);
+    const fetched = await fetchWithRedirects(targetUrl, upstreamHeaders, 5);
     upstreamRes = fetched.res;
     finalUrl = fetched.finalUrl;
   } catch (err) {
@@ -302,29 +230,6 @@ module.exports = async (req, res) => {
       res.setHeader('Access-Control-Allow-Origin', '*');
       res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
       return res.status(upstreamRes.status === 200 ? 200 : upstreamRes.status).send(rewritten);
-    }
-
-    // --- Panel 2122 segments: pipe the bytes through this proxy ---
-    // The panel rejects segment requests from any network except the one
-    // that minted the session token, so a redirect would hand the player
-    // a URL it cannot use. For panel URLs only, stream the segment
-    // through; all other sources keep the zero-bandwidth 302 below.
-    if (isPanelUrl) {
-      res.setHeader('Access-Control-Allow-Origin', '*');
-      if (rawContentType) res.setHeader('Content-Type', rawContentType);
-      const segLen = upstreamRes.headers.get('content-length');
-      if (segLen) res.setHeader('Content-Length', segLen);
-      const segRange = upstreamRes.headers.get('content-range');
-      if (segRange) res.setHeader('Content-Range', segRange);
-      res.setHeader('Cache-Control', 'public, max-age=10');
-      res.status(upstreamRes.status);
-      if (firstChunk && firstChunk.length) res.write(firstChunk);
-      while (true) {
-        const { value, done } = await reader.read();
-        if (done) break;
-        res.write(Buffer.from(value));
-      }
-      return res.end();
     }
 
     // --- Binary segments (.ts, .aac, .mp4, keys) — 302 REDIRECT ---
