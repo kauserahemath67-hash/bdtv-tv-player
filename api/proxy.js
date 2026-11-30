@@ -304,6 +304,29 @@ module.exports = async (req, res) => {
       return res.status(upstreamRes.status === 200 ? 200 : upstreamRes.status).send(rewritten);
     }
 
+    // --- Panel 2122 segments: pipe the bytes through this proxy ---
+    // The panel rejects segment requests from any network except the one
+    // that minted the session token, so a redirect would hand the player
+    // a URL it cannot use. For panel URLs only, stream the segment
+    // through; all other sources keep the zero-bandwidth 302 below.
+    if (isPanelUrl) {
+      res.setHeader('Access-Control-Allow-Origin', '*');
+      if (rawContentType) res.setHeader('Content-Type', rawContentType);
+      const segLen = upstreamRes.headers.get('content-length');
+      if (segLen) res.setHeader('Content-Length', segLen);
+      const segRange = upstreamRes.headers.get('content-range');
+      if (segRange) res.setHeader('Content-Range', segRange);
+      res.setHeader('Cache-Control', 'public, max-age=10');
+      res.status(upstreamRes.status);
+      if (firstChunk && firstChunk.length) res.write(firstChunk);
+      while (true) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        res.write(Buffer.from(value));
+      }
+      return res.end();
+    }
+
     // --- Binary segments (.ts, .aac, .mp4, keys) — 302 REDIRECT ---
     // Instead of piping video data through Vercel (which costs bandwidth),
     // redirect the client directly to the upstream source URL.
