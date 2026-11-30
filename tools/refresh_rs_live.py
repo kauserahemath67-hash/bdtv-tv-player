@@ -48,6 +48,9 @@ BD_ONLY_HOSTS = ("prod-linear-media.toffeelive.com",
                  "bldcmprod-cdn.toffeelive.com",
                  "toffeelive.com")
 FTPBD_MARK = "ftpbd"  # host substring of the never-touch panel
+PANEL_MARK = "103.151.60.162"  # panel-2122: its session-token links only
+# work for the network that minted them, so a panel main NEVER counts as
+# "alive" here — it is always replaced when RS offers a candidate.
 
 # DB name -> RS list names (normalised), in preference order.
 MANAGED = {
@@ -238,6 +241,7 @@ def process_channel(ch, rs_by):
         return "no RS candidate — unchanged"
 
     changed = False
+    panel_main = PANEL_MARK in host_of(cur)
     if cur and is_bd_only(cur):
         # BD-only current: unjudgeable from the runner. Rotate to RS's
         # fresh candidate when it differs; otherwise keep.
@@ -249,15 +253,16 @@ def process_channel(ch, rs_by):
             note = "rotated BD-only link to RS's current one"
         else:
             note = "BD-only link already matches RS — kept"
-    elif cur and proves_alive(cur):
+    elif cur and not panel_main and proves_alive(cur):
         note = "current main alive — kept"
     else:
-        # Current main dead (or missing): first candidate that proves
-        # alive wins; a BD-only candidate is accepted on RS's authority.
+        # Current main dead, missing, or a panel-2122 session link:
+        # first candidate that proves alive wins; a BD-only candidate
+        # is accepted on RS's authority.
         chosen = None
         bd_accepted = False
         for u in cands:
-            if u == cur:
+            if u == cur or PANEL_MARK in host_of(u):
                 continue
             if is_bd_only(u):
                 chosen, bd_accepted = u, True
