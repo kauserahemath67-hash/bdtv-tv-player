@@ -3463,7 +3463,7 @@
     "url": "http://103.151.60.162:2122/play/bxaa/web.m3u8?device=web-l86rzfyp&token=w.1795936853.o6us-nvn1nRIjCRVMEmVWQ",
     "is_pinned": false,
     "order": 264,
-    "status": "OFFLINE",
+    "status": "ONLINE",
     "manual_override": true,
     "use_proxy": false,
     "backup_url": "http://103.151.60.162:2122/play/bxaa/webabr.m3u8?device=web-l86rzfyp&token=w.1795936853.o6us-nvn1nRIjCRVMEmVWQ",
