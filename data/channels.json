@@ -4123,7 +4123,7 @@
     "name": "Zee Cinema",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
     "category": "Movies",
-    "url": "https://stream-through-spark.lovable.app/api/proxy?u=https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1796032834~Starts=1796029234~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=-wnt-R-53a-feJisgJEkFc2PHxkCwYniPaHiQfRyWHeneQvZWS7QtoN4zGRj-FU7bZjarxth5CF7wUipBws4Cg",
+    "url": "http://103.151.60.162:2122/play/bwx6/web.m3u8?device=web-l86rzfyp&token=w.1796067822.Jo689GjomNEJYx9YGhX-_3",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-256",
