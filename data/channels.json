@@ -1112,7 +1112,7 @@
     "name": "AWSN TV",
     "logo": "https://assets-prod.services.toffeelive.com/F9UM56ABalKyvLQIr9B1/posters/26081e64-671e-44a8-95ba-a692bfaae49c.jpeg",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/awsn/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/awsn/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-264",
@@ -1121,7 +1121,7 @@
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/awsn/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/awsn/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Ayna Tv",
@@ -1847,7 +1847,7 @@
     "name": "Sony Max 2",
     "logo": "https://yt3.googleusercontent.com/r7fi39b2G0g-xrHbziVK_V0rgQqwRqXRtSDuUaALPCL-41ayfqIs_m7tSGR1ZGXU76toUEU3wg=s900-c-k-c0x00ffffff-no-rj",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-65",
@@ -1856,7 +1856,7 @@
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Sony Movies",
@@ -1877,7 +1877,7 @@
     "name": "Sony PIX HD",
     "logo": "https://assets-prod.services.toffeelive.com/Ly6C-JQBv9knK3AHOjXt/posters/252e64ca-8d99-46e7-a951-e10c1703c11d.webp",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-301",
@@ -1886,13 +1886,13 @@
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Sony SAB HD",
     "logo": "https://assets-prod.services.toffeelive.com/ES55-JQBv9knK3AHNDWC/posters/13411be9-62b9-4a99-a062-b6e91dfb1099.webp",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-295",
@@ -1901,7 +1901,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Sony SET HD",
@@ -2012,7 +2012,7 @@
     "name": "Toffee Movies",
     "logo": "https://assets-prod.services.toffeelive.com/b60Ss5UBrjBfS2_RJPb8/posters/c68ede73-0be0-41b7-9130-9628a16f2feb.png",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-260",
@@ -2021,13 +2021,13 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Toffee TV",
     "logo": "https://assets-prod.services.toffeelive.com/DNMXs5UBm1RY_In7IJ72/posters/737b5c6e-8435-4cd8-81de-16a499fa6f4e.png",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-259",
@@ -2036,7 +2036,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "TRT World",
@@ -2057,7 +2057,7 @@
     "name": "Zee Anmol",
     "logo": "https://assets-prod.services.toffeelive.com/7x0Jd5YBEef-9-uVv_Gy/posters/f9c07bfc-9fde-40d0-91a1-e28c5840f400.png",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-289",
@@ -2066,7 +2066,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "ZEE Bangla",
@@ -2087,7 +2087,7 @@
     "name": "Zee Bangla E",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796023959930-725",
@@ -2096,7 +2096,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Zee Bangla Sonar",
@@ -2250,14 +2250,14 @@
     "name": "B4U Movies",
     "logo": "https://i.imgur.com/M9kMFJl.png",
     "category": "Movies",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-92",
     "order": 153,
     "manual_override": true,
     "use_proxy": false,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg",
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
     "proxy_referer": null,
     "proxy_user_agent": null
   },
@@ -3992,7 +3992,7 @@
     "name": "Zee Cafe",
     "logo": "https://assets-prod.services.toffeelive.com/U3QEd5YBcqxnFHJBpYzc/posters/8bc7ae1b-1a46-4b76-bdb1-13c7dbd3a95c.png",
     "category": "Movies",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-302",
@@ -4001,13 +4001,13 @@
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Zee Cinema",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
     "category": "Movies",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-256",
@@ -4016,7 +4016,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "&TV HD",
@@ -4089,7 +4089,7 @@
     "name": "Discovery Science",
     "logo": "https://assets-prod.services.toffeelive.com/AS6s-JQBv9knK3AHDTZb/posters/eab8fd0f-9351-464c-b45e-332f38b49f4b.webp",
     "category": "General",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_science/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_science/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-310",
@@ -4098,7 +4098,7 @@
     "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_science/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_science/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Discovery Turbo",
@@ -4276,7 +4276,7 @@
     "name": "B4U Music",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/e41d7120121fbc7f3fe1f07b30c737d2.png",
     "category": "Music & Radio",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_music/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_music/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-68",
@@ -4285,7 +4285,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_music/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_music/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "id": "ch-1794507563689",
@@ -4486,7 +4486,7 @@
     "name": "Discovery Kids",
     "logo": "https://assets-prod.services.toffeelive.com/1i6e-JQBv9knK3AHHTXR/posters/325887a7-84ea-4cf9-a6fd-6111ddc25671.webp",
     "category": "International",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1794166482825-287",
@@ -4495,7 +4495,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1796041828~Starts=1796038228~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=f6hLKtY7RXVujE9NRdEsNJZGdH9qZL1qKpiKW88XEFwmIaSpBELeys9YsONdAsqdPnvKEw06A9J49TTvTSfsDg"
+    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
     "name": "Dorama",
