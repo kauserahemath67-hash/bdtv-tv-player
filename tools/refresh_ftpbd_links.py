@@ -153,13 +153,28 @@ RS_RESOLVE = {
 }
 
 
-def fetch_text(url, timeout=25):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", "ignore"), resp.geturl()
+import time
 
 
-def fetch_json(url, timeout=25):
+def fetch_text(url, timeout=30, attempts=3):
+    """Fetch with retries — the FTPBD panel is a small BD server and
+    answers slowly or not at all on a first attempt from abroad
+    (one GitHub run connected in 1s, the next timed out at 25s).
+    A transient timeout must not kill the whole run."""
+    last = None
+    for i in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8", "ignore"), resp.geturl()
+        except Exception as e:
+            last = e
+            if i < attempts - 1:
+                time.sleep(5)
+    raise last
+
+
+def fetch_json(url, timeout=30):
     text, _ = fetch_text(url, timeout)
     return json.loads(text)
 
@@ -242,7 +257,7 @@ def refresh_ftpbd_links(channels):
         api = (FTPBD_BASE + "/dvlwebtv.php?action=stream&type=live&id=" +
                str(entry["stream_id"]) + "&ext=m3u8")
         try:
-            _text, final_url = fetch_text(api, timeout=20)
+            _text, final_url = fetch_text(api, timeout=20, attempts=2)
         except Exception as e:
             print(f"- FTPBD {ch['name']}: resolve failed ({e}) — unchanged")
             continue
