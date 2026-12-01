@@ -1868,7 +1868,7 @@
     "id": "ch-1794166482825-301",
     "order": 125,
     "manual_override": true,
-    "use_proxy": true,
+    "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bo7a/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU"
@@ -4096,7 +4096,7 @@
     "id": "ch-1794166482825-310",
     "order": 300,
     "manual_override": false,
-    "use_proxy": true,
+    "use_proxy": false,
     "proxy_referer": "https://alixbd.com/playlistconfig/",
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b7yb/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU"
