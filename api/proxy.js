@@ -326,6 +326,15 @@ module.exports = async (req, res) => {
       targetUrl = 'http://' + PANEL_HOST + '/play/' + fbStreamId + '/web.m3u8';
       rawTargetUrl = targetUrl;
       isPanelUrl = true;
+    } else if (targetUrl.includes('toffeelive.com')) {
+      // BD-only source: this server cannot fetch it (the CDN refuses
+      // non-Bangladesh connections), so hand the player the running link
+      // directly — it fetches from the viewer's own network, exactly as
+      // it did before the proxy was attached to this channel.
+      res.setHeader('Access-Control-Allow-Origin', '*');
+      res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+      res.setHeader('Location', targetUrl);
+      return res.status(302).end();
     }
   }
 
