@@ -1,323 +1,13 @@
 [
   {
-    "name": "Bahrain Sports 1",
-    "logo": "https://s3.aynaott.com/storage/0ec8d8b83b191cf915316a1751c8787e",
-    "category": "Sports",
-    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-88",
-    "order": 1
-  },
-  {
-    "name": "Bahrain Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_d0852f6f8708108efafbae1e1b32564f_playmist_bahrain_sports_1_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/BahrainSports2/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-89",
-    "order": 2
-  },
-  {
-    "name": "beIN SPORTS",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
-    "category": "Sports",
-    "url": "http://fl1.moveonjoy.com/BEIN_SPORTS/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-90",
-    "order": 3
-  },
-  {
-    "name": "Bein Sports 1",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_02eb54f07cbc8c01db3c545aca60d37c_playmist_4g.jpg",
-    "category": "Sports",
-    "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-91",
-    "order": 4
-  },
-  {
-    "name": "Bleav Football",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_c1c4607b44cda506121e777ebeafffce_playmist_bleav_football_400x400.jpg",
-    "category": "Sports",
-    "url": "https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-92",
-    "order": 5
-  },
-  {
-    "name": "Cricket Gold",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-93",
-    "order": 6
-  },
-  {
-    "name": "DD Sports",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c3b7a42d7ce8dd21ce151178bca8715d_playmist_dd_sports_400x400.jpg",
-    "category": "Sports",
-    "url": "https://cdn-6.pishow.tv/live/13/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-94",
-    "order": 7
-  },
-  {
-    "name": "Dubai Sports 1",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/dubaisports1/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-95",
-    "order": 8
-  },
-  {
-    "name": "Dubai Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_cf039e1adb9e7c68fe5db6edf7a45dff_playmist_dubai_sports_2_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/DubaiSports2/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-96",
-    "order": 9
-  },
-  {
-    "name": "Dubai Sports 3",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_254a740621cd7010c72d50aea5e78253_playmist_dubai_sports_3.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/DubaiSports3/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-97",
-    "order": 10
-  },
-  {
-    "name": "ESPN",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/espn/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-98",
-    "order": 11
-  },
-  {
-    "name": "FIFA+",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bcc9699c8a3c8faf509c92e9280e576f.jpg",
-    "category": "Sports",
-    "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-99",
-    "order": 12
-  },
-  {
-    "name": "Fox Sports 1",
-    "logo": "https://s3.aynaott.com/storage/75d182d517bbae0af248c5ee1a67f4d4",
-    "category": "Sports",
-    "url": "https://fl3.moveonjoy.com/FOX_Sports_1/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-100",
-    "order": 13
-  },
-  {
-    "name": "Fox Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1798e8f27d0dcf7ecfdbea8390ff4366_playmist_fox_sports_2400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvpass.org/live/FoxSports2/sd",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-101",
-    "order": 14
-  },
-  {
-    "name": "Goal TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_db46edea3e5aae6a063369b686c1192d_playmist_goal_tv_400x400.jpg",
-    "category": "Sports",
-    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-102",
-    "order": 15
-  },
-  {
-    "name": "KTV Sport Plus",
-    "logo": "https://s3.aynaott.com/storage/44c0d062e5dda8b8a4f2e9933165cd91",
-    "category": "Sports",
-    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-103",
-    "order": 16
-  },
-  {
-    "name": "Marquee Sports Network",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/d59971a29af79ba0f40aff4c18d29aae.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-104",
-    "order": 17
-  },
-  {
-    "name": "More Then Sports TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/3ce4f626598fec3837ba3f590e34005d.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/mtstv/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-105",
-    "order": 18
-  },
-  {
-    "name": "PTV Sports",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-106",
-    "order": 19
-  },
-  {
-    "name": "Sharjah Sports TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_3fb60482217bd1827b359461e167230d_playmist_sharjah_sports_tv400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/SharjahSportsTV/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-107",
-    "order": 20
-  },
-  {
-    "name": "Sports First TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1e8f6268734530db4020f0af078ed8cb_playmist_sports_first400x400.jpg",
-    "category": "Sports",
-    "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-108",
-    "order": 21
-  },
-  {
-    "name": "Sports Fishing TV",
-    "logo": "https://s3.aynaott.com/storage/52e9f8f5c78d59a205f0d2bd056d0869",
-    "category": "Sports",
-    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-109",
-    "order": 22
-  },
-  {
-    "name": "Sportv",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-06/images_6b43965cf8ff9e05973fde793d1ba4d2_playmist_sportv_logo_png_seeklogo_424355.png",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/shagor-backup/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-110",
-    "order": 23
-  },
-  {
-    "name": "Talk Sport",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/e190f393ddda707426d58a0f295bd7cd.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-111",
-    "order": 24
-  },
-  {
-    "name": "TNT Sport 1",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-112",
-    "order": 25
-  },
-  {
-    "name": "TSN 1",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_d165c628a0db9286da3914ca916a4971_playmist_tsn_1400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-113",
-    "order": 26
-  },
-  {
-    "name": "TSN 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_c92bf4f46958e65be6cc370e3fc1f0dd_playmist_tsn_2_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-114",
-    "order": 27
-  },
-  {
-    "name": "TSN 3",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-19/images_905f151dfde79e14a2b9e7b934683ba6_playmist_tsn3_300.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/tsn3/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-115",
-    "order": 28
-  },
-  {
-    "name": "Willow Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
-    "category": "Sports",
-    "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-116",
-    "order": 29
-  },
-  {
-    "name": "Willow TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-117",
-    "order": 30
-  },
-  {
-    "name": "Xtrem Sports",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e38c97217aa2b9b08475963910ec7e53_playmist_xtrem_sports400x400.png",
-    "category": "Sports",
-    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-118",
-    "order": 31
-  },
-  {
     "name": "Ananda TV",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg",
     "category": "Bangla",
     "url": "https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-0",
-    "order": 32
+    "id": "ch-1796132216569-0",
+    "order": 1
   },
   {
     "name": "Asian TV",
@@ -326,8 +16,8 @@
     "url": "https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-1",
-    "order": 33
+    "id": "ch-1796132216569-1",
+    "order": 2
   },
   {
     "name": "ATN Bangla",
@@ -336,8 +26,8 @@
     "url": "https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-2",
-    "order": 34
+    "id": "ch-1796132216569-2",
+    "order": 3
   },
   {
     "name": "ATN News",
@@ -346,8 +36,8 @@
     "url": "https://tvsen6.aynaott.com/da6WMXAk/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-3",
-    "order": 35
+    "id": "ch-1796132216569-3",
+    "order": 4
   },
   {
     "name": "Bangla TV",
@@ -356,8 +46,8 @@
     "url": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-4",
-    "order": 36
+    "id": "ch-1796132216569-4",
+    "order": 5
   },
   {
     "name": "Bangla Vision",
@@ -366,8 +56,8 @@
     "url": "https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-5",
-    "order": 37
+    "id": "ch-1796132216569-5",
+    "order": 6
   },
   {
     "name": "Bijoy TV",
@@ -376,8 +66,8 @@
     "url": "https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-6",
-    "order": 38
+    "id": "ch-1796132216569-6",
+    "order": 7
   },
   {
     "name": "Boishakhi TV",
@@ -386,8 +76,8 @@
     "url": "https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-7",
-    "order": 39
+    "id": "ch-1796132216569-7",
+    "order": 8
   },
   {
     "name": "BTV CTG",
@@ -396,8 +86,8 @@
     "url": "https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-8",
-    "order": 40
+    "id": "ch-1796132216569-8",
+    "order": 9
   },
   {
     "name": "BTV National",
@@ -406,8 +96,8 @@
     "url": "https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-9",
-    "order": 41
+    "id": "ch-1796132216569-9",
+    "order": 10
   },
   {
     "name": "BTV News",
@@ -416,8 +106,8 @@
     "url": "https://tvsen6.aynaott.com/tV8mB2zP7rX4kL1w/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-11",
-    "order": 42
+    "id": "ch-1796132216569-11",
+    "order": 11
   },
   {
     "name": "BTV World",
@@ -426,8 +116,8 @@
     "url": "https://tvsen6.aynaott.com/AQLYTPfXtjm5x7zj7AsM/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-12",
-    "order": 43
+    "id": "ch-1796132216569-12",
+    "order": 12
   },
   {
     "name": "Channel 24",
@@ -436,8 +126,8 @@
     "url": "https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-13",
-    "order": 44
+    "id": "ch-1796132216569-13",
+    "order": 13
   },
   {
     "name": "Channel 52",
@@ -446,8 +136,8 @@
     "url": "https://tvsen6.aynaott.com/channel52/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-14",
-    "order": 45
+    "id": "ch-1796132216569-14",
+    "order": 14
   },
   {
     "name": "Channel 9",
@@ -456,8 +146,8 @@
     "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-15",
-    "order": 46
+    "id": "ch-1796132216569-15",
+    "order": 15
   },
   {
     "name": "Channel I",
@@ -466,8 +156,8 @@
     "url": "https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-16",
-    "order": 47
+    "id": "ch-1796132216569-16",
+    "order": 16
   },
   {
     "name": "DBC News",
@@ -476,8 +166,8 @@
     "url": "https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-17",
-    "order": 48
+    "id": "ch-1796132216569-17",
+    "order": 17
   },
   {
     "name": "Deepto TV",
@@ -486,8 +176,8 @@
     "url": "https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-18",
-    "order": 49
+    "id": "ch-1796132216569-18",
+    "order": 18
   },
   {
     "name": "Desh TV",
@@ -496,8 +186,8 @@
     "url": "https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-19",
-    "order": 50
+    "id": "ch-1796132216569-19",
+    "order": 19
   },
   {
     "name": "Drama 24",
@@ -506,8 +196,8 @@
     "url": "https://vods2.aynaott.com/gseriesDrama/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-20",
-    "order": 51
+    "id": "ch-1796132216569-20",
+    "order": 20
   },
   {
     "name": "Ekattor TV",
@@ -516,8 +206,8 @@
     "url": "https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-21",
-    "order": 52
+    "id": "ch-1796132216569-21",
+    "order": 21
   },
   {
     "name": "Ekhon TV",
@@ -526,8 +216,8 @@
     "url": "https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-22",
-    "order": 53
+    "id": "ch-1796132216569-22",
+    "order": 22
   },
   {
     "name": "ETV",
@@ -536,8 +226,8 @@
     "url": "https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-23",
-    "order": 54
+    "id": "ch-1796132216569-23",
+    "order": 23
   },
   {
     "name": "Gazi TV",
@@ -546,8 +236,8 @@
     "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-24",
-    "order": 55
+    "id": "ch-1796132216569-24",
+    "order": 24
   },
   {
     "name": "Global TV",
@@ -556,8 +246,8 @@
     "url": "https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-25",
-    "order": 56
+    "id": "ch-1796132216569-25",
+    "order": 25
   },
   {
     "name": "IBTV USA",
@@ -566,8 +256,8 @@
     "url": "https://tvsen7.aynaott.com/ibtvusa/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-26",
-    "order": 57
+    "id": "ch-1796132216569-26",
+    "order": 26
   },
   {
     "name": "Independent TV",
@@ -576,8 +266,8 @@
     "url": "https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-27",
-    "order": 58
+    "id": "ch-1796132216569-27",
+    "order": 27
   },
   {
     "name": "Iqra Bangla",
@@ -586,8 +276,8 @@
     "url": "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-28",
-    "order": 59
+    "id": "ch-1796132216569-28",
+    "order": 28
   },
   {
     "name": "Jamuna TV",
@@ -596,8 +286,8 @@
     "url": "https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-29",
-    "order": 60
+    "id": "ch-1796132216569-29",
+    "order": 29
   },
   {
     "name": "Maasranga TV",
@@ -606,8 +296,8 @@
     "url": "https://tvsen6.aynaott.com/maasrangatv/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-30",
-    "order": 61
+    "id": "ch-1796132216569-30",
+    "order": 30
   },
   {
     "name": "MADANI TV",
@@ -616,8 +306,8 @@
     "url": "https://tvsen3.aynaott.com/z24qLsqV/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-31",
-    "order": 62
+    "id": "ch-1796132216569-31",
+    "order": 31
   },
   {
     "name": "Millennium TV",
@@ -626,8 +316,8 @@
     "url": "https://tvsen3.aynaott.com/NXHj9tpa/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-32",
-    "order": 63
+    "id": "ch-1796132216569-32",
+    "order": 32
   },
   {
     "name": "Mohona TV",
@@ -636,8 +326,8 @@
     "url": "https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-33",
-    "order": 64
+    "id": "ch-1796132216569-33",
+    "order": 33
   },
   {
     "name": "My TV",
@@ -646,8 +336,8 @@
     "url": "https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-34",
-    "order": 65
+    "id": "ch-1796132216569-34",
+    "order": 34
   },
   {
     "name": "News 24 BD",
@@ -656,8 +346,8 @@
     "url": "https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-35",
-    "order": 66
+    "id": "ch-1796132216569-35",
+    "order": 35
   },
   {
     "name": "NEXUS TV",
@@ -666,8 +356,8 @@
     "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-36",
-    "order": 67
+    "id": "ch-1796132216569-36",
+    "order": 36
   },
   {
     "name": "NTV",
@@ -676,8 +366,8 @@
     "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-37",
-    "order": 68
+    "id": "ch-1796132216569-37",
+    "order": 37
   },
   {
     "name": "NTV Europe",
@@ -686,8 +376,8 @@
     "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-38",
-    "order": 69
+    "id": "ch-1796132216569-38",
+    "order": 38
   },
   {
     "name": "Peace TV Bangla HD",
@@ -696,8 +386,8 @@
     "url": "https://tvsen3.aynaott.com/RxGdpyu5/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-39",
-    "order": 70
+    "id": "ch-1796132216569-39",
+    "order": 39
   },
   {
     "name": "RTV",
@@ -706,8 +396,8 @@
     "url": "https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-40",
-    "order": 71
+    "id": "ch-1796132216569-40",
+    "order": 40
   },
   {
     "name": "Rupshi Bangla",
@@ -716,8 +406,8 @@
     "url": "https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-41",
-    "order": 72
+    "id": "ch-1796132216569-41",
+    "order": 41
   },
   {
     "name": "SA TV",
@@ -726,8 +416,8 @@
     "url": "https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-42",
-    "order": 73
+    "id": "ch-1796132216569-42",
+    "order": 42
   },
   {
     "name": "Somoy TV",
@@ -736,8 +426,8 @@
     "url": "https://tvsen7.aynaott.com/Sports4/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-43",
-    "order": 74
+    "id": "ch-1796132216569-43",
+    "order": 43
   },
   {
     "name": "Star News",
@@ -746,8 +436,8 @@
     "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/1701.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-44",
-    "order": 75
+    "id": "ch-1796132216569-44",
+    "order": 44
   },
   {
     "name": "T Sports HD",
@@ -756,8 +446,8 @@
     "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-45",
-    "order": 76
+    "id": "ch-1796132216569-45",
+    "order": 45
   },
   {
     "name": "Thikana",
@@ -766,8 +456,8 @@
     "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-46",
-    "order": 77
+    "id": "ch-1796132216569-46",
+    "order": 46
   },
   {
     "name": "TIME TV USA",
@@ -776,8 +466,8 @@
     "url": "https://tvsen7.aynaott.com/timetv/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-47",
-    "order": 78
+    "id": "ch-1796132216569-47",
+    "order": 47
   },
   {
     "name": "USA TV",
@@ -786,8 +476,8 @@
     "url": "https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-48",
-    "order": 79
+    "id": "ch-1796132216569-48",
+    "order": 48
   },
   {
     "name": "ABC 7 Bay",
@@ -796,8 +486,8 @@
     "url": "https://content.uplynk.com/channel/ext/4413701bf5a1488db55b767f8ae9d4fa/kgo_24x7_news.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-49",
-    "order": 80
+    "id": "ch-1796132216569-49",
+    "order": 49
   },
   {
     "name": "ABC News",
@@ -806,8 +496,8 @@
     "url": "https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-50",
-    "order": 81
+    "id": "ch-1796132216569-50",
+    "order": 50
   },
   {
     "name": "ABN",
@@ -816,8 +506,8 @@
     "url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-51",
-    "order": 82
+    "id": "ch-1796132216569-51",
+    "order": 51
   },
   {
     "name": "Accu Weather",
@@ -826,8 +516,8 @@
     "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-52",
-    "order": 83
+    "id": "ch-1796132216569-52",
+    "order": 52
   },
   {
     "name": "Aljazeera News",
@@ -836,8 +526,8 @@
     "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-53",
-    "order": 84
+    "id": "ch-1796132216569-53",
+    "order": 53
   },
   {
     "name": "Amc",
@@ -846,8 +536,8 @@
     "url": "https://tvsen6.aynaott.com/amc/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-54",
-    "order": 85
+    "id": "ch-1796132216569-54",
+    "order": 54
   },
   {
     "name": "ANB News",
@@ -856,8 +546,8 @@
     "url": "https://tvsen6.aynaott.com/H5aeGVSjindex.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-55",
-    "order": 86
+    "id": "ch-1796132216569-55",
+    "order": 55
   },
   {
     "name": "BBC News",
@@ -866,8 +556,8 @@
     "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-56",
-    "order": 87
+    "id": "ch-1796132216569-56",
+    "order": 56
   },
   {
     "name": "Bharat Samachar",
@@ -876,8 +566,8 @@
     "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-57",
-    "order": 88
+    "id": "ch-1796132216569-57",
+    "order": 57
   },
   {
     "name": "Bloomberg TV",
@@ -886,8 +576,8 @@
     "url": "https://tvsen6.aynaott.com/bloombergtv/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-58",
-    "order": 89
+    "id": "ch-1796132216569-58",
+    "order": 58
   },
   {
     "name": "CBS TV",
@@ -896,8 +586,8 @@
     "url": "https://tvsen3.aynaott.com/34fJSjZP/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-59",
-    "order": 90
+    "id": "ch-1796132216569-59",
+    "order": 59
   },
   {
     "name": "CNBC TV",
@@ -906,8 +596,8 @@
     "url": "https://tvsen6.aynaott.com/cnbc/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-60",
-    "order": 91
+    "id": "ch-1796132216569-60",
+    "order": 60
   },
   {
     "name": "CNN",
@@ -916,8 +606,8 @@
     "url": "https://tvsen6.aynaott.com/cnn/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-61",
-    "order": 92
+    "id": "ch-1796132216569-61",
+    "order": 61
   },
   {
     "name": "CP 24",
@@ -926,8 +616,8 @@
     "url": "https://tvsen6.aynaott.com/cp24/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-62",
-    "order": 93
+    "id": "ch-1796132216569-62",
+    "order": 62
   },
   {
     "name": "Dubai TV",
@@ -936,8 +626,8 @@
     "url": "https://dmieigthvllta.cdn.mgmlcdn.com/dubaitvht/smil:dubaitv.stream.smil/chunklist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-63",
-    "order": 94
+    "id": "ch-1796132216569-63",
+    "order": 63
   },
   {
     "name": "DW News",
@@ -946,8 +636,8 @@
     "url": "https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-64",
-    "order": 95
+    "id": "ch-1796132216569-64",
+    "order": 64
   },
   {
     "name": "Fox 5",
@@ -956,8 +646,8 @@
     "url": "https://tvsen6.aynaott.com/fox5/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-65",
-    "order": 96
+    "id": "ch-1796132216569-65",
+    "order": 65
   },
   {
     "name": "Fox business",
@@ -966,8 +656,8 @@
     "url": "https://tvsen6.aynaott.com/foxbusiness/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-66",
-    "order": 97
+    "id": "ch-1796132216569-66",
+    "order": 66
   },
   {
     "name": "Fox News",
@@ -976,8 +666,8 @@
     "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-67",
-    "order": 98
+    "id": "ch-1796132216569-67",
+    "order": 67
   },
   {
     "name": "Fox Weather",
@@ -986,8 +676,8 @@
     "url": "https://247wlive.foxweather.com/stream/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-68",
-    "order": 99
+    "id": "ch-1796132216569-68",
+    "order": 68
   },
   {
     "name": "FX TV",
@@ -996,8 +686,8 @@
     "url": "https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-69",
-    "order": 100
+    "id": "ch-1796132216569-69",
+    "order": 69
   },
   {
     "name": "Hindi Khabar",
@@ -1006,8 +696,8 @@
     "url": "https://tvsen7.aynaott.com/HindiKhabar/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-70",
-    "order": 101
+    "id": "ch-1796132216569-70",
+    "order": 70
   },
   {
     "name": "India Today",
@@ -1016,8 +706,8 @@
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-71",
-    "order": 102
+    "id": "ch-1796132216569-71",
+    "order": 71
   },
   {
     "name": "Iran Press",
@@ -1026,8 +716,8 @@
     "url": "https://live.presstv.ir/hls/presstv_5_482/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-72",
-    "order": 103
+    "id": "ch-1796132216569-72",
+    "order": 72
   },
   {
     "name": "LIFE TIME",
@@ -1036,8 +726,8 @@
     "url": "https://tvsen7.aynaott.com/lifetime/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-73",
-    "order": 104
+    "id": "ch-1796132216569-73",
+    "order": 73
   },
   {
     "name": "MSNBC News",
@@ -1046,8 +736,8 @@
     "url": "https://tvsen6.aynaott.com/msnbc/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-74",
-    "order": 105
+    "id": "ch-1796132216569-74",
+    "order": 74
   },
   {
     "name": "MTV",
@@ -1056,8 +746,8 @@
     "url": "https://tvsen6.aynaott.com/mtv/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-75",
-    "order": 106
+    "id": "ch-1796132216569-75",
+    "order": 75
   },
   {
     "name": "News 1 India",
@@ -1066,8 +756,8 @@
     "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-76",
-    "order": 107
+    "id": "ch-1796132216569-76",
+    "order": 76
   },
   {
     "name": "News India 24x7",
@@ -1076,8 +766,8 @@
     "url": "https://tvsen3.aynaott.com/vG7Wpj7e/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-77",
-    "order": 108
+    "id": "ch-1796132216569-77",
+    "order": 77
   },
   {
     "name": "NFL Network",
@@ -1086,8 +776,8 @@
     "url": "https://tvsen6.aynaott.com/nfl/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-78",
-    "order": 109
+    "id": "ch-1796132216569-78",
+    "order": 78
   },
   {
     "name": "Republic TV Bharat",
@@ -1096,8 +786,8 @@
     "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-79",
-    "order": 110
+    "id": "ch-1796132216569-79",
+    "order": 79
   },
   {
     "name": "Sadhna Prime News",
@@ -1106,8 +796,8 @@
     "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-80",
-    "order": 111
+    "id": "ch-1796132216569-80",
+    "order": 80
   },
   {
     "name": "Sky News",
@@ -1116,8 +806,8 @@
     "url": "https://tvsen5.aynaott.com/skynews/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-81",
-    "order": 112
+    "id": "ch-1796132216569-81",
+    "order": 81
   },
   {
     "name": "Sky News Weather",
@@ -1126,8 +816,8 @@
     "url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-82",
-    "order": 113
+    "id": "ch-1796132216569-82",
+    "order": 82
   },
   {
     "name": "TRT World",
@@ -1136,8 +826,8 @@
     "url": "https://tvsen7.aynaott.com/TRTWorldHD/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-83",
-    "order": 114
+    "id": "ch-1796132216569-83",
+    "order": 83
   },
   {
     "name": "TV9 Bharatvarsh",
@@ -1146,8 +836,8 @@
     "url": "https://tvsen3.aynaott.com/v9NqPxRd/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-84",
-    "order": 115
+    "id": "ch-1796132216569-84",
+    "order": 84
   },
   {
     "name": "VTV USA",
@@ -1156,8 +846,8 @@
     "url": "https://tvsen7.aynaott.com/vtvusa/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-85",
-    "order": 116
+    "id": "ch-1796132216569-85",
+    "order": 85
   },
   {
     "name": "Weather SPY",
@@ -1166,8 +856,8 @@
     "url": "https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-86",
-    "order": 117
+    "id": "ch-1796132216569-86",
+    "order": 86
   },
   {
     "name": "Wion",
@@ -1176,7 +866,317 @@
     "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-87",
+    "id": "ch-1796132216569-87",
+    "order": 87
+  },
+  {
+    "name": "Bahrain Sports 1",
+    "logo": "https://s3.aynaott.com/storage/0ec8d8b83b191cf915316a1751c8787e",
+    "category": "Sports",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-88",
+    "order": 88
+  },
+  {
+    "name": "Bahrain Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_d0852f6f8708108efafbae1e1b32564f_playmist_bahrain_sports_1_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/BahrainSports2/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-89",
+    "order": 89
+  },
+  {
+    "name": "beIN SPORTS",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
+    "category": "Sports",
+    "url": "http://fl1.moveonjoy.com/BEIN_SPORTS/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-90",
+    "order": 90
+  },
+  {
+    "name": "Bein Sports 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_02eb54f07cbc8c01db3c545aca60d37c_playmist_4g.jpg",
+    "category": "Sports",
+    "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-91",
+    "order": 91
+  },
+  {
+    "name": "Bleav Football",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_c1c4607b44cda506121e777ebeafffce_playmist_bleav_football_400x400.jpg",
+    "category": "Sports",
+    "url": "https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-92",
+    "order": 92
+  },
+  {
+    "name": "Cricket Gold",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-93",
+    "order": 93
+  },
+  {
+    "name": "DD Sports",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c3b7a42d7ce8dd21ce151178bca8715d_playmist_dd_sports_400x400.jpg",
+    "category": "Sports",
+    "url": "https://cdn-6.pishow.tv/live/13/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-94",
+    "order": 94
+  },
+  {
+    "name": "Dubai Sports 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/dubaisports1/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-95",
+    "order": 95
+  },
+  {
+    "name": "Dubai Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_cf039e1adb9e7c68fe5db6edf7a45dff_playmist_dubai_sports_2_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/DubaiSports2/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-96",
+    "order": 96
+  },
+  {
+    "name": "Dubai Sports 3",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_254a740621cd7010c72d50aea5e78253_playmist_dubai_sports_3.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/DubaiSports3/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-97",
+    "order": 97
+  },
+  {
+    "name": "ESPN",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/espn/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-98",
+    "order": 98
+  },
+  {
+    "name": "FIFA+",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bcc9699c8a3c8faf509c92e9280e576f.jpg",
+    "category": "Sports",
+    "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-99",
+    "order": 99
+  },
+  {
+    "name": "Fox Sports 1",
+    "logo": "https://s3.aynaott.com/storage/75d182d517bbae0af248c5ee1a67f4d4",
+    "category": "Sports",
+    "url": "https://fl3.moveonjoy.com/FOX_Sports_1/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-100",
+    "order": 100
+  },
+  {
+    "name": "Fox Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1798e8f27d0dcf7ecfdbea8390ff4366_playmist_fox_sports_2400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvpass.org/live/FoxSports2/sd",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-101",
+    "order": 101
+  },
+  {
+    "name": "Goal TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_db46edea3e5aae6a063369b686c1192d_playmist_goal_tv_400x400.jpg",
+    "category": "Sports",
+    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-102",
+    "order": 102
+  },
+  {
+    "name": "KTV Sport Plus",
+    "logo": "https://s3.aynaott.com/storage/44c0d062e5dda8b8a4f2e9933165cd91",
+    "category": "Sports",
+    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-103",
+    "order": 103
+  },
+  {
+    "name": "Marquee Sports Network",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/d59971a29af79ba0f40aff4c18d29aae.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-104",
+    "order": 104
+  },
+  {
+    "name": "More Then Sports TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/3ce4f626598fec3837ba3f590e34005d.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/mtstv/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-105",
+    "order": 105
+  },
+  {
+    "name": "PTV Sports",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-106",
+    "order": 106
+  },
+  {
+    "name": "Sharjah Sports TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_3fb60482217bd1827b359461e167230d_playmist_sharjah_sports_tv400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/SharjahSportsTV/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-107",
+    "order": 107
+  },
+  {
+    "name": "Sports First TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1e8f6268734530db4020f0af078ed8cb_playmist_sports_first400x400.jpg",
+    "category": "Sports",
+    "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-108",
+    "order": 108
+  },
+  {
+    "name": "Sports Fishing TV",
+    "logo": "https://s3.aynaott.com/storage/52e9f8f5c78d59a205f0d2bd056d0869",
+    "category": "Sports",
+    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-109",
+    "order": 109
+  },
+  {
+    "name": "Sportv",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-06/images_6b43965cf8ff9e05973fde793d1ba4d2_playmist_sportv_logo_png_seeklogo_424355.png",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/shagor-backup/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-110",
+    "order": 110
+  },
+  {
+    "name": "Talk Sport",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/e190f393ddda707426d58a0f295bd7cd.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-111",
+    "order": 111
+  },
+  {
+    "name": "TNT Sport 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-112",
+    "order": 112
+  },
+  {
+    "name": "TSN 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_d165c628a0db9286da3914ca916a4971_playmist_tsn_1400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-113",
+    "order": 113
+  },
+  {
+    "name": "TSN 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_c92bf4f46958e65be6cc370e3fc1f0dd_playmist_tsn_2_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-114",
+    "order": 114
+  },
+  {
+    "name": "TSN 3",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-19/images_905f151dfde79e14a2b9e7b934683ba6_playmist_tsn3_300.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/tsn3/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-115",
+    "order": 115
+  },
+  {
+    "name": "Willow Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
+    "category": "Sports",
+    "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-116",
+    "order": 116
+  },
+  {
+    "name": "Willow TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-117",
+    "order": 117
+  },
+  {
+    "name": "Xtrem Sports",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e38c97217aa2b9b08475963910ec7e53_playmist_xtrem_sports400x400.png",
+    "category": "Sports",
+    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-118",
     "order": 118
   },
   {
@@ -1186,7 +1186,7 @@
     "url": "https://tvsen7.aynaott.com/AssamTalks/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-119",
+    "id": "ch-1796132216569-119",
     "order": 119
   },
   {
@@ -1196,7 +1196,7 @@
     "url": "https://tvsen5.aynaott.com/u3LkNQ7UHhFX/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-120",
+    "id": "ch-1796132216569-120",
     "order": 120
   },
   {
@@ -1206,7 +1206,7 @@
     "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-121",
+    "id": "ch-1796132216569-121",
     "order": 121
   },
   {
@@ -1216,7 +1216,7 @@
     "url": "https://tvsen6.aynaott.com/dhoom/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-122",
+    "id": "ch-1796132216569-122",
     "order": 122
   },
   {
@@ -1226,7 +1226,7 @@
     "url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-123",
+    "id": "ch-1796132216569-123",
     "order": 123
   },
   {
@@ -1236,7 +1236,7 @@
     "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-124",
+    "id": "ch-1796132216569-124",
     "order": 124
   },
   {
@@ -1246,7 +1246,7 @@
     "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-125",
+    "id": "ch-1796132216569-125",
     "order": 125
   },
   {
@@ -1256,7 +1256,7 @@
     "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-126",
+    "id": "ch-1796132216569-126",
     "order": 126
   },
   {
@@ -1266,7 +1266,7 @@
     "url": "https://tvsen6.aynaott.com/xjkX3euD/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-127",
+    "id": "ch-1796132216569-127",
     "order": 127
   },
   {
@@ -1276,7 +1276,7 @@
     "url": "https://tvsen6.aynaott.com/Xehy3ZqZ/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-128",
+    "id": "ch-1796132216569-128",
     "order": 128
   },
   {
@@ -1286,7 +1286,7 @@
     "url": "https://tvsen5.aynaott.com/qRHda6ax/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-129",
+    "id": "ch-1796132216569-129",
     "order": 129
   },
   {
@@ -1296,7 +1296,7 @@
     "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-130",
+    "id": "ch-1796132216569-130",
     "order": 130
   },
   {
@@ -1306,7 +1306,7 @@
     "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-131",
+    "id": "ch-1796132216569-131",
     "order": 131
   },
   {
@@ -1316,7 +1316,7 @@
     "url": "https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-132",
+    "id": "ch-1796132216569-132",
     "order": 132
   },
   {
@@ -1326,7 +1326,7 @@
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-133",
+    "id": "ch-1796132216569-133",
     "order": 133
   },
   {
@@ -1336,7 +1336,7 @@
     "url": "https://tvsen6.aynaott.com/DpPnXP9r/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-134",
+    "id": "ch-1796132216569-134",
     "order": 134
   },
   {
@@ -1346,7 +1346,7 @@
     "url": "https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-135",
+    "id": "ch-1796132216569-135",
     "order": 135
   },
   {
@@ -1356,7 +1356,7 @@
     "url": "https://tvsen3.aynaott.com/jzT482XQ/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-136",
+    "id": "ch-1796132216569-136",
     "order": 136
   },
   {
@@ -1366,7 +1366,7 @@
     "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-137",
+    "id": "ch-1796132216569-137",
     "order": 137
   },
   {
@@ -1376,7 +1376,7 @@
     "url": "https://tvsen3.aynaott.com/zmcc2Yy4/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-138",
+    "id": "ch-1796132216569-138",
     "order": 138
   },
   {
@@ -1386,7 +1386,7 @@
     "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-139",
+    "id": "ch-1796132216569-139",
     "order": 139
   },
   {
@@ -1396,7 +1396,7 @@
     "url": "https://tvsen3.aynaott.com/qCrLpS9v/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-140",
+    "id": "ch-1796132216569-140",
     "order": 140
   },
   {
@@ -1406,7 +1406,7 @@
     "url": "https://tvsen6.aynaott.com/andpictureshd/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-141",
+    "id": "ch-1796132216569-141",
     "order": 141
   },
   {
@@ -1416,7 +1416,7 @@
     "url": "https://tvsen6.aynaott.com/AndTV/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-142",
+    "id": "ch-1796132216569-142",
     "order": 142
   },
   {
@@ -1426,7 +1426,7 @@
     "url": "https://tvsen6.aynaott.com/B4UHitz/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-143",
+    "id": "ch-1796132216569-143",
     "order": 143
   },
   {
@@ -1436,7 +1436,7 @@
     "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-144",
+    "id": "ch-1796132216569-144",
     "order": 144
   },
   {
@@ -1446,7 +1446,7 @@
     "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-145",
+    "id": "ch-1796132216569-145",
     "order": 145
   },
   {
@@ -1456,7 +1456,7 @@
     "url": "https://tvsen3.aynaott.com/cXpKEQ8U/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-146",
+    "id": "ch-1796132216569-146",
     "order": 146
   },
   {
@@ -1466,7 +1466,7 @@
     "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-147",
+    "id": "ch-1796132216569-147",
     "order": 147
   },
   {
@@ -1476,7 +1476,7 @@
     "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-148",
+    "id": "ch-1796132216569-148",
     "order": 148
   },
   {
@@ -1486,7 +1486,7 @@
     "url": "https://tvsen6.aynascope.com/F4Z6es8E/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-149",
+    "id": "ch-1796132216569-149",
     "order": 149
   },
   {
@@ -1496,7 +1496,7 @@
     "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-150",
+    "id": "ch-1796132216569-150",
     "order": 150
   },
   {
@@ -1506,7 +1506,7 @@
     "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-151",
+    "id": "ch-1796132216569-151",
     "order": 151
   },
   {
@@ -1516,7 +1516,7 @@
     "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-152",
+    "id": "ch-1796132216569-152",
     "order": 152
   },
   {
@@ -1526,7 +1526,7 @@
     "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-153",
+    "id": "ch-1796132216569-153",
     "order": 153
   },
   {
@@ -1536,7 +1536,7 @@
     "url": "https://tvsen3.aynaott.com/u2VhUFwF/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-154",
+    "id": "ch-1796132216569-154",
     "order": 154
   },
   {
@@ -1546,7 +1546,7 @@
     "url": "https://tvsen6.aynaott.com/6XDrdRHa/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-155",
+    "id": "ch-1796132216569-155",
     "order": 155
   },
   {
@@ -1556,7 +1556,7 @@
     "url": "https://vods2.aynaott.com/hindimovies/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-156",
+    "id": "ch-1796132216569-156",
     "order": 156
   },
   {
@@ -1566,7 +1566,7 @@
     "url": "https://tvsen6.aynaott.com/vhu6qz5N/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-157",
+    "id": "ch-1796132216569-157",
     "order": 157
   },
   {
@@ -1576,7 +1576,7 @@
     "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-158",
+    "id": "ch-1796132216569-158",
     "order": 158
   },
   {
@@ -1586,7 +1586,7 @@
     "url": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-159",
+    "id": "ch-1796132216569-159",
     "order": 159
   },
   {
@@ -1596,7 +1596,7 @@
     "url": "https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-160",
+    "id": "ch-1796132216569-160",
     "order": 160
   },
   {
@@ -1606,7 +1606,7 @@
     "url": "https://tvsen6.aynaott.com/pwVHY93j/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-161",
+    "id": "ch-1796132216569-161",
     "order": 161
   },
   {
@@ -1616,7 +1616,7 @@
     "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-162",
+    "id": "ch-1796132216569-162",
     "order": 162
   },
   {
@@ -1626,7 +1626,7 @@
     "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-163",
+    "id": "ch-1796132216569-163",
     "order": 163
   },
   {
@@ -1636,7 +1636,7 @@
     "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-164",
+    "id": "ch-1796132216569-164",
     "order": 164
   },
   {
@@ -1646,7 +1646,7 @@
     "url": "https://live.zoomnews.info/live/Zoom_playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-165",
+    "id": "ch-1796132216569-165",
     "order": 165
   },
   {
@@ -1656,7 +1656,7 @@
     "url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-166",
+    "id": "ch-1796132216569-166",
     "order": 166
   },
   {
@@ -1666,7 +1666,7 @@
     "url": "https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-167",
+    "id": "ch-1796132216569-167",
     "order": 167
   },
   {
@@ -1676,7 +1676,7 @@
     "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-169",
+    "id": "ch-1796132216569-169",
     "order": 168
   },
   {
@@ -1686,7 +1686,7 @@
     "url": "https://tvsen3.aynaott.com/zZ6EndAn/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-170",
+    "id": "ch-1796132216569-170",
     "order": 169
   },
   {
@@ -1696,7 +1696,7 @@
     "url": "https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-171",
+    "id": "ch-1796132216569-171",
     "order": 170
   },
   {
@@ -1706,7 +1706,7 @@
     "url": "https://tvsen3.aynaott.com/AXsdcQ8A/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-172",
+    "id": "ch-1796132216569-172",
     "order": 171
   },
   {
@@ -1716,7 +1716,7 @@
     "url": "https://tvsen6.aynaott.com/cgtnDocumentary/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-173",
+    "id": "ch-1796132216569-173",
     "order": 172
   },
   {
@@ -1726,7 +1726,7 @@
     "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-174",
+    "id": "ch-1796132216569-174",
     "order": 173
   },
   {
@@ -1736,7 +1736,7 @@
     "url": "https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-175",
+    "id": "ch-1796132216569-175",
     "order": 174
   },
   {
@@ -1746,7 +1746,7 @@
     "url": "https://tvsen3.aynaott.com/s2FwmdbM/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-176",
+    "id": "ch-1796132216569-176",
     "order": 175
   },
   {
@@ -1756,7 +1756,7 @@
     "url": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-177",
+    "id": "ch-1796132216569-177",
     "order": 176
   },
   {
@@ -1766,7 +1766,7 @@
     "url": "https://tvsen3.aynaott.com/9tYGMmMS/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-179",
+    "id": "ch-1796132216569-179",
     "order": 177
   },
   {
@@ -1776,7 +1776,7 @@
     "url": "https://tvsen6.aynaott.com/DreamTurk/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-180",
+    "id": "ch-1796132216569-180",
     "order": 178
   },
   {
@@ -1786,7 +1786,7 @@
     "url": "https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-181",
+    "id": "ch-1796132216569-181",
     "order": 179
   },
   {
@@ -1796,7 +1796,7 @@
     "url": "https://tvsen3.aynaott.com/7hm4TfVp/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-182",
+    "id": "ch-1796132216569-182",
     "order": 180
   },
   {
@@ -1806,7 +1806,7 @@
     "url": "https://tvsen7.aynaott.com/hbo/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-183",
+    "id": "ch-1796132216569-183",
     "order": 181
   },
   {
@@ -1816,7 +1816,7 @@
     "url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-184",
+    "id": "ch-1796132216569-184",
     "order": 182
   },
   {
@@ -1826,7 +1826,7 @@
     "url": "https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-185",
+    "id": "ch-1796132216569-185",
     "order": 183
   },
   {
@@ -1836,7 +1836,7 @@
     "url": "https://tvsen3.aynaott.com/np3JstRE/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-186",
+    "id": "ch-1796132216569-186",
     "order": 184
   },
   {
@@ -1846,7 +1846,7 @@
     "url": "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-187",
+    "id": "ch-1796132216569-187",
     "order": 185
   },
   {
@@ -1856,7 +1856,7 @@
     "url": "https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-188",
+    "id": "ch-1796132216569-188",
     "order": 186
   },
   {
@@ -1866,7 +1866,7 @@
     "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-189",
+    "id": "ch-1796132216569-189",
     "order": 187
   },
   {
@@ -1876,7 +1876,7 @@
     "url": "https://tvsen6.aynaott.com/pitaara/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-190",
+    "id": "ch-1796132216569-190",
     "order": 188
   },
   {
@@ -1886,7 +1886,7 @@
     "url": "https://tvsen3.aynaott.com/GPHeknR5/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-191",
+    "id": "ch-1796132216569-191",
     "order": 189
   },
   {
@@ -1896,7 +1896,7 @@
     "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-192",
+    "id": "ch-1796132216569-192",
     "order": 190
   },
   {
@@ -1906,7 +1906,7 @@
     "url": "https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-193",
+    "id": "ch-1796132216569-193",
     "order": 191
   },
   {
@@ -1916,7 +1916,7 @@
     "url": "https://tvsen6.aynaott.com/revolt/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-194",
+    "id": "ch-1796132216569-194",
     "order": 192
   },
   {
@@ -1926,7 +1926,7 @@
     "url": "https://tvsen6.aynaott.com/syfy/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-195",
+    "id": "ch-1796132216569-195",
     "order": 193
   },
   {
@@ -1936,7 +1936,7 @@
     "url": "https://tvsen6.aynaott.com/tbs/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-196",
+    "id": "ch-1796132216569-196",
     "order": 194
   },
   {
@@ -1946,7 +1946,7 @@
     "url": "https://tvsen3.aynaott.com/EJagkNL2/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-197",
+    "id": "ch-1796132216569-197",
     "order": 195
   },
   {
@@ -1956,7 +1956,7 @@
     "url": "https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-198",
+    "id": "ch-1796132216569-198",
     "order": 196
   },
   {
@@ -1966,7 +1966,7 @@
     "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-199",
+    "id": "ch-1796132216569-199",
     "order": 197
   },
   {
@@ -1976,7 +1976,7 @@
     "url": "https://tvsen6.aynaott.com/tvone/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-200",
+    "id": "ch-1796132216569-200",
     "order": 198
   },
   {
@@ -1986,7 +1986,7 @@
     "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-201",
+    "id": "ch-1796132216569-201",
     "order": 199
   },
   {
@@ -1996,7 +1996,7 @@
     "url": "https://muzzik-live.morescreens.com/mts-5/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-202",
+    "id": "ch-1796132216569-202",
     "order": 200
   },
   {
@@ -2006,7 +2006,7 @@
     "url": "https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-203",
+    "id": "ch-1796132216569-203",
     "order": 201
   },
   {
@@ -2016,7 +2016,7 @@
     "url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-204",
+    "id": "ch-1796132216569-204",
     "order": 202
   },
   {
@@ -2026,7 +2026,7 @@
     "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-205",
+    "id": "ch-1796132216569-205",
     "order": 203
   },
   {
@@ -2036,7 +2036,7 @@
     "url": "https://s.emisoras.tv:8081/diostevekids/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-206",
+    "id": "ch-1796132216569-206",
     "order": 204
   },
   {
@@ -2046,7 +2046,7 @@
     "url": "https://tvsen5.aynaott.com/discoveryfamily/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-207",
+    "id": "ch-1796132216569-207",
     "order": 205
   },
   {
@@ -2056,7 +2056,7 @@
     "url": "https://tvsen7.aynaott.com/disney/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-208",
+    "id": "ch-1796132216569-208",
     "order": 206
   },
   {
@@ -2066,7 +2066,7 @@
     "url": "https://tvsen5.aynaott.com/disneyxd/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-209",
+    "id": "ch-1796132216569-209",
     "order": 207
   },
   {
@@ -2076,7 +2076,7 @@
     "url": "https://tvsen3.aynaott.com/25FZdZrX/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-210",
+    "id": "ch-1796132216569-210",
     "order": 208
   },
   {
@@ -2086,7 +2086,7 @@
     "url": "https://tvsen6.aynaott.com/KidsPrangTV/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-211",
+    "id": "ch-1796132216569-211",
     "order": 209
   },
   {
@@ -2096,7 +2096,7 @@
     "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-212",
+    "id": "ch-1796132216569-212",
     "order": 210
   },
   {
@@ -2106,7 +2106,7 @@
     "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-213",
+    "id": "ch-1796132216569-213",
     "order": 211
   },
   {
@@ -2116,7 +2116,7 @@
     "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-214",
+    "id": "ch-1796132216569-214",
     "order": 212
   },
   {
@@ -2126,7 +2126,7 @@
     "url": "https://tvsen7.aynaott.com/skycinemanimation/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-215",
+    "id": "ch-1796132216569-215",
     "order": 213
   },
   {
@@ -2136,7 +2136,7 @@
     "url": "https://tvsen7.aynaott.com/teennick/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-216",
+    "id": "ch-1796132216569-216",
     "order": 214
   },
   {
@@ -2146,7 +2146,7 @@
     "url": "https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-217",
+    "id": "ch-1796132216569-217",
     "order": 215
   },
   {
@@ -2156,7 +2156,7 @@
     "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-218",
+    "id": "ch-1796132216569-218",
     "order": 216
   },
   {
@@ -2166,7 +2166,7 @@
     "url": "https://cdn-4.pishow.tv/live/229/master.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-219",
+    "id": "ch-1796132216569-219",
     "order": 217
   },
   {
@@ -2176,68 +2176,8 @@
     "url": "https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-220",
+    "id": "ch-1796132216569-220",
     "order": 218
-  },
-  {
-    "name": "Eman Channel",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2b834d3ec5f27714e6bee18647528e0a_playmist_eman_channel_400x400.jpg",
-    "category": "Religious",
-    "url": "https://tvsen3.aynaott.com/WHy6ffXz/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-222",
-    "order": 219
-  },
-  {
-    "name": "Islam TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg",
-    "category": "Religious",
-    "url": "https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-226",
-    "order": 220
-  },
-  {
-    "name": "Quran",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_17ed47c6328295747a22ccdc939f9f0c_playmist_quran_400x400.jpg",
-    "category": "Religious",
-    "url": "https://tvsen6.aynaott.com/qurantv/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-228",
-    "order": 221
-  },
-  {
-    "name": "RTV Islam",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_04fcc2bbcd3f26e7ce92bafd7edb339c_playmist_rtv_islam.jpg",
-    "category": "Religious",
-    "url": "https://protokolldns.xyz/rtvislamweb554/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-229",
-    "order": 222
-  },
-  {
-    "name": "SUNNAH",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_ba5c1233618589587536727ce37199a2_playmist_sunnah_400x400.jpg",
-    "category": "Religious",
-    "url": "https://tvsen6.aynaott.com/sunnahtv/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-231",
-    "order": 223
-  },
-  {
-    "name": "TAQBEER",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bd701c683948a2e3ab1ca46d9e5e0b76.jpg",
-    "category": "Religious",
-    "url": "https://tvsen7.aynaott.com/takbeer/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132172648-232",
-    "order": 224
   },
   {
     "name": "Discover Pikstan",
@@ -2246,8 +2186,18 @@
     "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-221",
-    "order": 225
+    "id": "ch-1796132216569-221",
+    "order": 219
+  },
+  {
+    "name": "Eman Channel",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2b834d3ec5f27714e6bee18647528e0a_playmist_eman_channel_400x400.jpg",
+    "category": "Religious",
+    "url": "https://tvsen3.aynaott.com/WHy6ffXz/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-222",
+    "order": 220
   },
   {
     "name": "Geo ENT",
@@ -2256,8 +2206,8 @@
     "url": "https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-224",
-    "order": 226
+    "id": "ch-1796132216569-224",
+    "order": 221
   },
   {
     "name": "Hum TV",
@@ -2266,8 +2216,18 @@
     "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-225",
-    "order": 227
+    "id": "ch-1796132216569-225",
+    "order": 222
+  },
+  {
+    "name": "Islam TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg",
+    "category": "Religious",
+    "url": "https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-226",
+    "order": 223
   },
   {
     "name": "Oman Sports TV HD",
@@ -2276,7 +2236,47 @@
     "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-227",
+    "id": "ch-1796132216569-227",
+    "order": 224
+  },
+  {
+    "name": "Quran",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_17ed47c6328295747a22ccdc939f9f0c_playmist_quran_400x400.jpg",
+    "category": "Religious",
+    "url": "https://tvsen6.aynaott.com/qurantv/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-228",
+    "order": 225
+  },
+  {
+    "name": "RTV Islam",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_04fcc2bbcd3f26e7ce92bafd7edb339c_playmist_rtv_islam.jpg",
+    "category": "Religious",
+    "url": "https://protokolldns.xyz/rtvislamweb554/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-229",
+    "order": 226
+  },
+  {
+    "name": "SUNNAH",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_ba5c1233618589587536727ce37199a2_playmist_sunnah_400x400.jpg",
+    "category": "Religious",
+    "url": "https://tvsen6.aynaott.com/sunnahtv/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-231",
+    "order": 227
+  },
+  {
+    "name": "TAQBEER",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bd701c683948a2e3ab1ca46d9e5e0b76.jpg",
+    "category": "Religious",
+    "url": "https://tvsen7.aynaott.com/takbeer/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-232",
     "order": 228
   },
   {
@@ -2286,7 +2286,7 @@
     "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
-    "id": "ch-1796132172648-233",
+    "id": "ch-1796132216569-233",
     "order": 229
   }
 ]
