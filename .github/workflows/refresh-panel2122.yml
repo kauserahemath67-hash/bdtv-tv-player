@@ -8,26 +8,53 @@ on:
 permissions:
   contents: write
 
+# All three link bots write the same data/channels.json. This shared
+# group makes GitHub run them one at a time instead of letting two
+# runs race and the loser's push get rejected.
+concurrency:
+  group: bdtv-data-writers
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out the data-storage branch
+      - name: Check out the data branch
         uses: actions/checkout@v4
         with:
           ref: data-storage
 
-      - name: Refresh panel 2122 tokens in data/channels.json
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh panel 2122 tokens and links
         run: python3 tools/refresh_panel2122.py data/channels.json
 
-      - name: Commit and push if anything changed
+      - name: Commit if anything changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -z "$(git status --porcelain -- data/channels.json)" ]; then
-            echo "No changes - panel tokens already fresh."
-          else
-            git add data/channels.json
-            git commit -m "chore: refresh panel 2122 tokens"
-            git push origin HEAD:data-storage
+          if git diff --quiet -- data/channels.json; then
+            echo "No changes."
+            exit 0
           fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/channels.json
+          git commit -m "chore: refresh panel 2122 tokens"
+          for i in 1 2 3; do
+            if git push origin HEAD:data-storage; then
+              echo "Pushed."
+              exit 0
+            fi
+            echo "Push rejected (another writer landed first) - rebasing and retrying..."
+            git fetch origin data-storage
+            if ! git rebase origin/data-storage; then
+              git rebase --abort
+              echo "Rebase conflict - leaving this run unshipped; the next run starts fresh."
+              exit 1
+            fi
+            sleep 5
+          done
+          echo "Push still failing after retries."
+          exit 1
