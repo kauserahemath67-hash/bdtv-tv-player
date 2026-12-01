@@ -760,7 +760,7 @@ class IPTVPlayer {
                 console.log('[AutoProxyFallback] Stream blocked or CORS failed, switching to Server HLS Proxy...');
                 networkRecoveryCount = 0;
                 ch.use_proxy = true;
-                const proxyUrl = `/api/proxy?ch=${encodeURIComponent(ch.id)}`;
+                const proxyUrl = `/api/proxy?ch=${encodeURIComponent(ch.id)}&fb=1`;
                 try { this.hls.destroy(); } catch(e) {}
                 this.hls = null;
                 this.initHLS();
@@ -1007,8 +1007,9 @@ class IPTVPlayer {
       // list), so every later play starts at the proxy too.
       const proxyFirst = channel.use_proxy && channel.id;
       const rawPlayUrl = proxyFirst
-        ? `https://bdtv-app.vercel.app/api/proxy?ch=${encodeURIComponent(channel.id)}`
+        ? `https://bdtv-app.vercel.app/api/proxy?ch=${encodeURIComponent(channel.id)}${channel._fbNext ? '&fb=1' : ''}`
         : (channel.play_url || channel.url);
+      if (proxyFirst) channel._fbNext = false;
       const cleanUrl = rawPlayUrl.replace(/([?&])nocache=\d+(&|$)/, '$1').replace(/[?&]$/, '');
       const headers = channel.headers || {};
 
@@ -1031,9 +1032,15 @@ class IPTVPlayer {
     // Fallback: Web HTML5 / HLS.js Player (for browser or non-native mode)
     document.body.classList.remove('native-player');
     this.disableCaptions();
-    const rawUrl = (channel.use_proxy && channel.id)
+    let rawUrl = (channel.use_proxy && channel.id)
       ? (/^\/api\/proxy/.test(channel.url) ? channel.url : `/api/proxy?ch=${encodeURIComponent(channel.id)}`)
       : channel.url;
+    if (channel._fbNext) {
+      channel._fbNext = false;
+      if (rawUrl.includes('/api/proxy')) {
+        rawUrl += (rawUrl.includes('?') ? '&' : '?') + 'fb=1';
+      }
+    }
     const cleanUrl = rawUrl.replace(/([?&])nocache=\d+(&|$)/, '$1').replace(/[?&]$/, '');
     const isM3u8 = cleanUrl.includes('.m3u8') || cleanUrl.includes('/hls') || cleanUrl.includes('/mono') || cleanUrl.includes('playlist') || cleanUrl.includes('/api/proxy');
     if (Hls.isSupported() && isM3u8) {
@@ -1094,7 +1101,11 @@ class IPTVPlayer {
       const fullProxy = rawProxy.startsWith('http') ? rawProxy : `https://bdtv-app.vercel.app${rawProxy}`;
 
       console.log(`[Path 3: Web HLS.js Proxy] Automatically falling back to HLS.js for ${ch.name}: ${fullProxy}`);
-      this.playInWebHls(fullProxy);
+      // The native proxy path already failed — ask the proxy for the
+      // channel's fallback source (fb=1) on this last path.
+      this.playInWebHls(fullProxy.includes('/api/proxy')
+        ? fullProxy + (fullProxy.includes('?') ? '&' : '?') + 'fb=1'
+        : fullProxy);
     } else {
       // Step 4: All paths exhausted (~15-20s total elapsed)
       this.onAllPathsFailed();
@@ -1146,6 +1157,9 @@ class IPTVPlayer {
       // Retry only if the viewer is still on the same channel.
       if (this.currentIndex !== failedIndex || !cur || cur.id !== failedId) return;
       console.log(`[SilentRetry] Background retry for ${chName}`);
+      // Every normal path failed — the retry asks the proxy for the
+      // channel's fallback source (fb=1) where one exists.
+      cur._fbNext = true;
       this.playChannel(this.currentIndex);
     }, 6000);
   }
