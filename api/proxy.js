@@ -463,8 +463,10 @@ function unwrapRsLink(u) {
   return u;
 }
 
-async function fetchRsLinks(headers) {
-  if (rsCache.byName.size && (Date.now() - rsCache.at) < 5 * 60 * 1000) return rsCache.byName;
+const rsCurrentLink = new Map(); // channelId -> { url, at }
+
+async function fetchRsLinks(headers, force) {
+  if (!force && rsCache.byName.size && (Date.now() - rsCache.at) < 5 * 60 * 1000) return rsCache.byName;
   let playlists = RS_FALLBACK_PLAYLISTS;
   try {
     const r = await fetch(RS_CONFIG_URL, { headers, signal: AbortSignal.timeout(10000) });
@@ -505,6 +507,59 @@ async function resolveRsLink(channel, headers) {
   if (!key) return null;
   const byName = await fetchRsLinks(headers);
   return byName.get(key) || null;
+}
+
+// Fetch a candidate link's playlist with a short timeout. Returns
+// { text, finalUrl } only for a real HLS playlist.
+async function tryFetchPlaylist(link, headers) {
+  try {
+    const res = await fetch(link, { headers, redirect: 'follow', signal: AbortSignal.timeout(8000) });
+    if (!res.ok) { try { await res.body.cancel(); } catch (e) {} return null; }
+    const text = await res.text();
+    if (!text.trimStart().startsWith('#EXTM3U')) return null;
+    return { text, finalUrl: res.url || link };
+  } catch (e) {
+    return null;
+  }
+}
+
+// Self-healing playlist supply for RS channels. The player keeps
+// refreshing the playlist through this proxy, and every refresh is a
+// chance to swap in a fresh RS link BEFORE the viewer ever sees a
+// stall: the channel's current link is used while it works; the moment
+// its playlist stops loading, RS's playlists are re-read (cache
+// bypassed), the channel is re-resolved, and the new link takes over —
+// but only once its playlist has been fetched successfully, so a bad
+// candidate never replaces a working link. Sources this server cannot
+// fetch at all (BD-only CDNs) report redirectOnly and the player is
+// handed the current RS link directly, as before.
+async function getRsPlaylist(channel, headers) {
+  const key = RS_RESOLVE[channel.id];
+  if (!key) return null;
+  const cur = rsCurrentLink.get(channel.id);
+  if (cur && (Date.now() - cur.at) < 10 * 60 * 1000) {
+    const got = await tryFetchPlaylist(cur.url, headers);
+    if (got) return got;
+  }
+  let freshLink = null;
+  try {
+    const byName = await fetchRsLinks(headers, !!cur);
+    freshLink = byName.get(key) || null;
+  } catch (e) { /* RS unreachable */ }
+  if (freshLink) {
+    const got = await tryFetchPlaylist(freshLink, headers);
+    if (got) {
+      rsCurrentLink.set(channel.id, { url: freshLink, at: Date.now() });
+      return got;
+    }
+  }
+  if (cur) {
+    const got = await tryFetchPlaylist(cur.url, headers);
+    if (got) return got;
+    return { redirectOnly: freshLink || cur.url };
+  }
+  if (freshLink) return { redirectOnly: freshLink };
+  return null;
 }
 
 module.exports = async (req, res) => {
@@ -648,14 +703,21 @@ module.exports = async (req, res) => {
   // fallback below.
   if (!parsedQuery.u && !parsedQuery.fb && req.method === 'GET' && !isPanelUrl && !isFtpbdUrl && RS_RESOLVE[channel.id]) {
     try {
-      const rsLink = await resolveRsLink(channel, upstreamHeaders);
-      if (rsLink) {
+      const out = await getRsPlaylist(channel, upstreamHeaders);
+      if (out && out.text) {
+        const rewritten = rewritePlaylist(out.text, out.finalUrl, channel.id);
+        res.setHeader('Content-Type', 'application/vnd.apple.mpegurl; charset=utf-8');
         res.setHeader('Access-Control-Allow-Origin', '*');
         res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
-        res.setHeader('Location', rsLink);
+        return res.status(200).send(rewritten);
+      }
+      if (out && out.redirectOnly) {
+        res.setHeader('Access-Control-Allow-Origin', '*');
+        res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+        res.setHeader('Location', out.redirectOnly);
         return res.status(302).end();
       }
-    } catch (e) { /* RS unreachable — fall through to the DB link */ }
+    } catch (e) { /* RS handling failed — fall through to the DB link */ }
   }
 
   // 4. Fetch upstream with redirects and 15s timeout
