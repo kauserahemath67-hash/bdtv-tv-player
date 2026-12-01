@@ -4796,5 +4796,20 @@
     "backup_url": "http://103.151.60.162:2122/play/bifa/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe",
     "proxy_referer": null,
     "proxy_user_agent": null
+  },
+  {
+    "id": "ch-1796117471869",
+    "name": "Zee Cinema HD",
+    "category": "Movies",
+    "logo": "https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/490_144.png",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
+    "is_pinned": false,
+    "order": 349,
+    "status": "ONLINE",
+    "manual_override": false,
+    "use_proxy": false,
+    "backup_url": null,
+    "proxy_referer": null,
+    "proxy_user_agent": null
   }
 ]
