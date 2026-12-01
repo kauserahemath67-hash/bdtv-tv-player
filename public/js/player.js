@@ -771,7 +771,12 @@ class IPTVPlayer {
                 if (backupUrl) {
                   console.log('Switching to backup stream URL...');
                   networkRecoveryCount = 0;
-                  const cleanBackup = backupUrl.replace(/([?&])nocache=\d+(&|$)/, '$1').replace(/[?&]$/, '');
+                  let cleanBackup = backupUrl.replace(/([?&])nocache=\d+(&|$)/, '$1').replace(/[?&]$/, '');
+                  if (ch.use_proxy && ch.id) {
+                    // Raw backup links are session-bound too — reach the
+                    // backup rendition through the server proxy instead.
+                    cleanBackup = `/api/proxy?ch=${encodeURIComponent(ch.id)}&u=${encodeURIComponent(cleanBackup)}`;
+                  }
                   try { this.hls.destroy(); } catch(e) {}
                   this.hls = null;
                   this.initHLS();
@@ -954,6 +959,7 @@ class IPTVPlayer {
     this.chainRetryCount = 0;
     this.lastDiagnostic = '';
     clearTimeout(this.webWatchdog);
+    clearTimeout(this.silentRetryTimer);
 
     // 1. Instantly STOP old stream, hide error dialog, show buffering
     this.hideError();
@@ -992,13 +998,29 @@ class IPTVPlayer {
         this.hls = null;
       }
 
-      // Direct raw play_url with headers
-      const rawPlayUrl = channel.play_url || channel.url;
+      // Proxy-marked channels go STRAIGHT to the server proxy: their raw
+      // links are session/IP-bound and cannot play directly from a user
+      // network, so a direct first attempt only wastes seconds — and the
+      // stream dies when the first playlist window ends because the next
+      // playlist cannot load direct. The proxy route is remembered via
+      // the channel's use_proxy flag (persisted in the cached channel
+      // list), so every later play starts at the proxy too.
+      const proxyFirst = channel.use_proxy && channel.id;
+      const rawPlayUrl = proxyFirst
+        ? `https://bdtv-app.vercel.app/api/proxy?ch=${encodeURIComponent(channel.id)}`
+        : (channel.play_url || channel.url);
       const cleanUrl = rawPlayUrl.replace(/([?&])nocache=\d+(&|$)/, '$1').replace(/[?&]$/, '');
       const headers = channel.headers || {};
 
       console.log(`[libmpv] Starting for ${channel.name}: ${cleanUrl}`);
-      const backupUrl = channel.backup_url || '';
+      let backupUrl = channel.backup_url || '';
+      if (proxyFirst) {
+        // Start the failure cascade at Path 2 (proxy) — never back to direct.
+        this.currentPlayPath = 2;
+        if (backupUrl) {
+          backupUrl = `https://bdtv-app.vercel.app/api/proxy?ch=${encodeURIComponent(channel.id)}&u=${encodeURIComponent(backupUrl)}`;
+        }
+      }
       bridge.playNativeStream(cleanUrl, JSON.stringify(headers), backupUrl, channel.name);
 
       this.updateCardFocus();
@@ -1110,8 +1132,22 @@ class IPTVPlayer {
     const chName = ch ? ch.name : 'চ্যানেল';
     console.error(`[AllPathsFailed] All recovery paths exhausted for ${chName}. Last diagnostic: ${this.lastDiagnostic}`);
 
-    this.showBuffering(false);
-    this.showError(chName);
+    // Silent background recovery: never leave the viewer stuck on a dead
+    // error screen. Keep retrying the whole chain quietly in the
+    // background — one attempt after another — while this channel stays
+    // selected. Only the buffering indicator shows; no error dialog.
+    const failedIndex = this.currentIndex;
+    const failedId = ch ? ch.id : null;
+    this.hideError();
+    this.showBuffering(true);
+    clearTimeout(this.silentRetryTimer);
+    this.silentRetryTimer = setTimeout(() => {
+      const cur = this.filteredChannels[this.currentIndex];
+      // Retry only if the viewer is still on the same channel.
+      if (this.currentIndex !== failedIndex || !cur || cur.id !== failedId) return;
+      console.log(`[SilentRetry] Background retry for ${chName}`);
+      this.playChannel(this.currentIndex);
+    }, 6000);
   }
 
   // 6. Flash TV Channel Switch HUD (Disabled — top bar already displays channel at the top)
