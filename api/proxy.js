@@ -336,27 +336,51 @@ module.exports = async (req, res) => {
       return res.status(upstreamRes.status === 200 ? 200 : upstreamRes.status).send(rewritten);
     }
 
-    // --- Panel 2122 segments: pipe the bytes through this proxy ---
+    // --- Panel 2122 segments: deliver through this proxy, whole ---
     // The panel rejects segment requests from any network except the one
     // that minted the session token, so a redirect would hand the player
-    // a URL it cannot use. For panel URLs only, stream the segment
-    // through; all other sources keep the zero-bandwidth 302 below.
+    // a URL it cannot use. For panel URLs only, the bytes come through
+    // this proxy; all other sources keep the zero-bandwidth 302 below.
+    // The segment is BUFFERED and length-checked before sending: the
+    // panel sometimes closes the connection mid-segment, and a truncated
+    // segment (fewer bytes than its Content-Length) makes players treat
+    // the stream as broken and stop mid-play. On truncation, retry the
+    // upstream fetch so the player only ever receives whole segments —
+    // or a clean error it can retry, never a corrupt partial segment.
     if (isPanelUrl) {
-      res.setHeader('Access-Control-Allow-Origin', '*');
-      if (rawContentType) res.setHeader('Content-Type', rawContentType);
-      const segLen = upstreamRes.headers.get('content-length');
-      if (segLen) res.setHeader('Content-Length', segLen);
-      const segRange = upstreamRes.headers.get('content-range');
-      if (segRange) res.setHeader('Content-Range', segRange);
-      res.setHeader('Cache-Control', 'public, max-age=10, s-maxage=10');
-      res.status(upstreamRes.status);
-      if (firstChunk && firstChunk.length) res.write(firstChunk);
+      const chunks = [];
+      if (firstChunk && firstChunk.length) chunks.push(firstChunk);
       while (true) {
         const { value, done } = await reader.read();
         if (done) break;
-        res.write(Buffer.from(value));
+        chunks.push(Buffer.from(value));
       }
-      return res.end();
+      let segBody = Buffer.concat(chunks);
+      const expectedLen = parseInt(upstreamRes.headers.get('content-length') || '', 10);
+      let attempts = 0;
+      while (req.method !== 'HEAD' && Number.isFinite(expectedLen) && segBody.length < expectedLen && attempts < 2) {
+        attempts++;
+        try {
+          const retry = await fetchPanelWithRetry(rawTargetUrl, upstreamHeaders);
+          if (retry && retry.res && retry.res.ok) {
+            const retryBuf = Buffer.from(await retry.res.arrayBuffer());
+            if (retryBuf.length >= segBody.length) segBody = retryBuf;
+          }
+        } catch (e) { /* keep the best body obtained so far */ }
+      }
+      if (req.method !== 'HEAD' && Number.isFinite(expectedLen) && segBody.length < expectedLen) {
+        if (!res.headersSent) {
+          return res.status(502).send('Bad Gateway: Segment incomplete');
+        }
+        return res.end();
+      }
+      res.setHeader('Access-Control-Allow-Origin', '*');
+      if (rawContentType) res.setHeader('Content-Type', rawContentType);
+      res.setHeader('Content-Length', String(segBody.length));
+      const segRange = upstreamRes.headers.get('content-range');
+      if (segRange && upstreamRes.status === 206) res.setHeader('Content-Range', segRange);
+      res.setHeader('Cache-Control', 'public, max-age=10, s-maxage=10');
+      return res.status(upstreamRes.status).send(segBody);
     }
 
     // --- Binary segments (.ts, .aac, .mp4, keys) — 302 REDIRECT ---
