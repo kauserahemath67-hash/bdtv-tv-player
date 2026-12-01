@@ -959,6 +959,7 @@ class IPTVPlayer {
     this.chainRetryCount = 0;
     this.lastDiagnostic = '';
     clearTimeout(this.webWatchdog);
+    clearTimeout(this.silentRetryTimer);
 
     // 1. Instantly STOP old stream, hide error dialog, show buffering
     this.hideError();
@@ -1131,8 +1132,22 @@ class IPTVPlayer {
     const chName = ch ? ch.name : 'চ্যানেল';
     console.error(`[AllPathsFailed] All recovery paths exhausted for ${chName}. Last diagnostic: ${this.lastDiagnostic}`);
 
-    this.showBuffering(false);
-    this.showError(chName);
+    // Silent background recovery: never leave the viewer stuck on a dead
+    // error screen. Keep retrying the whole chain quietly in the
+    // background — one attempt after another — while this channel stays
+    // selected. Only the buffering indicator shows; no error dialog.
+    const failedIndex = this.currentIndex;
+    const failedId = ch ? ch.id : null;
+    this.hideError();
+    this.showBuffering(true);
+    clearTimeout(this.silentRetryTimer);
+    this.silentRetryTimer = setTimeout(() => {
+      const cur = this.filteredChannels[this.currentIndex];
+      // Retry only if the viewer is still on the same channel.
+      if (this.currentIndex !== failedIndex || !cur || cur.id !== failedId) return;
+      console.log(`[SilentRetry] Background retry for ${chName}`);
+      this.playChannel(this.currentIndex);
+    }, 6000);
   }
 
   // 6. Flash TV Channel Switch HUD (Disabled — top bar already displays channel at the top)
