@@ -15,442 +15,6 @@
     "proxy_user_agent": null
   },
   {
-    "name": "Bahrain Sports 1",
-    "logo": "https://s3.aynaott.com/storage/0ec8d8b83b191cf915316a1751c8787e",
-    "category": "Sports",
-    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-88",
-    "order": 2
-  },
-  {
-    "name": "Bahrain Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_d0852f6f8708108efafbae1e1b32564f_playmist_bahrain_sports_1_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/BahrainSports2/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-89",
-    "order": 3
-  },
-  {
-    "name": "beIN SPORTS",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
-    "category": "Sports",
-    "url": "http://fl1.moveonjoy.com/BEIN_SPORTS/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-90",
-    "order": 4
-  },
-  {
-    "name": "Bein Sports 1",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_02eb54f07cbc8c01db3c545aca60d37c_playmist_4g.jpg",
-    "category": "Sports",
-    "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-91",
-    "order": 5
-  },
-  {
-    "name": "Bleav Football",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_c1c4607b44cda506121e777ebeafffce_playmist_bleav_football_400x400.jpg",
-    "category": "Sports",
-    "url": "https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-92",
-    "order": 6
-  },
-  {
-    "name": "Cricket Gold",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-93",
-    "order": 7
-  },
-  {
-    "name": "DD Sports",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c3b7a42d7ce8dd21ce151178bca8715d_playmist_dd_sports_400x400.jpg",
-    "category": "Sports",
-    "url": "https://cdn-6.pishow.tv/live/13/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-94",
-    "order": 8
-  },
-  {
-    "name": "Dubai Sports 1",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/dubaisports1/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-95",
-    "order": 9
-  },
-  {
-    "name": "Dubai Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_cf039e1adb9e7c68fe5db6edf7a45dff_playmist_dubai_sports_2_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/DubaiSports2/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-96",
-    "order": 10
-  },
-  {
-    "name": "Dubai Sports 3",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_254a740621cd7010c72d50aea5e78253_playmist_dubai_sports_3.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/DubaiSports3/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-97",
-    "order": 11
-  },
-  {
-    "name": "ESPN",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/espn/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-98",
-    "order": 12
-  },
-  {
-    "name": "FIFA+",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bcc9699c8a3c8faf509c92e9280e576f.jpg",
-    "category": "Sports",
-    "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-99",
-    "order": 13
-  },
-  {
-    "name": "Fox Sports 1",
-    "logo": "https://s3.aynaott.com/storage/75d182d517bbae0af248c5ee1a67f4d4",
-    "category": "Sports",
-    "url": "https://fl3.moveonjoy.com/FOX_Sports_1/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-100",
-    "order": 14
-  },
-  {
-    "name": "Fox Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1798e8f27d0dcf7ecfdbea8390ff4366_playmist_fox_sports_2400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvpass.org/live/FoxSports2/sd",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-101",
-    "order": 15
-  },
-  {
-    "name": "Goal TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_db46edea3e5aae6a063369b686c1192d_playmist_goal_tv_400x400.jpg",
-    "category": "Sports",
-    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-102",
-    "order": 16
-  },
-  {
-    "name": "KTV Sport Plus",
-    "logo": "https://s3.aynaott.com/storage/44c0d062e5dda8b8a4f2e9933165cd91",
-    "category": "Sports",
-    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-103",
-    "order": 17
-  },
-  {
-    "name": "Marquee Sports Network",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/d59971a29af79ba0f40aff4c18d29aae.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-104",
-    "order": 18
-  },
-  {
-    "name": "More Then Sports TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/3ce4f626598fec3837ba3f590e34005d.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/mtstv/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-105",
-    "order": 19
-  },
-  {
-    "name": "PTV Sports",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-106",
-    "order": 20
-  },
-  {
-    "name": "Sharjah Sports TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_3fb60482217bd1827b359461e167230d_playmist_sharjah_sports_tv400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/SharjahSportsTV/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-107",
-    "order": 21
-  },
-  {
-    "name": "Sports First TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1e8f6268734530db4020f0af078ed8cb_playmist_sports_first400x400.jpg",
-    "category": "Sports",
-    "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-108",
-    "order": 22
-  },
-  {
-    "name": "Sports Fishing TV",
-    "logo": "https://s3.aynaott.com/storage/52e9f8f5c78d59a205f0d2bd056d0869",
-    "category": "Sports",
-    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-109",
-    "order": 23
-  },
-  {
-    "name": "Sportv",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-06/images_6b43965cf8ff9e05973fde793d1ba4d2_playmist_sportv_logo_png_seeklogo_424355.png",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/shagor-backup/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-110",
-    "order": 24
-  },
-  {
-    "name": "Talk Sport",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/e190f393ddda707426d58a0f295bd7cd.jpg",
-    "category": "Sports",
-    "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-111",
-    "order": 25
-  },
-  {
-    "name": "TNT Sport 1",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-112",
-    "order": 26
-  },
-  {
-    "name": "TSN 1",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_d165c628a0db9286da3914ca916a4971_playmist_tsn_1400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-113",
-    "order": 27
-  },
-  {
-    "name": "TSN 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_c92bf4f46958e65be6cc370e3fc1f0dd_playmist_tsn_2_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-114",
-    "order": 28
-  },
-  {
-    "name": "TSN 3",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-19/images_905f151dfde79e14a2b9e7b934683ba6_playmist_tsn3_300.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/tsn3/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-115",
-    "order": 29
-  },
-  {
-    "name": "Willow Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
-    "category": "Sports",
-    "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-116",
-    "order": 30
-  },
-  {
-    "name": "Willow TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
-    "category": "Sports",
-    "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-117",
-    "order": 31
-  },
-  {
-    "name": "Xtrem Sports",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e38c97217aa2b9b08475963910ec7e53_playmist_xtrem_sports400x400.png",
-    "category": "Sports",
-    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132216569-118",
-    "order": 32
-  },
-  {
-    "name": "WC Match Recap",
-    "logo": "https://assets-prod.services.toffeelive.com/V__o054BObUt2AG6LL5C/posters/84590b8d-6430-4ba8-a0a5-757bf2f57c05.png",
-    "category": "Sports",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/fifa_world_cup/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132237701-2",
-    "order": 33
-  },
-  {
-    "name": "Eurosport HD",
-    "logo": "https://assets-prod.services.toffeelive.com/Uy6Q-JQBv9knK3AHcDUQ/posters/01709bcd-6d53-4710-a64f-bc49cecf1d61.webp",
-    "category": "Sports",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132237701-30",
-    "order": 34
-  },
-  {
-    "name": "Sony Ten Sports 1 HD",
-    "logo": "https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp",
-    "category": "Sports",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132237701-33",
-    "order": 35
-  },
-  {
-    "name": "Sony Ten Sports 2 HD",
-    "logo": "https://assets-prod.services.toffeelive.com/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png",
-    "category": "Sports",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132237701-34",
-    "order": 36
-  },
-  {
-    "name": "Sony Ten Sports 5 HD",
-    "logo": "https://assets-prod.services.toffeelive.com/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png",
-    "category": "Sports",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132237701-35",
-    "order": 37
-  },
-  {
-    "name": "Sony Ten Cricket",
-    "logo": "https://assets-prod.services.toffeelive.com/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp",
-    "category": "Sports",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132237701-36",
-    "order": 38
-  },
-  {
-    "name": "KSA Sport 1",
-    "logo": "https://mondial.tv/wp-content/uploads/2025/06/KSA-Sport.png",
-    "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/bd1k/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132297172-16",
-    "order": 39,
-    "use_proxy": true
-  },
-  {
-    "name": "SKYNET SPORTS",
-    "logo": "https://assets.the-afc.com/broadcasters/SkyNet_MRP_CMYK.png?source=url",
-    "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/b5js/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132297172-22",
-    "order": 40,
-    "use_proxy": true
-  },
-  {
-    "name": "Star Sports 2 DL",
-    "logo": "https://i.postimg.cc/2yhw5M0c/20241005-170916.png",
-    "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/bqj2/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132297172-30",
-    "order": 41,
-    "use_proxy": true
-  },
-  {
-    "name": "ThePapare 1",
-    "logo": "https://www.thepapare.com/wp-content/uploads/Logo-01-1.png",
-    "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/buvm/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132297172-32",
-    "order": 42,
-    "use_proxy": true
-  },
-  {
-    "name": "ThePapare 2",
-    "logo": "https://www.thepapare.com/wp-content/uploads/Logo-01-1.png",
-    "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/bksz/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132297172-33",
-    "order": 43,
-    "use_proxy": true
-  },
-  {
-    "name": "Unite8 SD1",
-    "logo": "https://i.postimg.cc/nhVXfN2N/Unite8-Sports-1.png",
-    "category": "Sports",
-    "url": "http://103.151.60.162:2122/play/b2xt/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132297172-35",
-    "order": 44,
-    "use_proxy": true
-  },
-  {
     "id": "ch-1796133000000-1",
     "name": "A Sports",
     "category": "Sports",
@@ -463,7 +27,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "order": 45
+    "order": 2
   },
   {
     "id": "ch-1796133000000-2",
@@ -478,7 +42,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "order": 46
+    "order": 3
   },
   {
     "id": "ch-1796133000000-3",
@@ -493,7 +57,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "order": 47
+    "order": 4
   },
   {
     "id": "ch-1796133000000-4",
@@ -508,7 +72,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "order": 48
+    "order": 5
   },
   {
     "id": "ch-1796133000000-5",
@@ -523,7 +87,7 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "order": 49
+    "order": 6
   },
   {
     "id": "ch-1796133000000-6",
@@ -538,7 +102,443 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "order": 50
+    "order": 7
+  },
+  {
+    "name": "Bahrain Sports 1",
+    "logo": "https://s3.aynaott.com/storage/0ec8d8b83b191cf915316a1751c8787e",
+    "category": "Sports",
+    "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-88",
+    "order": 8
+  },
+  {
+    "name": "Bahrain Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_d0852f6f8708108efafbae1e1b32564f_playmist_bahrain_sports_1_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/BahrainSports2/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-89",
+    "order": 9
+  },
+  {
+    "name": "beIN SPORTS",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
+    "category": "Sports",
+    "url": "http://fl1.moveonjoy.com/BEIN_SPORTS/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-90",
+    "order": 10
+  },
+  {
+    "name": "Bein Sports 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_02eb54f07cbc8c01db3c545aca60d37c_playmist_4g.jpg",
+    "category": "Sports",
+    "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-91",
+    "order": 11
+  },
+  {
+    "name": "Bleav Football",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_c1c4607b44cda506121e777ebeafffce_playmist_bleav_football_400x400.jpg",
+    "category": "Sports",
+    "url": "https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-92",
+    "order": 12
+  },
+  {
+    "name": "Cricket Gold",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-93",
+    "order": 13
+  },
+  {
+    "name": "DD Sports",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_c3b7a42d7ce8dd21ce151178bca8715d_playmist_dd_sports_400x400.jpg",
+    "category": "Sports",
+    "url": "https://cdn-6.pishow.tv/live/13/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-94",
+    "order": 14
+  },
+  {
+    "name": "Dubai Sports 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/dubaisports1/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-95",
+    "order": 15
+  },
+  {
+    "name": "Dubai Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_cf039e1adb9e7c68fe5db6edf7a45dff_playmist_dubai_sports_2_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/DubaiSports2/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-96",
+    "order": 16
+  },
+  {
+    "name": "Dubai Sports 3",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_254a740621cd7010c72d50aea5e78253_playmist_dubai_sports_3.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/DubaiSports3/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-97",
+    "order": 17
+  },
+  {
+    "name": "ESPN",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/espn/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-98",
+    "order": 18
+  },
+  {
+    "name": "FIFA+",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bcc9699c8a3c8faf509c92e9280e576f.jpg",
+    "category": "Sports",
+    "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-99",
+    "order": 19
+  },
+  {
+    "name": "Fox Sports 1",
+    "logo": "https://s3.aynaott.com/storage/75d182d517bbae0af248c5ee1a67f4d4",
+    "category": "Sports",
+    "url": "https://fl3.moveonjoy.com/FOX_Sports_1/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-100",
+    "order": 20
+  },
+  {
+    "name": "Fox Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1798e8f27d0dcf7ecfdbea8390ff4366_playmist_fox_sports_2400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvpass.org/live/FoxSports2/sd",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-101",
+    "order": 21
+  },
+  {
+    "name": "Goal TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_db46edea3e5aae6a063369b686c1192d_playmist_goal_tv_400x400.jpg",
+    "category": "Sports",
+    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-102",
+    "order": 22
+  },
+  {
+    "name": "KTV Sport Plus",
+    "logo": "https://s3.aynaott.com/storage/44c0d062e5dda8b8a4f2e9933165cd91",
+    "category": "Sports",
+    "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-103",
+    "order": 23
+  },
+  {
+    "name": "Marquee Sports Network",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/d59971a29af79ba0f40aff4c18d29aae.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-104",
+    "order": 24
+  },
+  {
+    "name": "More Then Sports TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/3ce4f626598fec3837ba3f590e34005d.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/mtstv/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-105",
+    "order": 25
+  },
+  {
+    "name": "PTV Sports",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-106",
+    "order": 26
+  },
+  {
+    "name": "Sharjah Sports TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_3fb60482217bd1827b359461e167230d_playmist_sharjah_sports_tv400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/SharjahSportsTV/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-107",
+    "order": 27
+  },
+  {
+    "name": "Sports First TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1e8f6268734530db4020f0af078ed8cb_playmist_sports_first400x400.jpg",
+    "category": "Sports",
+    "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-108",
+    "order": 28
+  },
+  {
+    "name": "Sports Fishing TV",
+    "logo": "https://s3.aynaott.com/storage/52e9f8f5c78d59a205f0d2bd056d0869",
+    "category": "Sports",
+    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-109",
+    "order": 29
+  },
+  {
+    "name": "Sportv",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-06/images_6b43965cf8ff9e05973fde793d1ba4d2_playmist_sportv_logo_png_seeklogo_424355.png",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/shagor-backup/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-110",
+    "order": 30
+  },
+  {
+    "name": "Talk Sport",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/e190f393ddda707426d58a0f295bd7cd.jpg",
+    "category": "Sports",
+    "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-111",
+    "order": 31
+  },
+  {
+    "name": "TNT Sport 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_4af9a282522f487a6ed41692f99baad6_playmist_tnt_sports_1400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-112",
+    "order": 32
+  },
+  {
+    "name": "TSN 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_d165c628a0db9286da3914ca916a4971_playmist_tsn_1400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-113",
+    "order": 33
+  },
+  {
+    "name": "TSN 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_c92bf4f46958e65be6cc370e3fc1f0dd_playmist_tsn_2_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-114",
+    "order": 34
+  },
+  {
+    "name": "TSN 3",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-19/images_905f151dfde79e14a2b9e7b934683ba6_playmist_tsn3_300.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/tsn3/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-115",
+    "order": 35
+  },
+  {
+    "name": "Willow Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
+    "category": "Sports",
+    "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-116",
+    "order": 36
+  },
+  {
+    "name": "Willow TV",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
+    "category": "Sports",
+    "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-117",
+    "order": 37
+  },
+  {
+    "name": "Xtrem Sports",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e38c97217aa2b9b08475963910ec7e53_playmist_xtrem_sports400x400.png",
+    "category": "Sports",
+    "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132216569-118",
+    "order": 38
+  },
+  {
+    "name": "WC Match Recap",
+    "logo": "https://assets-prod.services.toffeelive.com/V__o054BObUt2AG6LL5C/posters/84590b8d-6430-4ba8-a0a5-757bf2f57c05.png",
+    "category": "Sports",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/fifa_world_cup/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132237701-2",
+    "order": 39
+  },
+  {
+    "name": "Eurosport HD",
+    "logo": "https://assets-prod.services.toffeelive.com/Uy6Q-JQBv9knK3AHcDUQ/posters/01709bcd-6d53-4710-a64f-bc49cecf1d61.webp",
+    "category": "Sports",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132237701-30",
+    "order": 40
+  },
+  {
+    "name": "Sony Ten Sports 1 HD",
+    "logo": "https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp",
+    "category": "Sports",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132237701-33",
+    "order": 41
+  },
+  {
+    "name": "Sony Ten Sports 2 HD",
+    "logo": "https://assets-prod.services.toffeelive.com/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png",
+    "category": "Sports",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132237701-34",
+    "order": 42
+  },
+  {
+    "name": "Sony Ten Sports 5 HD",
+    "logo": "https://assets-prod.services.toffeelive.com/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png",
+    "category": "Sports",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132237701-35",
+    "order": 43
+  },
+  {
+    "name": "Sony Ten Cricket",
+    "logo": "https://assets-prod.services.toffeelive.com/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp",
+    "category": "Sports",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132237701-36",
+    "order": 44
+  },
+  {
+    "name": "KSA Sport 1",
+    "logo": "https://mondial.tv/wp-content/uploads/2025/06/KSA-Sport.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bd1k/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132297172-16",
+    "order": 45,
+    "use_proxy": true
+  },
+  {
+    "name": "SKYNET SPORTS",
+    "logo": "https://assets.the-afc.com/broadcasters/SkyNet_MRP_CMYK.png?source=url",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/b5js/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132297172-22",
+    "order": 46,
+    "use_proxy": true
+  },
+  {
+    "name": "Star Sports 2 DL",
+    "logo": "https://i.postimg.cc/2yhw5M0c/20241005-170916.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bqj2/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132297172-30",
+    "order": 47,
+    "use_proxy": true
+  },
+  {
+    "name": "ThePapare 1",
+    "logo": "https://www.thepapare.com/wp-content/uploads/Logo-01-1.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/buvm/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132297172-32",
+    "order": 48,
+    "use_proxy": true
+  },
+  {
+    "name": "ThePapare 2",
+    "logo": "https://www.thepapare.com/wp-content/uploads/Logo-01-1.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bksz/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132297172-33",
+    "order": 49,
+    "use_proxy": true
+  },
+  {
+    "name": "Unite8 SD1",
+    "logo": "https://i.postimg.cc/nhVXfN2N/Unite8-Sports-1.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/b2xt/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132297172-35",
+    "order": 50,
+    "use_proxy": true
   },
   {
     "name": "Ananda TV",
