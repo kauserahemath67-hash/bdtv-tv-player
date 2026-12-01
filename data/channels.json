@@ -392,7 +392,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-16",
-    "order": 39
+    "order": 39,
+    "use_proxy": true
   },
   {
     "name": "SKYNET SPORTS",
@@ -402,7 +403,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-22",
-    "order": 40
+    "order": 40,
+    "use_proxy": true
   },
   {
     "name": "Star Sports 2 DL",
@@ -412,7 +414,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-30",
-    "order": 41
+    "order": 41,
+    "use_proxy": true
   },
   {
     "name": "ThePapare 1",
@@ -422,7 +425,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-32",
-    "order": 42
+    "order": 42,
+    "use_proxy": true
   },
   {
     "name": "ThePapare 2",
@@ -432,7 +436,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-33",
-    "order": 43
+    "order": 43,
+    "use_proxy": true
   },
   {
     "name": "Unite8 SD1",
@@ -442,7 +447,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-35",
-    "order": 44
+    "order": 44,
+    "use_proxy": true
   },
   {
     "id": "ch-1796133000000-1",
@@ -1412,7 +1418,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-1",
-    "order": 138
+    "order": 138,
+    "use_proxy": true
   },
   {
     "name": "Assam Talks",
@@ -2712,7 +2719,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-10",
-    "order": 268
+    "order": 268,
+    "use_proxy": true
   },
   {
     "name": "Hits",
@@ -2722,7 +2730,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-12",
-    "order": 269
+    "order": 269,
+    "use_proxy": true
   },
   {
     "name": "HITS MOVIES",
@@ -2732,7 +2741,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-13",
-    "order": 270
+    "order": 270,
+    "use_proxy": true
   },
   {
     "name": "Movies Now HD",
@@ -2742,7 +2752,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-17",
-    "order": 271
+    "order": 271,
+    "use_proxy": true
   },
   {
     "name": "Star Gold",
@@ -2752,7 +2763,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-27",
-    "order": 272
+    "order": 272,
+    "use_proxy": true
   },
   {
     "name": "Star Gold 2 HD",
@@ -2762,7 +2774,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-28",
-    "order": 273
+    "order": 273,
+    "use_proxy": true
   },
   {
     "name": "STAR GOLD HD",
@@ -2772,7 +2785,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-29",
-    "order": 274
+    "order": 274,
+    "use_proxy": true
   },
   {
     "name": "AWSN TV",
@@ -3902,7 +3916,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-2",
-    "order": 387
+    "order": 387,
+    "use_proxy": true
   },
   {
     "name": "Colors HD",
@@ -3912,7 +3927,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-3",
-    "order": 388
+    "order": 388,
+    "use_proxy": true
   },
   {
     "name": "Colors Infinity HD",
@@ -3922,7 +3938,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-4",
-    "order": 389
+    "order": 389,
+    "use_proxy": true
   },
   {
     "name": "Hum Sitary",
@@ -3932,7 +3949,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-14",
-    "order": 390
+    "order": 390,
+    "use_proxy": true
   },
   {
     "name": "Jalsha Movies SD",
@@ -3942,7 +3960,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-15",
-    "order": 391
+    "order": 391,
+    "use_proxy": true
   },
   {
     "name": "Ruposhi Bangla",
@@ -3952,7 +3971,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-21",
-    "order": 392
+    "order": 392,
+    "use_proxy": true
   },
   {
     "name": "Sony SET HD",
@@ -3962,7 +3982,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-26",
-    "order": 393
+    "order": 393,
+    "use_proxy": true
   },
   {
     "name": "Sun Bangla HD",
@@ -3972,7 +3993,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-31",
-    "order": 394
+    "order": 394,
+    "use_proxy": true
   },
   {
     "name": "Disney International",
@@ -3982,7 +4004,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-6",
-    "order": 395
+    "order": 395,
+    "use_proxy": true
   },
   {
     "name": "Disney Jr",
@@ -3992,7 +4015,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-7",
-    "order": 396
+    "order": 396,
+    "use_proxy": true
   },
   {
     "name": "Nat Geo Wild HD",
@@ -4002,7 +4026,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-18",
-    "order": 397
+    "order": 397,
+    "use_proxy": true
   },
   {
     "name": "Nick",
@@ -4012,7 +4037,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-19",
-    "order": 398
+    "order": 398,
+    "use_proxy": true
   },
   {
     "name": "Nickelodeon",
@@ -4022,7 +4048,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-20",
-    "order": 399
+    "order": 399,
+    "use_proxy": true
   },
   {
     "name": "SONIC",
@@ -4032,7 +4059,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-23",
-    "order": 400
+    "order": 400,
+    "use_proxy": true
   },
   {
     "name": "WWE 24/7",
@@ -4042,7 +4070,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-36",
-    "order": 401
+    "order": 401,
+    "use_proxy": true
   },
   {
     "name": "History 18",
@@ -4052,7 +4081,8 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-11",
-    "order": 402
+    "order": 402,
+    "use_proxy": true
   },
   {
     "name": "Travelxp HD",
@@ -4062,6 +4092,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-34",
-    "order": 403
+    "order": 403,
+    "use_proxy": true
   }
 ]
