@@ -4019,21 +4019,6 @@
     "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
   },
   {
-    "id": "ch-1796117471869",
-    "name": "Zee Cinema HD",
-    "category": "Movies",
-    "logo": "https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/490_144.png",
-    "url": "https://stream-through-spark.lovable.app/api/proxy?u=https%3A%2F%2Fprod-linear-media.toffeelive.com%2Fcdn%2Flive%2Fzee_cinema_hd%2F1080%2F1080.m3u8%3Fhdntl%3DExpires%3D1796203905~_GO%3DGenerated~URLPrefix%3DaHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data%3DeyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature%3DAYiColnc3zVD7RIHukKwoNeCS2e0-Qdld1krBUY0o8iQJQ_Bg2C2uW5KJs8KTsOoFXScDZJdMw34gtTk0GsX9myBNdMD",
-    "is_pinned": false,
-    "order": 296,
-    "status": "ONLINE",
-    "manual_override": false,
-    "use_proxy": false,
-    "backup_url": null,
-    "proxy_referer": null,
-    "proxy_user_agent": null
-  },
-  {
     "name": "&TV HD",
     "logo": "https://assets-prod.services.toffeelive.com/5cwRnZUBtpl-Sbt7wWrN/posters/5779ade3-e9ba-4107-b3da-bae6f891500a.png",
     "category": "General",
