@@ -4013,7 +4013,7 @@
     "id": "ch-1794166482825-256",
     "order": 295,
     "manual_override": true,
-    "use_proxy": true,
+    "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
@@ -4747,7 +4747,7 @@
     "id": "ch-1794166482825-56",
     "order": 345,
     "manual_override": true,
-    "use_proxy": true,
+    "use_proxy": false,
     "proxy_referer": "https://srktv.net/",
     "proxy_user_agent": null,
     "backup_url": "https://srktv.net/srktvhls/cdnlive_srktv.m3u8"
