@@ -163,12 +163,7 @@ function panelWait(ms) {
 const PANEL_FALLBACK = {
   'ch-1794166482825-62': 'bz7z',   // Al Jazeera        (panel: Al Jazeera)
   'ch-1794166482825-265': 'bzmd',  // CNN               (panel: CNN)
-  'ch-1794166482825-310': 'b7yb',  // Discovery Science (panel: Discovery Science)
-  'ch-1794166482825-56': 'bs0g',   // SRK TV            (panel: SRK TV)
-  'ch-1796023959930-725': 'b7a8',  // Zee Bangla E      (panel: Zee Bangla E)
   'ch-1794166482825-69': 'bmm9',   // bein xtra         (panel: bein xtra)
-  'ch-1794166482825-256': 'bwx6',  // Zee Cinema        (panel: Zee Cinema HD)
-  'ch-1796117471869': 'bwx6',      // Zee Cinema HD     (panel: Zee Cinema HD)
   'ch-1794166482825-307': 'bjc1'   // Animal Planet HD  (panel: Animal Planet)
 };
 const healthCache = new Map(); // channelId -> { alive, at }
