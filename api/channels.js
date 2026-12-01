@@ -148,7 +148,14 @@ module.exports = async (req, res) => {
 
         const item = {
           ...c,
-          play_url: c.url, // ALWAYS the raw, direct stream_url (never /api/proxy)
+          // App play_url: the raw direct stream — EXCEPT proxy-marked
+          // channels, whose raw links are session/IP-bound and can never
+          // play direct from a user network; those get the server proxy
+          // URL so the app starts at the proxy instead of wasting its
+          // first attempt on a link that cannot load.
+          play_url: c.use_proxy
+            ? `https://bdtv-app.vercel.app/api/proxy?ch=${encodeURIComponent(c.id)}`
+            : c.url,
           headers: headers
         };
 
