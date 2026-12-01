@@ -230,7 +230,7 @@
     "category": "Sports",
     "url": "https://fl3.moveonjoy.com/FOX_Sports_1/index.m3u8",
     "status": "ONLINE",
-    "is_pinned": false,
+    "is_pinned": true,
     "id": "ch-1796132216569-100",
     "order": 20
   },
@@ -390,7 +390,7 @@
     "category": "Sports",
     "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
     "status": "ONLINE",
-    "is_pinned": false,
+    "is_pinned": true,
     "id": "ch-1796132216569-116",
     "order": 36
   },
@@ -440,7 +440,7 @@
     "category": "Sports",
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
     "status": "ONLINE",
-    "is_pinned": false,
+    "is_pinned": true,
     "id": "ch-1796132237701-33",
     "order": 41
   },
@@ -450,7 +450,7 @@
     "category": "Sports",
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
     "status": "ONLINE",
-    "is_pinned": false,
+    "is_pinned": true,
     "id": "ch-1796132237701-34",
     "order": 42
   },
@@ -460,7 +460,7 @@
     "category": "Sports",
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
     "status": "ONLINE",
-    "is_pinned": false,
+    "is_pinned": true,
     "id": "ch-1796132237701-35",
     "order": 43
   },
@@ -502,7 +502,7 @@
     "category": "Sports",
     "url": "http://103.151.60.162:2122/play/bqj2/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
     "status": "ONLINE",
-    "is_pinned": false,
+    "is_pinned": true,
     "id": "ch-1796132297172-30",
     "order": 47,
     "use_proxy": true
@@ -636,7 +636,7 @@
     "category": "Bangla",
     "url": "https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8",
     "status": "ONLINE",
-    "is_pinned": false,
+    "is_pinned": true,
     "id": "ch-1796132216569-9",
     "order": 60
   },
@@ -986,7 +986,7 @@
     "category": "Bangla",
     "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
     "status": "ONLINE",
-    "is_pinned": false,
+    "is_pinned": true,
     "id": "ch-1796132216569-45",
     "order": 95
   },
