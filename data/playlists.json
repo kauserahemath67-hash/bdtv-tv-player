@@ -1,12 +1,12 @@
 [
   {
-    "name": "live",
+    "name": "https://raw.githubusercontent.com/kauserahamed424-debug/HDTV/main/playlists/live.m3u",
     "url": "https://raw.githubusercontent.com/kauserahamed424-debug/HDTV/main/playlists/live.m3u",
     "format": "M3U Playlist",
     "channelCount": 37,
     "active": true,
     "id": "pl-1796131867702",
-    "savedAt": "2026-12-01T13:31:07.702Z"
+    "savedAt": "2026-12-01T13:31:11.539Z"
   },
   {
     "name": "https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd_main.m3u",
