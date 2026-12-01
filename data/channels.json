@@ -30,11 +30,11 @@
     "order": 2
   },
   {
-    "id": "ch-1796133000000-2",
-    "name": "Sony Sports 3",
+    "id": "ch-1796133000000-3",
+    "name": "Star Sports 1",
     "category": "Sports",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8",
+    "logo": "https://i.postimg.cc/rmQ7XZg7/20241005-170805.png",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/5.m3u8",
     "backup_url": null,
     "is_pinned": true,
     "status": "ONLINE",
@@ -45,11 +45,11 @@
     "order": 3
   },
   {
-    "id": "ch-1796133000000-3",
-    "name": "Star Sports 1",
+    "id": "ch-1796133000000-2",
+    "name": "Sony Sports 3",
     "category": "Sports",
-    "logo": "https://i.postimg.cc/rmQ7XZg7/20241005-170805.png",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/5.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8",
     "backup_url": null,
     "is_pinned": true,
     "status": "ONLINE",
