@@ -23,6 +23,16 @@ management for those 28 channels:
 - If the panel is unreachable, returns no token, or lists fewer than
   50 streams, the file is left untouched and the script exits non-zero.
 
+UPDATE (Kauser's order, 2026-12-01): the managed set is no longer only
+the hardcoded 28 names. Any channel whose MAIN url is a panel URL is
+fully managed too — the hardcoded list missed panel-main channels such
+as Sony Max, Animal Planet, Jalsha Movies SD, Colors Bangla HD,
+Unite8 SD1 and Star Sports 2 DL, so when the panel reassigns one of
+their stream ids the bot never followed and the link silently rotted.
+Resolution also gained a drift guard: if the stream id in a channel's
+link now belongs to a differently-named stream while a stream matching
+the channel's name exists under another id, the name match wins.
+
 Usage: python3 refresh_panel2122.py data/channels.json
 """
 import json
@@ -108,6 +118,22 @@ def build_url(template_url: str, stream_id: str, token: str) -> str:
         urllib.parse.urlencode(params)
 
 
+def name_entry_for(ch, by_name):
+    """Panel stream matching the channel's name (or a known alias)."""
+    for k in [norm(ch["name"])] + ALIASES.get(norm(ch["name"]), []):
+        if k in by_name:
+            return by_name[k]
+    return None
+
+
+def stream_matches_channel(entry, ch) -> bool:
+    """True if the panel stream's name matches the channel's name."""
+    if not entry:
+        return False
+    keys = [norm(ch["name"])] + ALIASES.get(norm(ch["name"]), [])
+    return norm(entry.get("name") or "") in keys
+
+
 def manage_channel(ch, token, by_id, by_name):
     """Resolve one managed channel to its panel stream and refresh its
     main link + status. Returns a short report string."""
@@ -117,17 +143,28 @@ def manage_channel(ch, token, by_id, by_name):
     if FTPBD_MARK in host_of(cur):
         return "skipped (FTPBD main — never touched)", False
 
-    entry = None
+    id_entry = None
     for u in (cur, backup):
         p = panel_parts(u)
         if p and p[0] in by_id:
-            entry = by_id[p[0]]
+            id_entry = by_id[p[0]]
             break
-    if entry is None:
-        for k in [norm(ch["name"])] + ALIASES.get(norm(ch["name"]), []):
-            if k in by_name:
-                entry = by_name[k]
-                break
+    name_entry = name_entry_for(ch, by_name)
+
+    entry = id_entry
+    drift_note = ""
+    if (name_entry is not None and id_entry is not None
+            and str(name_entry["id"]) != str(id_entry["id"])
+            and not stream_matches_channel(id_entry, ch)):
+        # The id in the DB link now belongs to a differently-named
+        # stream, but a stream carrying this channel's name exists —
+        # the panel reassigned ids; follow the name.
+        entry = name_entry
+        drift_note = (f" (id drift: link id was {id_entry['id']} "
+                      f"'{id_entry.get('name')}', followed name to "
+                      f"{name_entry['id']})")
+    elif entry is None:
+        entry = name_entry
     if entry is None:
         return "not in panel list — unchanged", False
 
@@ -148,7 +185,8 @@ def manage_channel(ch, token, by_id, by_name):
         changed = True
         notes.append("status ONLINE")
     return (("UPDATED: " if changed else "ok: ") +
-            (", ".join(notes) if notes else "already fresh")), changed
+            (", ".join(notes) if notes else "already fresh") +
+            drift_note), changed
 
 
 def main() -> int:
@@ -177,10 +215,30 @@ def main() -> int:
                     refreshed += n
     print(f"token refreshed in {refreshed} panel URL(s)")
 
-    # Pass 2 (the fix): fully manage the 28 offline panel channels.
+    # Pass 2 (the fix): fully manage the panel-sourced channels — the
+    # hardcoded charter set PLUS every channel whose main URL is a
+    # panel URL (2026-12-01: the bot must set links for all of them,
+    # not only the original 28).
     by_db_name = {c["name"]: c for c in channels}
-    managed_changed = 0
+    managed_names = []
+    seen = set()
     for name in MANAGED:
+        if name not in seen:
+            managed_names.append(name)
+            seen.add(name)
+    dynamic = 0
+    for ch in channels:
+        if ch["name"] in seen:
+            continue
+        if panel_parts((ch.get("url") or "").strip()):
+            managed_names.append(ch["name"])
+            seen.add(ch["name"])
+            dynamic += 1
+    print(f"managed set: {len(managed_names)} channels "
+          f"({len(MANAGED)} charter + {dynamic} panel-main)")
+
+    managed_changed = 0
+    for name in managed_names:
         ch = by_db_name.get(name)
         if not ch:
             print(f"- {name}: NOT IN DB")
