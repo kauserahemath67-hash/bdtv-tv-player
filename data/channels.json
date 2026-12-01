@@ -2087,16 +2087,16 @@
     "name": "Zee Bangla E",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
     "category": "Entertainment",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8?edge-cache-token=Expires=1796094034~Starts=1796090434~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=IF7DjUku5hK-vZaJ2_QiV2D5yTjAIxWHkSV_DzivuJa5bILAt3rd0fpw23XfX0rNjXjYBiLq3zA7UGx8pSdPDg",
+    "url": "http://103.151.60.162:2122/play/b7a8/web.m3u8?device=web-l86rzfyp&token=w.1796163346.oLRKnTKzxfEvvslWOxqkgl",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796023959930-725",
     "order": 140,
-    "manual_override": true,
+    "manual_override": false,
     "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "backup_url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8?edge-cache-token=Expires=1796068829~Starts=1796065229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=ExRN3s1e8J2qmBW2T4grt4S9zwHAWzv-zywCKClmxMmB9LhZDgAQ_L0pOsjuUBREicwaXQblTSidJmEXL4h8CA"
+    "backup_url": null
   },
   {
     "name": "Zee Bangla Sonar",
