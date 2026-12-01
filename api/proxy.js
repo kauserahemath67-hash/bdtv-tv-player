@@ -20,7 +20,16 @@ function rewritePlaylist(manifestText, baseUrl, channelId) {
   function makeProxyUrl(rawUri) {
     if (!rawUri) return rawUri;
     try {
-      const resolved = new URL(rawUri, baseUrl).href;
+      let resolved = new URL(rawUri, baseUrl).href;
+      // Panel URLs: drop the session params before wrapping. The proxy
+      // substitutes its own session at fetch time, so the wrapped URL
+      // stays identical for every viewer and the CDN can cache segments.
+      if (resolved.includes(PANEL_HOST)) {
+        const u = new URL(resolved);
+        u.searchParams.delete('device');
+        u.searchParams.delete('token');
+        resolved = u.href;
+      }
       return `/api/proxy?ch=${encodeURIComponent(channelId)}&u=${encodeURIComponent(resolved)}`;
     } catch (e) {
       return rawUri;
@@ -107,8 +116,17 @@ async function fetchPanelToken() {
   return panelSession.token;
 }
 
+let panelRefreshInFlight = false;
+
 async function getPanelToken(forceRefresh) {
   if (!forceRefresh && panelSession.token && (Date.now() - panelSession.fetchedAt) < PANEL_TOKEN_TTL_MS) {
+    // Refresh in the background once the token is half-used, so the
+    // token served to players has been active for a while — a just
+    // minted token can take a moment to activate on the panel.
+    if ((Date.now() - panelSession.fetchedAt) > PANEL_TOKEN_TTL_MS / 2 && !panelRefreshInFlight) {
+      panelRefreshInFlight = true;
+      fetchPanelToken().catch(() => {}).finally(() => { panelRefreshInFlight = false; });
+    }
     return panelSession.token;
   }
   return fetchPanelToken();
@@ -139,14 +157,23 @@ async function fetchPanelWithRetry(rawUrl, headers) {
   let token = await getPanelToken(false);
   let url = applyPanelSession(rawUrl, token);
   let fetched = await fetchWithRedirects(url, headers, 5);
-  if (fetched.res.status !== 403) return fetched;
-  await panelWait(2500);
-  fetched = await fetchWithRedirects(url, headers, 5);
+  // A freshly minted token can take a moment to activate on the panel;
+  // poll at short intervals instead of sleeping for seconds.
+  let deadline = Date.now() + 3000;
+  while (fetched.res.status === 403 && Date.now() < deadline) {
+    await panelWait(400);
+    fetched = await fetchWithRedirects(url, headers, 5);
+  }
   if (fetched.res.status !== 403) return fetched;
   token = await getPanelToken(true);
   url = applyPanelSession(rawUrl, token);
-  await panelWait(1500);
-  return fetchWithRedirects(url, headers, 5);
+  deadline = Date.now() + 2000;
+  fetched = await fetchWithRedirects(url, headers, 5);
+  while (fetched.res.status === 403 && Date.now() < deadline) {
+    await panelWait(400);
+    fetched = await fetchWithRedirects(url, headers, 5);
+  }
+  return fetched;
 }
 
 module.exports = async (req, res) => {
@@ -274,17 +301,22 @@ module.exports = async (req, res) => {
     }
 
     // --- Peek first 32 bytes to detect #EXTM3U without content-type ---
-    // For non-mpegurl content-type, check first chunk for playlist marker
+    // For non-mpegurl content-type, check first chunk for playlist marker.
+    // Panel segment files skip the peek entirely so the first byte can
+    // flow to the player immediately (faster start, less buffering).
     const { Readable } = require('stream');
-    const reader = upstreamRes.body.getReader();
+    let reader = upstreamRes.body.getReader();
     let firstChunk = null;
     let isPlaylist = false;
+    const isSegmentLike = isPanelUrl && /\.(ts|m4s|aac|mp4|m4a|mp3)([?#]|$)/i.test(finalUrl);
 
-    const { value: firstValue, done: firstDone } = await reader.read();
-    if (!firstDone && firstValue) {
-      firstChunk = Buffer.from(firstValue);
-      const head = firstChunk.slice(0, 32).toString('utf8').trimStart();
-      isPlaylist = head.startsWith('#EXTM3U');
+    if (!isSegmentLike) {
+      const { value: firstValue, done: firstDone } = await reader.read();
+      if (!firstDone && firstValue) {
+        firstChunk = Buffer.from(firstValue);
+        const head = firstChunk.slice(0, 32).toString('utf8').trimStart();
+        isPlaylist = head.startsWith('#EXTM3U');
+      }
     }
 
     if (isPlaylist) {
@@ -316,7 +348,7 @@ module.exports = async (req, res) => {
       if (segLen) res.setHeader('Content-Length', segLen);
       const segRange = upstreamRes.headers.get('content-range');
       if (segRange) res.setHeader('Content-Range', segRange);
-      res.setHeader('Cache-Control', 'public, max-age=10');
+      res.setHeader('Cache-Control', 'public, max-age=10, s-maxage=10');
       res.status(upstreamRes.status);
       if (firstChunk && firstChunk.length) res.write(firstChunk);
       while (true) {
@@ -343,3 +375,7 @@ module.exports = async (req, res) => {
     res.end();
   }
 };
+
+// Run near Bangladesh (Singapore) so panel fetches and segment piping
+// do not cross the Pacific twice — faster start, less buffering.
+module.exports.config = { regions: ['sin1'] };
