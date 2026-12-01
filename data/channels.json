@@ -120,6 +120,16 @@
     "order": 9
   },
   {
+    "name": "Sony Ten Sports 2 HD",
+    "logo": "https://assets-prod.services.toffeelive.com/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png",
+    "category": "Sports",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
+    "status": "ONLINE",
+    "is_pinned": true,
+    "id": "ch-1796132237701-34",
+    "order": 10
+  },
+  {
     "id": "ch-1796133000000-2",
     "name": "Sony Sports 3",
     "category": "Sports",
@@ -132,16 +142,6 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "order": 10
-  },
-  {
-    "name": "Sony Ten Sports 2 HD",
-    "logo": "https://assets-prod.services.toffeelive.com/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png",
-    "category": "Sports",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1796135435~Starts=1796131835~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=6IVnEUK2tM4CZtBeOD2M4K9QRF-Lkq-mwrD4WuPOnqH-iQNRpKv26VchlAzbsEH1Pi3jEbmL3GHF_RR-SwyHDQ",
-    "status": "ONLINE",
-    "is_pinned": true,
-    "id": "ch-1796132237701-34",
     "order": 11
   },
   {
