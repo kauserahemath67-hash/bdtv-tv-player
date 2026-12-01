@@ -795,46 +795,6 @@
     "order": 78
   },
   {
-    "name": "History 18",
-    "logo": "https://i.imgur.com/ulHoqlP.png",
-    "category": "General",
-    "url": "http://103.151.60.162:2122/play/bj4m/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796131863913-11",
-    "order": 79
-  },
-  {
-    "name": "Travelxp HD",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
-    "category": "General",
-    "url": "http://103.151.60.162:2122/play/b96j/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796131863914-34",
-    "order": 80
-  },
-  {
-    "name": "+MaisUm",
-    "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
-    "category": "General",
-    "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132012319-301",
-    "order": 81
-  },
-  {
-    "name": "Al Quran",
-    "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1778086065071.png",
-    "category": "General",
-    "url": "https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132012319-302",
-    "order": 82
-  },
-  {
     "name": "Ananda TV",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_fb867854a7203c153946b83ab4e972e6_playmist_ananda_tv_400x400.jpg",
     "category": "Bangla",
@@ -842,7 +802,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-0",
-    "order": 83
+    "order": 79
   },
   {
     "name": "Asian TV",
@@ -852,7 +812,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-1",
-    "order": 84
+    "order": 80
   },
   {
     "name": "ATN Bangla",
@@ -862,7 +822,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-2",
-    "order": 85
+    "order": 81
   },
   {
     "name": "ATN News",
@@ -872,7 +832,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-3",
-    "order": 86
+    "order": 82
   },
   {
     "name": "Bangla TV",
@@ -882,7 +842,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-4",
-    "order": 87
+    "order": 83
   },
   {
     "name": "Bangla Vision",
@@ -892,7 +852,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-5",
-    "order": 88
+    "order": 84
   },
   {
     "name": "Bijoy TV",
@@ -902,7 +862,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-6",
-    "order": 89
+    "order": 85
   },
   {
     "name": "Boishakhi TV",
@@ -912,7 +872,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-7",
-    "order": 90
+    "order": 86
   },
   {
     "name": "BTV CTG",
@@ -922,7 +882,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-8",
-    "order": 91
+    "order": 87
   },
   {
     "name": "BTV National",
@@ -932,7 +892,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-9",
-    "order": 92
+    "order": 88
   },
   {
     "name": "BTV News",
@@ -942,7 +902,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-11",
-    "order": 93
+    "order": 89
   },
   {
     "name": "BTV World",
@@ -952,7 +912,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-12",
-    "order": 94
+    "order": 90
   },
   {
     "name": "Channel 24",
@@ -962,7 +922,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-13",
-    "order": 95
+    "order": 91
   },
   {
     "name": "Channel 52",
@@ -972,7 +932,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-14",
-    "order": 96
+    "order": 92
   },
   {
     "name": "Channel 9",
@@ -982,7 +942,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-15",
-    "order": 97
+    "order": 93
   },
   {
     "name": "Channel I",
@@ -992,7 +952,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-16",
-    "order": 98
+    "order": 94
   },
   {
     "name": "DBC News",
@@ -1002,7 +962,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-17",
-    "order": 99
+    "order": 95
   },
   {
     "name": "Deepto TV",
@@ -1012,7 +972,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-18",
-    "order": 100
+    "order": 96
   },
   {
     "name": "Desh TV",
@@ -1022,7 +982,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-19",
-    "order": 101
+    "order": 97
   },
   {
     "name": "Drama 24",
@@ -1032,7 +992,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-20",
-    "order": 102
+    "order": 98
   },
   {
     "name": "Ekattor TV",
@@ -1042,7 +1002,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-21",
-    "order": 103
+    "order": 99
   },
   {
     "name": "Ekhon TV",
@@ -1052,7 +1012,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-22",
-    "order": 104
+    "order": 100
   },
   {
     "name": "ETV",
@@ -1062,7 +1022,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-23",
-    "order": 105
+    "order": 101
   },
   {
     "name": "Gazi TV",
@@ -1072,7 +1032,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-24",
-    "order": 106
+    "order": 102
   },
   {
     "name": "Global TV",
@@ -1082,7 +1042,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-25",
-    "order": 107
+    "order": 103
   },
   {
     "name": "IBTV USA",
@@ -1092,7 +1052,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-26",
-    "order": 108
+    "order": 104
   },
   {
     "name": "Independent TV",
@@ -1102,7 +1062,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-27",
-    "order": 109
+    "order": 105
   },
   {
     "name": "Iqra Bangla",
@@ -1112,7 +1072,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-28",
-    "order": 110
+    "order": 106
   },
   {
     "name": "Jamuna TV",
@@ -1122,7 +1082,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-29",
-    "order": 111
+    "order": 107
   },
   {
     "name": "Maasranga TV",
@@ -1132,7 +1092,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-30",
-    "order": 112
+    "order": 108
   },
   {
     "name": "MADANI TV",
@@ -1142,7 +1102,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-31",
-    "order": 113
+    "order": 109
   },
   {
     "name": "Millennium TV",
@@ -1152,7 +1112,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-32",
-    "order": 114
+    "order": 110
   },
   {
     "name": "Mohona TV",
@@ -1162,7 +1122,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-33",
-    "order": 115
+    "order": 111
   },
   {
     "name": "My TV",
@@ -1172,7 +1132,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-34",
-    "order": 116
+    "order": 112
   },
   {
     "name": "News 24 BD",
@@ -1182,7 +1142,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-35",
-    "order": 117
+    "order": 113
   },
   {
     "name": "NEXUS TV",
@@ -1192,7 +1152,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-36",
-    "order": 118
+    "order": 114
   },
   {
     "name": "NTV",
@@ -1202,7 +1162,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-37",
-    "order": 119
+    "order": 115
   },
   {
     "name": "NTV Europe",
@@ -1212,7 +1172,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-38",
-    "order": 120
+    "order": 116
   },
   {
     "name": "Peace TV Bangla HD",
@@ -1222,7 +1182,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-39",
-    "order": 121
+    "order": 117
   },
   {
     "name": "RTV",
@@ -1232,7 +1192,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-40",
-    "order": 122
+    "order": 118
   },
   {
     "name": "Rupshi Bangla",
@@ -1242,7 +1202,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-41",
-    "order": 123
+    "order": 119
   },
   {
     "name": "SA TV",
@@ -1252,7 +1212,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-42",
-    "order": 124
+    "order": 120
   },
   {
     "name": "Somoy TV",
@@ -1262,7 +1222,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-43",
-    "order": 125
+    "order": 121
   },
   {
     "name": "Star News",
@@ -1272,7 +1232,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-44",
-    "order": 126
+    "order": 122
   },
   {
     "name": "Thikana",
@@ -1282,7 +1242,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-46",
-    "order": 127
+    "order": 123
   },
   {
     "name": "TIME TV USA",
@@ -1292,6 +1252,46 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796130811822-47",
+    "order": 124
+  },
+  {
+    "name": "History 18",
+    "logo": "https://i.imgur.com/ulHoqlP.png",
+    "category": "General",
+    "url": "http://103.151.60.162:2122/play/bj4m/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796131863913-11",
+    "order": 125
+  },
+  {
+    "name": "Travelxp HD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
+    "category": "General",
+    "url": "http://103.151.60.162:2122/play/b96j/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796131863914-34",
+    "order": 126
+  },
+  {
+    "name": "+MaisUm",
+    "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+    "category": "General",
+    "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132012319-301",
+    "order": 127
+  },
+  {
+    "name": "Al Quran",
+    "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1778086065071.png",
+    "category": "General",
+    "url": "https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132012319-302",
     "order": 128
   },
   {
