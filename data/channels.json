@@ -2084,21 +2084,6 @@
     "proxy_user_agent": null
   },
   {
-    "name": "Zee Bangla E",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
-    "category": "Entertainment",
-    "url": "http://103.151.60.162:2122/play/b7a8/web.m3u8?device=web-l86rzfyp&token=w.1796163346.oLRKnTKzxfEvvslWOxqkgl",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796023959930-725",
-    "order": 140,
-    "manual_override": false,
-    "use_proxy": true,
-    "proxy_referer": null,
-    "proxy_user_agent": null,
-    "backup_url": null
-  },
-  {
     "name": "Zee Bangla Sonar",
     "logo": "https://i.postimg.cc/qMBpXCY8/channels4-profile.jpg",
     "category": "Entertainment",
