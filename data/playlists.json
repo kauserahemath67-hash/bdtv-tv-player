@@ -1,12 +1,12 @@
 [
   {
-    "name": "jago_bd_main",
+    "name": "https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd_main.m3u",
     "url": "https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd_main.m3u",
     "format": "M3U Playlist",
     "channelCount": 112,
     "active": true,
     "id": "pl-1796130910282",
-    "savedAt": "2026-12-01T13:15:10.282Z"
+    "savedAt": "2026-12-01T13:15:14.305Z"
   },
   {
     "name": "https://raw.githubusercontent.com/sm-monirulislam/Toffee-Auto-Update/refs/heads/main/toffee_playlist.m3u",
