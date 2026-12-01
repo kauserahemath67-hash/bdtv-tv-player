@@ -45,11 +45,11 @@
     "order": 3
   },
   {
-    "id": "ch-1796133000000-2",
-    "name": "Sony Sports 3",
+    "id": "ch-1796133000000-4",
+    "name": "bein xtra",
     "category": "Sports",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png",
-    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
     "backup_url": null,
     "is_pinned": true,
     "status": "ONLINE",
@@ -60,11 +60,11 @@
     "order": 4
   },
   {
-    "id": "ch-1796133000000-4",
-    "name": "bein xtra",
+    "id": "ch-1796133000000-2",
+    "name": "Sony Sports 3",
     "category": "Sports",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
-    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png",
+    "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8",
     "backup_url": null,
     "is_pinned": true,
     "status": "ONLINE",
