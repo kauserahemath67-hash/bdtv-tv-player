@@ -151,6 +151,46 @@ function panelWait(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+// ── Panel fallback for matched channels ─────────────────────────────────
+// These channels' main links come from other sources, but the same
+// channels also exist on the panel. The running link is NOT replaced:
+// it stays primary, and the panel version takes over only when the main
+// link is dead — either the player asks explicitly (fb=1) after its own
+// attempts fail, or a quick health check from this server finds the main
+// link dead. BD-only sources (Toffee) cannot be health-checked from
+// outside Bangladesh, so for them only the player's fb=1 request (or a
+// later DB refresh) switches over.
+const PANEL_FALLBACK = {
+  'ch-1794166482825-62': 'bz7z',   // Al Jazeera        (panel: Al Jazeera)
+  'ch-1794166482825-265': 'bzmd',  // CNN               (panel: CNN)
+  'ch-1794166482825-310': 'b7yb',  // Discovery Science (panel: Discovery Science)
+  'ch-1794166482825-56': 'bs0g',   // SRK TV            (panel: SRK TV)
+  'ch-1796023959930-725': 'b7a8',  // Zee Bangla E      (panel: Zee Bangla E)
+  'ch-1794166482825-69': 'bmm9',   // bein xtra         (panel: bein xtra)
+  'ch-1794166482825-256': 'bwx6',  // Zee Cinema        (panel: Zee Cinema HD)
+  'ch-1794166482825-307': 'bjc1'   // Animal Planet HD  (panel: Animal Planet)
+};
+const healthCache = new Map(); // channelId -> { alive, at }
+
+async function checkSourceAlive(urlStr, headers) {
+  try {
+    const { res } = await fetchWithRedirects(urlStr, headers, 3);
+    if (!res.ok) {
+      try { await res.body.cancel(); } catch (e) {}
+      return false;
+    }
+    const ct = (res.headers.get('content-type') || '').toLowerCase();
+    if (ct.includes('mpegurl')) {
+      const text = await res.text();
+      return text.trimStart().startsWith('#EXTM3U');
+    }
+    try { await res.body.cancel(); } catch (e) {}
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
 // Fetch a panel URL with the proxy's own session. On 403: wait and retry
 // the same token (it may still be activating), then re-mint and retry.
 async function fetchPanelWithRetry(rawUrl, headers) {
@@ -245,8 +285,8 @@ module.exports = async (req, res) => {
   }
 
   // Panel 2122 URLs are fetched with this proxy's own session (see above)
-  const rawTargetUrl = targetUrl;
-  const isPanelUrl = targetUrl.includes(PANEL_HOST);
+  let rawTargetUrl = targetUrl;
+  let isPanelUrl = targetUrl.includes(PANEL_HOST);
 
   // 3. Prepare upstream headers
   const upstreamHeaders = {};
@@ -262,6 +302,31 @@ module.exports = async (req, res) => {
   // Pass through HTTP Range header if requested
   if (req.headers && req.headers['range']) {
     upstreamHeaders['Range'] = req.headers['range'];
+  }
+
+  // Panel fallback (see PANEL_FALLBACK above): only on the initial
+  // channel request (no explicit u=), never for segment/variant fetches.
+  const fbStreamId = (!parsedQuery.u && req.method === 'GET')
+    ? PANEL_FALLBACK[channel.id] : undefined;
+  if (fbStreamId && !isPanelUrl) {
+    let usePanel = parsedQuery.fb === '1';
+    if (!usePanel && !targetUrl.includes('toffeelive.com')) {
+      const cached = healthCache.get(channel.id);
+      if (cached && (Date.now() - cached.at) < 60000) {
+        usePanel = !cached.alive;
+      } else {
+        const hcHeaders = { ...upstreamHeaders };
+        delete hcHeaders['Range'];
+        const alive = await checkSourceAlive(targetUrl, hcHeaders);
+        healthCache.set(channel.id, { alive, at: Date.now() });
+        usePanel = !alive;
+      }
+    }
+    if (usePanel) {
+      targetUrl = 'http://' + PANEL_HOST + '/play/' + fbStreamId + '/web.m3u8';
+      rawTargetUrl = targetUrl;
+      isPanelUrl = true;
+    }
   }
 
   // 4. Fetch upstream with redirects and 15s timeout
