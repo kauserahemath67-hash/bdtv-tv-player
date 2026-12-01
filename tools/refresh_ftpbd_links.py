@@ -214,7 +214,9 @@ def ftpbd_db_stream_id(url):
 def refresh_ftpbd_links(channels):
     """Rewrite FTPBD-main channels to the panel's current link."""
     cats = fetch_json(FTPBD_BASE + "/dvlwebtv.php?action=get_live_categories")
-    cat_list = cats.get("data") or []
+    # The panel returns a bare JSON array (the live proxy reads it the
+    # same way); accept a {data: [...]} wrapper too, just in case.
+    cat_list = cats if isinstance(cats, list) else (cats.get("data") or [])
     streams = []
     for cat in cat_list:
         cid = cat.get("category_id")
@@ -223,7 +225,8 @@ def refresh_ftpbd_links(channels):
         data = fetch_json(FTPBD_BASE +
                           "/dvlwebtv.php?action=get_live_streams&category_id=" +
                           str(cid))
-        streams.extend(data.get("data") or [])
+        rows = data if isinstance(data, list) else (data.get("data") or [])
+        streams.extend(rows)
     if len(streams) < 30:
         print(f"FTPBD pass skipped: panel listed only {len(streams)} streams")
         return 0
