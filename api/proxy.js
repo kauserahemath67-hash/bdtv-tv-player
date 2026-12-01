@@ -311,6 +311,202 @@ async function resolveFtpbdPlaylistUrl(channel, headers) {
   return finalUrl;
 }
 
+
+// ── RS Live resolution ────────────────────────────────────────────────
+// These channels also exist on RS Live, whose playlists (Toffee, Ayna
+// OTT, JagoBD, Tapmad, iptv-org…) auto-update. On the initial request
+// the proxy looks the channel up in RS's current playlists and hands
+// the player that CURRENT link with a 302 — the video flows directly
+// from the source to the viewer, so this costs no video bandwidth, and
+// a rotated source link heals itself at the next play. If RS has no
+// link at that moment, the request falls through to the DB link.
+// RS_RESOLVE maps channel id -> the channel's (cleaned) name on RS.
+const RS_CONFIG_URL = 'https://raw.githubusercontent.com/rsbd80/RsLive-Go/main/data/config.json';
+const RS_FALLBACK_PLAYLISTS = [
+  'https://raw.githubusercontent.com/sm-monirulislam/Tapmad_Auto_Update_Playlist/refs/heads/main/tapmad_sm.m3u',
+  'https://raw.githubusercontent.com/sm-monirulislam/Toffee-Auto-Update/refs/heads/main/toffee_playlist.m3u',
+  'https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u',
+  'https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd_main.m3u',
+  'https://iptv-org.github.io/iptv/countries/bd.m3u',
+  'https://iptv-org.github.io/iptv/countries/in.m3u',
+  'https://raw.githubusercontent.com/jannatulbusra000/Sports-Playlist/refs/heads/main/sports.m3u'
+];
+const RS_RESOLVE = {
+  'ch-1794166482825-313': '&tv hd',
+  'ch-1794495162971': '9x jalwa',
+  'ch-1794166482825-1': 'a sports hd',
+  'ch-1794166482825-40': 'atn news',
+  'ch-1794166482825-264': 'awsn tv',
+  'ch-1794166482825-86': 'alankar tv',
+  'ch-1794166482825-32': 'ananda tv',
+  'ch-1794166482825-31': 'asian tv',
+  'ch-1794166482825-89': 'asianet movies',
+  'ch-1794166482825-38': 'atn bangla',
+  'ch-1794166482825-44': 'ayna tv',
+  'ch-1794166482825-91': 'b4u bhojpuri plus',
+  'ch-1794415632665': 'b4u kadak',
+  'ch-1794166482825-92': 'b4u movies',
+  'ch-1794166482825-68': 'b4u music',
+  'ch-1794507563689': 'balle balle hd',
+  'ch-1794166482825-269': 'bangla tv',
+  'ch-1794166482825-93': 'bhojpuri cinema',
+  'ch-1794166482825-26': 'bijoy tv',
+  'ch-1794166482825-37': 'boishakhi tv',
+  'ch-1794166482825-281': 'cgtn',
+  'ch-1794166482825-47': 'channel 9',
+  'ch-1794166482825-276': 'channel news asia',
+  'ch-1794166482825-267': 'channel s',
+  'ch-1794166482825-314': 'channel i',
+  'ch-1794166482825-118': 'colors cineplex',
+  'ch-1794166482825-278': 'dw',
+  'ch-1794507501306': 'dangal 2',
+  'ch-1794415515812': 'dangal tv',
+  'ch-1794166482825-273': 'desh tv',
+  'ch-1794166482825-80': 'discovery',
+  'ch-1794166482825-287': 'discovery kids',
+  'ch-1794166482825-311': 'discovery turbo',
+  'ch-1794166482825-127': 'etv cinema',
+  'ch-1794480848276': 'ekhon tv',
+  'ch-1794166482825-33': 'ekushey tv',
+  'ch-1794166482825-126': 'epic bhojpuri digital',
+  'ch-1794166482825-58': 'fox sports 1',
+  'ch-1794166482825-280': 'france 24',
+  'ch-1794166482825-28': 'g series',
+  'ch-1794166482825-266': 'global tv',
+  'ch-1794166482825-137': 'goldmines',
+  'ch-1794415588924': 'goldmines movies',
+  'ch-1794166482825-291': 'hum',
+  'ch-1794166482825-292': 'hum masala',
+  'ch-1794166482825-293': 'hum sitaray',
+  'ch-1794166482825-43': 'independent tv',
+  'ch-1794166482825-148': 'indywood tv',
+  'ch-1794166482825-312': 'investigation discovery hd',
+  'ch-1794166482825-272': 'islamic tv',
+  'ch-1794166482825-151': 'kcm india',
+  'ch-1794166482825-150': 'kairali we',
+  'ch-1794166482825-71': 'khushboo bangla',
+  'ch-1794415679660': 'madani channel bangla',
+  'ch-1794166482825-157': 'maha movie',
+  'ch-1794166482825-158': 'mahua play',
+  'ch-1794166482825-159': 'manoranjan grand',
+  'ch-1794166482825-160': 'manoranjan movies',
+  'ch-1794166482825-11': 'matribhumi tv',
+  'ch-1794166482825-42': 'mohona tv',
+  'ch-1794166482825-29': 'movie bangla',
+  'ch-1794166482825-171': 'movie punjab',
+  'ch-1794166482825-67': 'music india',
+  'ch-1794166482825-39': 'my tv',
+  'ch-1794166482825-182': 'nh bollyflix',
+  'ch-1794166482825-183': 'nh tamil gold',
+  'ch-1794166482825-55': 'ntv',
+  'ch-1794166482825-52': 'news 24 bd',
+  'ch-1794166482825-271': 'nexus tv',
+  'ch-1794415721404': 'peace tv bangla',
+  'ch-1794166482825-194': 'pitaara',
+  'ch-1794166482825-195': 'pocket films',
+  'ch-1794166482825-197': 'public movies',
+  'ch-1794166482825-198': 'punjabi shorts',
+  'ch-1794166482825-34': 'rtv',
+  'ch-1794166482825-268': 'rajdhani tv',
+  'ch-1794166482825-279': 'russia today',
+  'ch-1794743491015': 'sa tv',
+  'ch-1794166482825-18': 'sananda tv',
+  'ch-1794166482825-24': 'sangeet bangla',
+  'ch-1794166482825-284': 'saudi quran',
+  'ch-1794166482825-283': 'saudi sunnah',
+  'ch-1794166482825-224': 'shemaroo josh',
+  'ch-1794166482825-225': 'shubh cinema tv',
+  'ch-1794166482825-230': 'sonar bangla',
+  'ch-1794166482825-231': 'soneri cinema',
+  'ch-1794166482825-308': 'sony bbc earth hd',
+  'ch-1794166482825-64': 'sony entertainment television hd',
+  'ch-1794166482825-65': 'sony max 2',
+  'ch-1794166482825-295': 'sony sab hd',
+  'ch-1794166482825-236': 'south station',
+  'ch-1794166482825-239': 'star maa movies hd',
+  'ch-1794166482825-59': 'star news',
+  'ch-1794166482825-240': 'studio one +',
+  'ch-1794659697502-0': 't sports',
+  'ch-1794166482825-305': 'tlc hd',
+  'ch-1794480957543': 'tnt sport 1',
+  'ch-1794166482825-277': 'trt world',
+  'ch-1794166482825-242': 'thalaa tv',
+  'ch-1794166482825-243': 'the movie club',
+  'ch-1794166482825-50': 'thikana',
+  'ch-1794166482825-260': 'toffee movies',
+  'ch-1794166482825-259': 'toffee tv',
+  'ch-1794166482825-245': 'tolly tv',
+  'ch-1794252486660': 'yrf music',
+  'ch-1794166482825-255': 'zb cinema',
+  'ch-1794166482825-289': 'zee anmol',
+  'ch-1794166482825-302': 'zee cafe',
+  'ch-1794166482825-256': 'zee cinema hd',
+  'ch-1794166482825-290': 'zing'
+};
+let rsCache = { at: 0, byName: new Map() };
+
+function rsCleanName(s) {
+  let out = String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  let prev = null;
+  while (prev !== out) {
+    prev = out;
+    out = out.replace(/\s*(\([^)]*\)|\[[^\]]*\])\s*$/, '').trim();
+  }
+  return out;
+}
+
+function unwrapRsLink(u) {
+  try {
+    const inner = new URL(u).searchParams.get('u');
+    if (inner && inner.startsWith('http')) return inner;
+  } catch (e) { /* not a wrapped link */ }
+  return u;
+}
+
+async function fetchRsLinks(headers) {
+  if (rsCache.byName.size && (Date.now() - rsCache.at) < 5 * 60 * 1000) return rsCache.byName;
+  let playlists = RS_FALLBACK_PLAYLISTS;
+  try {
+    const r = await fetch(RS_CONFIG_URL, { headers, signal: AbortSignal.timeout(10000) });
+    if (r.ok) {
+      const cfg = await r.json();
+      if (cfg && Array.isArray(cfg.playlists) && cfg.playlists.length) {
+        playlists = cfg.playlists.map((p) => p.url).filter(Boolean);
+      }
+    }
+  } catch (e) { /* keep the fallback playlist list */ }
+  const byName = new Map();
+  for (const u of playlists) {
+    try {
+      const r = await fetch(u, { headers, signal: AbortSignal.timeout(10000) });
+      if (!r.ok) continue;
+      const lines = (await r.text()).split(/\r?\n/);
+      for (let i = 0; i < lines.length; i++) {
+        if (!lines[i].startsWith('#EXTINF:')) continue;
+        const nm = lines[i].split(',').pop().trim();
+        let link = '';
+        for (let j = i + 1; j < Math.min(i + 4, lines.length); j++) {
+          const t = lines[j].trim();
+          if (t.startsWith('http')) { link = t; break; }
+          if (!t.startsWith('#')) break;
+        }
+        if (!nm || !link) continue;
+        const key = rsCleanName(nm);
+        if (!byName.has(key)) byName.set(key, unwrapRsLink(link));
+      }
+    } catch (e) { /* one bad playlist must not sink the rest */ }
+  }
+  if (byName.size) rsCache = { at: Date.now(), byName };
+  return byName;
+}
+
+async function resolveRsLink(channel, headers) {
+  const key = RS_RESOLVE[channel.id];
+  if (!key) return null;
+  const byName = await fetchRsLinks(headers);
+  return byName.get(key) || null;
+}
+
 module.exports = async (req, res) => {
   // Ensure helper methods on response object if not already present
   if (typeof res.status !== 'function') {
@@ -445,6 +641,21 @@ module.exports = async (req, res) => {
         rawTargetUrl = resolved;
       }
     } catch (e) { /* resolution failed — keep the DB link as-is */ }
+  }
+
+  // RS-matched channels (see the RS block above): hand the player RS's
+  // current link. fb=1 requests skip this — they belong to the panel
+  // fallback below.
+  if (!parsedQuery.u && !parsedQuery.fb && req.method === 'GET' && !isPanelUrl && !isFtpbdUrl && RS_RESOLVE[channel.id]) {
+    try {
+      const rsLink = await resolveRsLink(channel, upstreamHeaders);
+      if (rsLink) {
+        res.setHeader('Access-Control-Allow-Origin', '*');
+        res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+        res.setHeader('Location', rsLink);
+        return res.status(302).end();
+      }
+    } catch (e) { /* RS unreachable — fall through to the DB link */ }
   }
 
   // 4. Fetch upstream with redirects and 15s timeout
