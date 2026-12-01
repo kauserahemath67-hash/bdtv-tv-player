@@ -58,6 +58,17 @@ BD_ONLY_HOSTS = ("prod-linear-media.toffeelive.com",
                  "toffeelive.com")
 FTPBD_MARK = "ftpbd"  # host substring of the never-touch panel
 PANEL_MARK = "103.151.60.162"  # panel-2122: its session-token links only
+
+# Kauser's standing NEVER_TOUCH rule: no bot may ever change these
+# channels' links, whatever the source. (The RS pass once replaced
+# T Sports 1's own server link with an RS link — 2026-12-01.)
+NEVER_TOUCH_NAMES = {"Btv HD"}
+NEVER_TOUCH_PREFIXES = ("T Sports",)
+
+
+def never_touch(name):
+    return name in NEVER_TOUCH_NAMES or any(
+        name.startswith(p) for p in NEVER_TOUCH_PREFIXES)
 # work for the network that minted them, so a panel main NEVER counts as
 # "alive" here — it is always replaced when RS offers a candidate.
 
@@ -484,6 +495,8 @@ def refresh_rs_matched(channels):
             continue
         if ch["name"] in MANAGED:
             continue  # the bot's own logic above handles these
+        if never_touch(ch["name"]):
+            continue  # Kauser's NEVER_TOUCH channels
         cur = clean_url(ch.get("url") or "")
         if FTPBD_MARK in host_of(cur) or PANEL_MARK in host_of(cur):
             continue  # never touch FTPBD or panel mains
@@ -511,6 +524,8 @@ def main() -> int:
 
     changed = 0
     for name in MANAGED:
+        if never_touch(name):
+            continue
         ch = by_name.get(name)
         if not ch:
             print(f"- {name}: NOT IN DB")
