@@ -154,7 +154,7 @@ module.exports = async (req, res) => {
           // URL so the app starts at the proxy instead of wasting its
           // first attempt on a link that cannot load.
           play_url: c.use_proxy
-            ? `https://bdtv-app.vercel.app/api/proxy?ch=${encodeURIComponent(c.id)}`
+            ? `https://bdtvfree.vercel.app/api/proxy?ch=${encodeURIComponent(c.id)}`
             : c.url,
           headers: headers
         };
