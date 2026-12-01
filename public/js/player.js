@@ -1007,7 +1007,7 @@ class IPTVPlayer {
       // list), so every later play starts at the proxy too.
       const proxyFirst = channel.use_proxy && channel.id;
       const rawPlayUrl = proxyFirst
-        ? `https://bdtv-app.vercel.app/api/proxy?ch=${encodeURIComponent(channel.id)}${channel._fbNext ? '&fb=1' : ''}`
+        ? `https://bdtvfree.vercel.app/api/proxy?ch=${encodeURIComponent(channel.id)}${channel._fbNext ? '&fb=1' : ''}`
         : (channel.play_url || channel.url);
       if (proxyFirst) channel._fbNext = false;
       const cleanUrl = rawPlayUrl.replace(/([?&])nocache=\d+(&|$)/, '$1').replace(/[?&]$/, '');
@@ -1019,7 +1019,7 @@ class IPTVPlayer {
         // Start the failure cascade at Path 2 (proxy) — never back to direct.
         this.currentPlayPath = 2;
         if (backupUrl) {
-          backupUrl = `https://bdtv-app.vercel.app/api/proxy?ch=${encodeURIComponent(channel.id)}&u=${encodeURIComponent(backupUrl)}`;
+          backupUrl = `https://bdtvfree.vercel.app/api/proxy?ch=${encodeURIComponent(channel.id)}&u=${encodeURIComponent(backupUrl)}`;
         }
       }
       bridge.playNativeStream(cleanUrl, JSON.stringify(headers), backupUrl, channel.name);
@@ -1072,7 +1072,7 @@ class IPTVPlayer {
       this.hideError();
 
       const rawProxy = (/^\/api\/proxy/.test(ch.url) ? ch.url : `/api/proxy?ch=${encodeURIComponent(ch.id)}`);
-      const fullProxy = rawProxy.startsWith('http') ? rawProxy : `https://bdtv-app.vercel.app${rawProxy}`;
+      const fullProxy = rawProxy.startsWith('http') ? rawProxy : `https://bdtvfree.vercel.app${rawProxy}`;
 
       console.log(`[Path 2: Native Proxy] Automatically switching to proxy for ${ch.name}: ${fullProxy}`);
       const bridge = window.AndroidBridge || window.AndroidApp;
@@ -1098,7 +1098,7 @@ class IPTVPlayer {
       document.body.classList.remove('native-player');
 
       const rawProxy = (/^\/api\/proxy/.test(ch.url) ? ch.url : `/api/proxy?ch=${encodeURIComponent(ch.id)}`);
-      const fullProxy = rawProxy.startsWith('http') ? rawProxy : `https://bdtv-app.vercel.app${rawProxy}`;
+      const fullProxy = rawProxy.startsWith('http') ? rawProxy : `https://bdtvfree.vercel.app${rawProxy}`;
 
       console.log(`[Path 3: Web HLS.js Proxy] Automatically falling back to HLS.js for ${ch.name}: ${fullProxy}`);
       // The native proxy path already failed — ask the proxy for the
