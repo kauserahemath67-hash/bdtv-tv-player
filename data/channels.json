@@ -324,7 +324,7 @@
     "id": "ch-1796023959930-712",
     "order": 22,
     "manual_override": false,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bd1k/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -339,7 +339,7 @@
     "id": "ch-1796023959930-711",
     "order": 23,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b5js/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -354,7 +354,7 @@
     "id": "ch-1796023959930-724",
     "order": 24,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bqj2/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -369,7 +369,7 @@
     "id": "ch-1796023959930-702",
     "order": 25,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/buvm/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -384,7 +384,7 @@
     "id": "ch-1796023959930-703",
     "order": 26,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bksz/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -399,7 +399,7 @@
     "id": "ch-1796023959930-726",
     "order": 27,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b2xt/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -729,7 +729,7 @@
     "id": "ch-1796023959930-701",
     "order": 49,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bw05/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -1253,7 +1253,7 @@
     "id": "ch-1796023959930-719",
     "order": 84,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bliq/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -1268,7 +1268,7 @@
     "id": "ch-1796023959930-717",
     "order": 85,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b801/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -1283,7 +1283,7 @@
     "id": "ch-1796023959930-718",
     "order": 86,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bnjd/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -1418,7 +1418,7 @@
     "id": "ch-1795884850445-120",
     "order": 95,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": null
@@ -1538,7 +1538,7 @@
     "id": "ch-1796023959930-704",
     "order": 103,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bo00/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -1583,7 +1583,7 @@
     "id": "ch-1794166482825-13",
     "order": 106,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": null
@@ -1733,7 +1733,7 @@
     "id": "ch-1796023959930-716",
     "order": 116,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bebi/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -1838,7 +1838,7 @@
     "id": "ch-1794166482825-63",
     "order": 123,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8"
@@ -1913,7 +1913,7 @@
     "id": "ch-1796023959930-715",
     "order": 128,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b18x/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -1943,7 +1943,7 @@
     "id": "ch-1796023959930-708",
     "order": 130,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bvv5/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -2849,7 +2849,7 @@
     "id": "ch-1796023959930-700",
     "order": 202,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b37l/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -2864,7 +2864,7 @@
     "id": "ch-1796023959930-714",
     "order": 203,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b5wa/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -2879,7 +2879,7 @@
     "id": "ch-1796023959930-713",
     "order": 204,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b9v0/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -3240,7 +3240,7 @@
     "order": 233,
     "status": "ONLINE",
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "backup_url": "http://103.151.60.162:2122/play/b3yb/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe",
     "proxy_referer": null,
     "proxy_user_agent": null
@@ -3757,7 +3757,7 @@
     "order": 277,
     "status": "ONLINE",
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "backup_url": "http://103.151.60.162:2122/play/bxaa/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe",
     "proxy_referer": null,
     "proxy_user_agent": null
@@ -3772,7 +3772,7 @@
     "id": "ch-1796023959930-710",
     "order": 278,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bfc4/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -3787,7 +3787,7 @@
     "order": 279,
     "status": "ONLINE",
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "backup_url": "http://103.151.60.162:2122/play/btmz/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe",
     "proxy_referer": null,
     "proxy_user_agent": null
@@ -4153,7 +4153,7 @@
     "id": "ch-1796023959930-705",
     "order": 305,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bj4m/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -4238,7 +4238,7 @@
     "id": "ch-1796023959930-709",
     "order": 311,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/b96j/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -4342,7 +4342,7 @@
     "id": "ch-1796023959930-707",
     "order": 318,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bpbb/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -4357,7 +4357,7 @@
     "id": "ch-1796023959930-706",
     "order": 319,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bwnh/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -4417,7 +4417,7 @@
     "id": "ch-1794166482825-79",
     "order": 323,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": null,
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bjc1/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -4597,7 +4597,7 @@
     "order": 335,
     "status": "ONLINE",
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "backup_url": null,
     "proxy_referer": null,
     "proxy_user_agent": null
@@ -4612,7 +4612,7 @@
     "order": 336,
     "status": "ONLINE",
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "backup_url": "http://103.151.60.162:2122/play/bxyc/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe",
     "proxy_referer": null,
     "proxy_user_agent": null
@@ -4642,7 +4642,7 @@
     "order": 338,
     "status": "ONLINE",
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "backup_url": "http://103.151.60.162:2122/play/buon/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe",
     "proxy_referer": null,
     "proxy_user_agent": null
@@ -4717,7 +4717,7 @@
     "id": "ch-1794166482825-318",
     "order": 343,
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "proxy_referer": "https://iptvcable.netlify.app/",
     "proxy_user_agent": null,
     "backup_url": "http://103.151.60.162:2122/play/bqpd/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe"
@@ -4792,7 +4792,7 @@
     "order": 348,
     "status": "ONLINE",
     "manual_override": true,
-    "use_proxy": false,
+    "use_proxy": true,
     "backup_url": "http://103.151.60.162:2122/play/bifa/webabr.m3u8?device=web-l86rzfyp&token=w.1796154756.m2LgFL3_Xz2BPsMr3HHqfe",
     "proxy_referer": null,
     "proxy_user_agent": null
