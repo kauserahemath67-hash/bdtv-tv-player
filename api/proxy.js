@@ -212,6 +212,105 @@ async function fetchPanelWithRetry(rawUrl, headers) {
   return fetched;
 }
 
+// ── FTPBD panel resolution ──────────────────────────────────────────────
+// The FTPBD links stored in the DB carry the panel's password path
+// (…/live/FTPBD-LIVETV/FTPBD-2026/<id>.m3u8), which dies every time the
+// panel rotates it (the current one is FTPBD-2027-x). So for FTPBD
+// channels this proxy resolves the CURRENT link from the panel itself at
+// play time: the panel's stream list gives the stream id for the channel
+// name (the DB link's id is the fallback — ids are stable, and one DB id
+// had already drifted to a different channel), and the panel's own
+// action=stream endpoint redirects to today's real playlist URL. The DB
+// link itself is never modified.
+const FTPBD_HOST = 'live.ftpbdlive.com:8080';
+const FTPBD_BASE = 'http://' + FTPBD_HOST;
+let ftpbdListCache = { at: 0, names: [] };
+const ftpbdResolveCache = new Map(); // channelId -> { url, at }
+
+function ftpbdTokens(name, loose) {
+  let t = String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').split(' ').filter(Boolean);
+  t = t.filter((x) => !['hd', 'sd', 'fhd', 'uhd', '4k'].includes(x));
+  if (loose) t = t.filter((x) => !['ten', 'national'].includes(x));
+  return t.join(' ');
+}
+
+async function fetchFtpbdStreams(headers) {
+  if (ftpbdListCache.names.length && (Date.now() - ftpbdListCache.at) < 5 * 60 * 1000) {
+    return ftpbdListCache;
+  }
+  const catsRes = await fetch(FTPBD_BASE + '/dvlwebtv.php?action=get_live_categories', {
+    headers, signal: AbortSignal.timeout(10000)
+  });
+  if (!catsRes.ok) throw new Error('FTPBD categories failed: ' + catsRes.status);
+  const cats = await catsRes.json();
+  const names = [];
+  for (const cat of cats) {
+    try {
+      const r = await fetch(FTPBD_BASE + '/dvlwebtv.php?action=get_live_streams&category_id=' + encodeURIComponent(cat.category_id), {
+        headers, signal: AbortSignal.timeout(10000)
+      });
+      if (!r.ok) continue;
+      const arr = await r.json();
+      for (const s of arr) {
+        names.push({ id: Number(s.stream_id), key: ftpbdTokens(s.name, false), looseKey: ftpbdTokens(s.name, true) });
+      }
+    } catch (e) { /* one bad category must not sink the whole list */ }
+  }
+  if (!names.length) throw new Error('FTPBD stream list empty');
+  ftpbdListCache = { at: Date.now(), names };
+  return ftpbdListCache;
+}
+
+function matchFtpbdStreamId(list, channelName, dbId) {
+  const key = ftpbdTokens(channelName, false);
+  const looseKey = ftpbdTokens(channelName, true);
+  let hit = list.names.filter((n) => n.key === key);
+  if (hit.length === 1) return hit[0].id;
+  hit = list.names.filter((n) => n.looseKey === looseKey);
+  if (hit.length === 1) return hit[0].id;
+  const ct = new Set(key.split(' ').filter(Boolean));
+  let best = null;
+  let bestDiff = 99;
+  for (const n of list.names) {
+    const pt = new Set(n.key.split(' ').filter(Boolean));
+    const subset = [...ct].every((x) => pt.has(x)) || [...pt].every((x) => ct.has(x));
+    if (!subset) continue;
+    const diff = Math.abs(pt.size - ct.size);
+    if (diff < bestDiff) { bestDiff = diff; best = n; }
+    else if (diff === bestDiff) { best = null; }
+  }
+  if (best) return best.id;
+  return dbId || null;
+}
+
+async function resolveFtpbdPlaylistUrl(channel, headers) {
+  const cached = ftpbdResolveCache.get(channel.id);
+  if (cached && (Date.now() - cached.at) < 60000) return cached.url;
+  let raw = String(channel.url || '');
+  try {
+    const inner = new URL(raw).searchParams.get('u');
+    if (inner && inner.includes(FTPBD_HOST)) raw = inner;
+  } catch (e) { /* not a wrapped URL */ }
+  const m = raw.match(/\/(\d+)\.m3u8/);
+  const dbId = m ? Number(m[1]) : null;
+  let streamId = dbId;
+  try {
+    const list = await fetchFtpbdStreams(headers);
+    streamId = matchFtpbdStreamId(list, channel.name, dbId) || dbId;
+  } catch (e) { /* panel list unreachable — fall back to the DB id */ }
+  if (!streamId) return null;
+  const actionUrl = FTPBD_BASE + '/dvlwebtv.php?action=stream&type=live&id=' + streamId + '&ext=m3u8';
+  const res = await fetch(actionUrl, { headers, redirect: 'manual', signal: AbortSignal.timeout(10000) });
+  let finalUrl = actionUrl;
+  if ([301, 302, 303, 307, 308].includes(res.status)) {
+    const loc = res.headers.get('location');
+    if (loc) finalUrl = new URL(loc, actionUrl).href;
+    try { await res.body.cancel(); } catch (e) {}
+  }
+  ftpbdResolveCache.set(channel.id, { url: finalUrl, at: Date.now() });
+  return finalUrl;
+}
+
 module.exports = async (req, res) => {
   // Ensure helper methods on response object if not already present
   if (typeof res.status !== 'function') {
@@ -283,6 +382,7 @@ module.exports = async (req, res) => {
   // Panel 2122 URLs are fetched with this proxy's own session (see above)
   let rawTargetUrl = targetUrl;
   let isPanelUrl = targetUrl.includes(PANEL_HOST);
+  let isFtpbdUrl = targetUrl.includes(FTPBD_HOST);
 
   // 3. Prepare upstream headers
   const upstreamHeaders = {};
@@ -332,6 +432,19 @@ module.exports = async (req, res) => {
       res.setHeader('Location', targetUrl);
       return res.status(302).end();
     }
+  }
+
+  // FTPBD channels (see the FTPBD block above): on the initial channel
+  // request, swap the stale DB link for the panel's current one. Segment
+  // requests (u=) already carry the resolved /hls/ URLs and need no work.
+  if (isFtpbdUrl && !isPanelUrl && !parsedQuery.u && req.method === 'GET') {
+    try {
+      const resolved = await resolveFtpbdPlaylistUrl(channel, upstreamHeaders);
+      if (resolved) {
+        targetUrl = resolved;
+        rawTargetUrl = resolved;
+      }
+    } catch (e) { /* resolution failed — keep the DB link as-is */ }
   }
 
   // 4. Fetch upstream with redirects and 15s timeout
@@ -406,7 +519,7 @@ module.exports = async (req, res) => {
       return res.status(upstreamRes.status === 200 ? 200 : upstreamRes.status).send(rewritten);
     }
 
-    // --- Panel 2122 segments: deliver through this proxy, whole ---
+    // --- Panel 2122 + FTPBD segments: deliver through this proxy, whole ---
     // The panel rejects segment requests from any network except the one
     // that minted the session token, so a redirect would hand the player
     // a URL it cannot use. For panel URLs only, the bytes come through
@@ -417,7 +530,7 @@ module.exports = async (req, res) => {
     // the stream as broken and stop mid-play. On truncation, retry the
     // upstream fetch so the player only ever receives whole segments —
     // or a clean error it can retry, never a corrupt partial segment.
-    if (isPanelUrl) {
+    if (isPanelUrl || isFtpbdUrl) {
       const chunks = [];
       if (firstChunk && firstChunk.length) chunks.push(firstChunk);
       while (true) {
@@ -431,7 +544,9 @@ module.exports = async (req, res) => {
       while (req.method !== 'HEAD' && Number.isFinite(expectedLen) && segBody.length < expectedLen && attempts < 2) {
         attempts++;
         try {
-          const retry = await fetchPanelWithRetry(rawTargetUrl, upstreamHeaders);
+          const retry = isPanelUrl
+            ? await fetchPanelWithRetry(rawTargetUrl, upstreamHeaders)
+            : await fetchWithRedirects(rawTargetUrl, upstreamHeaders, 5);
           if (retry && retry.res && retry.res.ok) {
             const retryBuf = Buffer.from(await retry.res.arrayBuffer());
             if (retryBuf.length >= segBody.length) segBody = retryBuf;
