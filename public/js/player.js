@@ -62,6 +62,8 @@ class IPTVPlayer {
     this.useNativePlayer = false;
     this.currentPlayPath = 1;
     this.chainRetryCount = 0;
+    this._wdLastTime = -1;
+    this._wdStall = 0;
     this.lastDiagnostic = '';
     this.webWatchdog = null;
 
@@ -101,6 +103,34 @@ class IPTVPlayer {
 
     // Subscription + device block watcher — check every 30 seconds during playback
     setInterval(() => this.checkSubscriptionLive(), 30 * 1000);
+    // Stall watchdog (web playback): if the picture has started but the
+    // playhead stops advancing for ~30 s (the stream's link/session died
+    // mid-play), reload the channel from scratch — a fresh request to the
+    // proxy, which brings a NEW live link — instead of sitting frozen.
+    this._wdLastTime = -1;
+    this._wdStall = 0;
+    this._wdLastReload = 0;
+    setInterval(() => {
+      try {
+        if (document.body.classList.contains('native-player')) return;
+        if (!this.video || this.currentIndex < 0 || !this.filteredChannels[this.currentIndex]) return;
+        if (this.video.paused || this.video.ended) { this._wdStall = 0; return; }
+        const t = this.video.currentTime;
+        if (t <= 0) return;
+        if (this._wdLastTime >= 0 && Math.abs(t - this._wdLastTime) < 0.05) {
+          this._wdStall++;
+        } else {
+          this._wdStall = 0;
+        }
+        this._wdLastTime = t;
+        if (this._wdStall >= 6 && (Date.now() - this._wdLastReload) > 30000) {
+          this._wdStall = 0;
+          this._wdLastReload = Date.now();
+          console.log('[StallWatchdog] No progress for ~30s — reloading channel for a fresh link');
+          this.playChannel(this.currentIndex);
+        }
+      } catch (e) {}
+    }, 5000);
   }
 
   // Play initial channel safely respecting the intro animation & chime
@@ -957,6 +987,8 @@ class IPTVPlayer {
     // Reset isolation: Start full chain fresh on every channel switch!
     this.currentPlayPath = 1;
     this.chainRetryCount = 0;
+    this._wdLastTime = -1;
+    this._wdStall = 0;
     this.lastDiagnostic = '';
     clearTimeout(this.webWatchdog);
     clearTimeout(this.silentRetryTimer);
