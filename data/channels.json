@@ -100,6 +100,16 @@
     "order": 7
   },
   {
+    "name": "Willow Sports 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
+    "category": "Sports",
+    "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
+    "status": "ONLINE",
+    "is_pinned": true,
+    "id": "ch-1796132216569-116",
+    "order": 8
+  },
+  {
     "id": "ch-1796133000000-2",
     "name": "Sony Sports 3",
     "category": "Sports",
@@ -112,16 +122,6 @@
     "use_proxy": false,
     "proxy_referer": null,
     "proxy_user_agent": null,
-    "order": 8
-  },
-  {
-    "name": "Willow Sports 2",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
-    "category": "Sports",
-    "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8",
-    "status": "ONLINE",
-    "is_pinned": true,
-    "id": "ch-1796132216569-116",
     "order": 9
   },
   {
