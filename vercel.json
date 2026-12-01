@@ -1,4 +1,7 @@
 {
+  "functions": {
+    "api/proxy.js": { "regions": ["sin1"] }
+  },
   "cleanUrls": false,
   "routes": [
     { "src": "^/?$", "dest": "/index.html" },
