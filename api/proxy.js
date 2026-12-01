@@ -168,6 +168,7 @@ const PANEL_FALLBACK = {
   'ch-1796023959930-725': 'b7a8',  // Zee Bangla E      (panel: Zee Bangla E)
   'ch-1794166482825-69': 'bmm9',   // bein xtra         (panel: bein xtra)
   'ch-1794166482825-256': 'bwx6',  // Zee Cinema        (panel: Zee Cinema HD)
+  'ch-1796117471869': 'bwx6',      // Zee Cinema HD     (panel: Zee Cinema HD)
   'ch-1794166482825-307': 'bjc1'   // Animal Planet HD  (panel: Animal Planet)
 };
 const healthCache = new Map(); // channelId -> { alive, at }
