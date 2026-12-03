@@ -4349,14 +4349,14 @@
     "name": "Travelxp HD",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
     "category": "General",
-    "url": "https://vz-772f74ab-2be.b-cdn.net/d58c590d-3fbf-4549-9a3a-8de55052669f/480p/video.m3u8",
+    "url": "http://103.151.60.162:2122/play/b96j/web.m3u8?device=web-l86rzfyp&token=w.1796266384.SZ-3F8N3DkOIc3UeXi_OcD",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-34",
     "order": 420,
-    "use_proxy": true,
+    "use_proxy": false,
     "manual_override": false,
-    "backup_url": "https://olisir.academy/subjects/bba-management-taxation",
+    "backup_url": null,
     "proxy_referer": null,
     "proxy_user_agent": null
   }
