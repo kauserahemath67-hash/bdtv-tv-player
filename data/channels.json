@@ -181,13 +181,13 @@
     "proxy_user_agent": null
   },
   {
-    "name": "BTV CTG",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/0cff8323fa888ccb69dde38a6880f150.jpg",
-    "category": "General",
-    "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8",
+    "name": "Btv Chittagong",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/3WUFkD8.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvnational-ctg.stream/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": true,
-    "id": "ch-1796132216569-8",
+    "id": "ch-1796132263811-16",
     "order": 15,
     "manual_override": false,
     "use_proxy": false,
@@ -196,13 +196,13 @@
     "proxy_user_agent": null
   },
   {
-    "name": "Btv Chittagong",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/3WUFkD8.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvnational-ctg.stream/playlist.m3u8",
+    "name": "BTV CTG",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/0cff8323fa888ccb69dde38a6880f150.jpg",
+    "category": "General",
+    "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8",
     "status": "ONLINE",
     "is_pinned": true,
-    "id": "ch-1796132263811-16",
+    "id": "ch-1796132216569-8",
     "order": 16,
     "manual_override": false,
     "use_proxy": false,
@@ -606,6 +606,826 @@
     "is_pinned": false
   },
   {
+    "name": "Al Jazeera",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/09/AljazeeraTV-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-0",
+    "order": 56
+  },
+  {
+    "name": "ATN Bangla UK",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/atnbanglauk11-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-4",
+    "order": 57
+  },
+  {
+    "name": "ATN Islamic TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/atnislamictv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnislamictv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-5",
+    "order": 58
+  },
+  {
+    "name": "ATN Music",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnmusic.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-6",
+    "order": 59
+  },
+  {
+    "name": "Ayna TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/07/ayna-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-8",
+    "order": 60
+  },
+  {
+    "name": "Azan TV Canada",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/04/azantvs-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-9",
+    "order": 61
+  },
+  {
+    "name": "Banglar kontho 24",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/06/banglar-kantho-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-10",
+    "order": 62
+  },
+  {
+    "name": "Banglavision",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/bv-150x1501.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglav000.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-11",
+    "order": 63
+  },
+  {
+    "name": "BARTOMAN TELEVISION",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/02/bartoman-web-150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bartomantv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-12",
+    "order": 64
+  },
+  {
+    "name": "BD-আমার বাংলা ২৪",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/04/amr-bangla--150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/citizentv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-13",
+    "order": 65
+  },
+  {
+    "name": "BiswaBangla 24",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/03/Logo-Still-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-14",
+    "order": 66
+  },
+  {
+    "name": "CB24 TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/01/CB24-PP-LOGO-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-19",
+    "order": 67
+  },
+  {
+    "name": "Channel 1",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/04/Channel1Bangladesh-1-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-22",
+    "order": 68
+  },
+  {
+    "name": "Channel 16",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/01/channel16-150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-23",
+    "order": 69
+  },
+  {
+    "name": "Channel 52 USA",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/ch52-1-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-25",
+    "order": 70
+  },
+  {
+    "name": "Channel S BD",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/chsbd-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-27",
+    "order": 71
+  },
+  {
+    "name": "Channel S UK",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/channelsukup.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-28",
+    "order": 72
+  },
+  {
+    "name": "Channeli",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/chi-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-29",
+    "order": 73
+  },
+  {
+    "name": "Deen TV UK",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/05/Deentv-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-31",
+    "order": 74
+  },
+  {
+    "name": "Desh Bangla TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/11/Deshbangla-TV-final--150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-32",
+    "order": 75
+  },
+  {
+    "name": "DesheBideshe TV | Canada",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/deshebideshe-1-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshebideshe.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-34",
+    "order": 76
+  },
+  {
+    "name": "DIM",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/dim-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dimtv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-35",
+    "order": 77
+  },
+  {
+    "name": "Discover Pakistan",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/discoverpakistan-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-36",
+    "order": 78
+  },
+  {
+    "name": "Ekushey TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/ekusheytv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-40",
+    "order": 79
+  },
+  {
+    "name": "EP TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/03/EPTV-Logo-400x400-1-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/eptv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-41",
+    "order": 80
+  },
+  {
+    "name": "ESA WEB TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/11/ESA_Patch_2022-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bartoman.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-42",
+    "order": 81
+  },
+  {
+    "name": "Gazi Television – GTV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/11/gtv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-44",
+    "order": 82
+  },
+  {
+    "name": "Gbangla Tv",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/07/G-Bangla-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/toronitv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-45",
+    "order": 83
+  },
+  {
+    "name": "Global TV Bangladesh",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/11/globaltv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-46",
+    "order": 84
+  },
+  {
+    "name": "Green TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-47",
+    "order": 85
+  },
+  {
+    "name": "IN – Aamar Bangla",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/07/Aamar-Bangla-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-48",
+    "order": 86
+  },
+  {
+    "name": "IN – Bprimebangla",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/Bprimebangla-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Bprimebangla.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-49",
+    "order": 87
+  },
+  {
+    "name": "IN – Rana Cable Music",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/10/ranacablemusic-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacablemusic.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-50",
+    "order": 88
+  },
+  {
+    "name": "IN – Rana Cable TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/ranacabletv-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-51",
+    "order": 89
+  },
+  {
+    "name": "IN-Amar Digital",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/amardigital-1-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-52",
+    "order": 90
+  },
+  {
+    "name": "IN-Ananda Barta",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/ANANDABARTA-150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandabarta.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-53",
+    "order": 91
+  },
+  {
+    "name": "IN-Express News",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/expressnews-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/expressnews.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-54",
+    "order": 92
+  },
+  {
+    "name": "IN-Zodiak TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/zodiaktv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/zodiaktv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-55",
+    "order": 93
+  },
+  {
+    "name": "iON TV UK",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/10/iontvuk.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iontvuk.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-57",
+    "order": 94
+  },
+  {
+    "name": "IPTV Channel Z",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/chzbd-150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelzbd.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-58",
+    "order": 95
+  },
+  {
+    "name": "IPTV – Alpona TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/06/alponatv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/alponatv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-59",
+    "order": 96
+  },
+  {
+    "name": "IPTV- Madhupur News 24",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/05/Madhupur-News24-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/modhupurnews.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-60",
+    "order": 97
+  },
+  {
+    "name": "IQRA Bangla TV UK",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/IQRA-BANGLA-TV-150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-61",
+    "order": 98
+  },
+  {
+    "name": "Islam Ch Bangla",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/icb-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-62",
+    "order": 99
+  },
+  {
+    "name": "Jago News 24",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/pran-RFL-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-64",
+    "order": 100
+  },
+  {
+    "name": "JaTV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/05/jatv-150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jtvbd12.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-66",
+    "order": 101
+  },
+  {
+    "name": "JonmoBhumi TV |Australia",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/Jonmobhumi-Logo-2-150x120.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jonmobhumitv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-67",
+    "order": 102
+  },
+  {
+    "name": "Madani Ch. Bangla",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/Madani-Channel-Bangla-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madanitvbangla.stream1/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-68",
+    "order": 103
+  },
+  {
+    "name": "Makkah Live",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-69",
+    "order": 104
+  },
+  {
+    "name": "Makkah TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/04/makkahtv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkahtv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-70",
+    "order": 105
+  },
+  {
+    "name": "Matri Bhumi TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-71",
+    "order": 106
+  },
+  {
+    "name": "Medina Live",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/Medina-Live-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-72",
+    "order": 107
+  },
+  {
+    "name": "Millennium24 | USA",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/08/millennium24-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mnews24.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-73",
+    "order": 108
+  },
+  {
+    "name": "MillenniumTV | USA",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/mileninumTV-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/millenniumtv-odr-up2.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-74",
+    "order": 109
+  },
+  {
+    "name": "Music Bangla",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-77",
+    "order": 110
+  },
+  {
+    "name": "NAN TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nantv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-80",
+    "order": 111
+  },
+  {
+    "name": "NEWS24 TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/news24.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-81",
+    "order": 112
+  },
+  {
+    "name": "Noborup TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/12/n-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/noboruptv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-83",
+    "order": 113
+  },
+  {
+    "name": "NRB TV | Canada",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/nrb.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-84",
+    "order": 114
+  },
+  {
+    "name": "Open TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/06/OPEN-TV.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/boulive.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-86",
+    "order": 115
+  },
+  {
+    "name": "Peace TV Bangla",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/logo_50-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-87",
+    "order": 116
+  },
+  {
+    "name": "Prime TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/Prime-Tv-Jagobd-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-88",
+    "order": 117
+  },
+  {
+    "name": "Quran TV Bangla",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/05/Copilot_20250530_180323-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/qurantvbangla.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-89",
+    "order": 118
+  },
+  {
+    "name": "RTV Music",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvmusic-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtvmusic.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-91",
+    "order": 119
+  },
+  {
+    "name": "Ruposhi Bangla TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/unnamed-150x150.webp?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-92",
+    "order": 120
+  },
+  {
+    "name": "Salaam Channel",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/salaam-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/salamtvuk1.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-94",
+    "order": 121
+  },
+  {
+    "name": "Samay Kolkata",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/samaykolkata-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/samaykolkata.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-95",
+    "order": 122
+  },
+  {
+    "name": "Sananda TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/sananda-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-96",
+    "order": 123
+  },
+  {
+    "name": "Shikor TV Canada",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/09/shikortv1-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-97",
+    "order": 124
+  },
+  {
+    "name": "Somoy News",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/somoynews-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-98",
+    "order": 125
+  },
+  {
+    "name": "Songsad TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/songsodtv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/songsodtv-world.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-99",
+    "order": 126
+  },
+  {
+    "name": "Tehelka TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/03/TehelkaTV-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tehelkatv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-101",
+    "order": 127
+  },
+  {
+    "name": "Time Televison | USA",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/timetv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/timetvusa.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-102",
+    "order": 128
+  },
+  {
+    "name": "TIMES24 TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/04/TIMES-24-TV-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/times24tv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-103",
+    "order": 129
+  },
+  {
+    "name": "TV ONE UK",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/TVONE-LOGO-Colour-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-104",
+    "order": 130
+  },
+  {
+    "name": "UN WEB TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/01/UNTV-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/untv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-105",
+    "order": 131
+  },
+  {
+    "name": "Unmochon Television",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/01/unmochon-TV-web-150x150.jpeg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/unmochon.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-106",
+    "order": 132
+  },
+  {
+    "name": "V2BEAT TV Europe",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/V2BEATTV-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/v2beattv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-107",
+    "order": 133
+  },
+  {
+    "name": "Varendra TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/varendro-tv-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/varendratv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-108",
+    "order": 134
+  },
+  {
+    "name": "Vision HD",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/03/visionhd-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/visionhd.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-109",
+    "order": 135
+  },
+  {
+    "name": "VOA 52 Documentary",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/52doc-150x150.png?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voadoc.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-110",
+    "order": 136
+  },
+  {
+    "name": "Voice of America | VOA TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/10/vooa-150x150.jpg?x89217",
+    "category": "bangla-channel",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1796132263811-111",
+    "order": 137
+  },
+  {
     "name": "History 18",
     "logo": "https://i.imgur.com/ulHoqlP.png",
     "category": "General",
@@ -613,7 +1433,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-11",
-    "order": 56,
+    "order": 138,
     "use_proxy": true
   },
   {
@@ -624,7 +1444,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-34",
-    "order": 57,
+    "order": 139,
     "use_proxy": false,
     "manual_override": false,
     "backup_url": null,
@@ -639,7 +1459,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-0",
-    "order": 58
+    "order": 140
   },
   {
     "name": "Asian TV",
@@ -649,7 +1469,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-1",
-    "order": 59
+    "order": 141
   },
   {
     "name": "ATN Bangla",
@@ -659,7 +1479,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-2",
-    "order": 60
+    "order": 142
   },
   {
     "name": "ATN News",
@@ -669,7 +1489,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-3",
-    "order": 61
+    "order": 143
   },
   {
     "name": "Bangla TV",
@@ -679,7 +1499,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-4",
-    "order": 62
+    "order": 144
   },
   {
     "name": "Bangla Vision",
@@ -689,7 +1509,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-5",
-    "order": 63
+    "order": 145
   },
   {
     "name": "Bijoy TV",
@@ -699,7 +1519,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-6",
-    "order": 64
+    "order": 146
   },
   {
     "name": "Boishakhi TV",
@@ -709,7 +1529,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-7",
-    "order": 65
+    "order": 147
   },
   {
     "name": "BTV News",
@@ -719,7 +1539,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-11",
-    "order": 66
+    "order": 148
   },
   {
     "name": "BTV World",
@@ -729,7 +1549,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-12",
-    "order": 67
+    "order": 149
   },
   {
     "name": "Channel 24",
@@ -739,7 +1559,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-13",
-    "order": 68
+    "order": 150
   },
   {
     "name": "Channel 52",
@@ -749,7 +1569,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-14",
-    "order": 69
+    "order": 151
   },
   {
     "name": "Channel 9",
@@ -759,7 +1579,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-15",
-    "order": 70
+    "order": 152
   },
   {
     "name": "Channel I",
@@ -769,7 +1589,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-16",
-    "order": 71
+    "order": 153
   },
   {
     "name": "DBC News",
@@ -779,7 +1599,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-17",
-    "order": 72
+    "order": 154
   },
   {
     "name": "Deepto TV",
@@ -789,7 +1609,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-18",
-    "order": 73
+    "order": 155
   },
   {
     "name": "Desh TV",
@@ -799,7 +1619,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-19",
-    "order": 74
+    "order": 156
   },
   {
     "name": "Drama 24",
@@ -809,7 +1629,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-20",
-    "order": 75
+    "order": 157
   },
   {
     "name": "Ekattor TV",
@@ -819,7 +1639,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-21",
-    "order": 76
+    "order": 158
   },
   {
     "name": "Ekhon TV",
@@ -829,7 +1649,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-22",
-    "order": 77
+    "order": 159
   },
   {
     "name": "ETV",
@@ -839,7 +1659,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-23",
-    "order": 78
+    "order": 160
   },
   {
     "name": "Gazi TV",
@@ -849,7 +1669,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-24",
-    "order": 79
+    "order": 161
   },
   {
     "name": "Global TV",
@@ -859,7 +1679,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-25",
-    "order": 80
+    "order": 162
   },
   {
     "name": "IBTV USA",
@@ -869,7 +1689,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-26",
-    "order": 81
+    "order": 163
   },
   {
     "name": "Independent TV",
@@ -879,7 +1699,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-27",
-    "order": 82
+    "order": 164
   },
   {
     "name": "Iqra Bangla",
@@ -889,7 +1709,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-28",
-    "order": 83
+    "order": 165
   },
   {
     "name": "Jamuna TV",
@@ -899,7 +1719,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-29",
-    "order": 84
+    "order": 166
   },
   {
     "name": "Maasranga TV",
@@ -909,7 +1729,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-30",
-    "order": 85
+    "order": 167
   },
   {
     "name": "MADANI TV",
@@ -919,7 +1739,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-31",
-    "order": 86
+    "order": 168
   },
   {
     "name": "Millennium TV",
@@ -929,7 +1749,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-32",
-    "order": 87
+    "order": 169
   },
   {
     "name": "Mohona TV",
@@ -939,7 +1759,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-33",
-    "order": 88
+    "order": 170
   },
   {
     "name": "My TV",
@@ -949,7 +1769,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-34",
-    "order": 89
+    "order": 171
   },
   {
     "name": "News 24 BD",
@@ -959,7 +1779,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-35",
-    "order": 90
+    "order": 172
   },
   {
     "name": "NEXUS TV",
@@ -969,7 +1789,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-36",
-    "order": 91
+    "order": 173
   },
   {
     "name": "NTV",
@@ -979,7 +1799,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-37",
-    "order": 92
+    "order": 174
   },
   {
     "name": "NTV Europe",
@@ -989,7 +1809,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-38",
-    "order": 93
+    "order": 175
   },
   {
     "name": "Peace TV Bangla HD",
@@ -999,7 +1819,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-39",
-    "order": 94
+    "order": 176
   },
   {
     "name": "RTV",
@@ -1009,7 +1829,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-40",
-    "order": 95
+    "order": 177
   },
   {
     "name": "Rupshi Bangla",
@@ -1019,7 +1839,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-41",
-    "order": 96
+    "order": 178
   },
   {
     "name": "SA TV",
@@ -1029,7 +1849,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-42",
-    "order": 97
+    "order": 179
   },
   {
     "name": "Somoy TV",
@@ -1039,7 +1859,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-43",
-    "order": 98
+    "order": 180
   },
   {
     "name": "Star News",
@@ -1049,7 +1869,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-44",
-    "order": 99
+    "order": 181
   },
   {
     "name": "Thikana",
@@ -1059,7 +1879,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-46",
-    "order": 100
+    "order": 182
   },
   {
     "name": "TIME TV USA",
@@ -1069,7 +1889,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-47",
-    "order": 101
+    "order": 183
   },
   {
     "name": "USA TV",
@@ -1079,7 +1899,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-48",
-    "order": 102
+    "order": 184
   },
   {
     "name": "ABC 7 Bay",
@@ -1089,7 +1909,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-49",
-    "order": 103
+    "order": 185
   },
   {
     "name": "ABC News",
@@ -1099,7 +1919,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-50",
-    "order": 104
+    "order": 186
   },
   {
     "name": "ABN",
@@ -1109,7 +1929,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-51",
-    "order": 105
+    "order": 187
   },
   {
     "name": "Accu Weather",
@@ -1119,7 +1939,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-52",
-    "order": 106
+    "order": 188
   },
   {
     "name": "Aljazeera News",
@@ -1129,7 +1949,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-53",
-    "order": 107
+    "order": 189
   },
   {
     "name": "Amc",
@@ -1139,7 +1959,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-54",
-    "order": 108
+    "order": 190
   },
   {
     "name": "ANB News",
@@ -1149,7 +1969,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-55",
-    "order": 109
+    "order": 191
   },
   {
     "name": "BBC News",
@@ -1159,7 +1979,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-56",
-    "order": 110
+    "order": 192
   },
   {
     "name": "Bharat Samachar",
@@ -1169,7 +1989,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-57",
-    "order": 111
+    "order": 193
   },
   {
     "name": "Bloomberg TV",
@@ -1179,7 +1999,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-58",
-    "order": 112
+    "order": 194
   },
   {
     "name": "CBS TV",
@@ -1189,7 +2009,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-59",
-    "order": 113
+    "order": 195
   },
   {
     "name": "CNBC TV",
@@ -1199,7 +2019,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-60",
-    "order": 114
+    "order": 196
   },
   {
     "name": "CNN",
@@ -1209,7 +2029,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-61",
-    "order": 115
+    "order": 197
   },
   {
     "name": "CP 24",
@@ -1219,7 +2039,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-62",
-    "order": 116
+    "order": 198
   },
   {
     "name": "Dubai TV",
@@ -1229,7 +2049,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-63",
-    "order": 117
+    "order": 199
   },
   {
     "name": "DW News",
@@ -1239,7 +2059,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-64",
-    "order": 118
+    "order": 200
   },
   {
     "name": "Fox 5",
@@ -1249,7 +2069,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-65",
-    "order": 119
+    "order": 201
   },
   {
     "name": "Fox business",
@@ -1259,7 +2079,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-66",
-    "order": 120
+    "order": 202
   },
   {
     "name": "Fox News",
@@ -1269,7 +2089,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-67",
-    "order": 121
+    "order": 203
   },
   {
     "name": "Fox Weather",
@@ -1279,7 +2099,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-68",
-    "order": 122
+    "order": 204
   },
   {
     "name": "FX TV",
@@ -1289,7 +2109,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-69",
-    "order": 123
+    "order": 205
   },
   {
     "name": "Hindi Khabar",
@@ -1299,7 +2119,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-70",
-    "order": 124
+    "order": 206
   },
   {
     "name": "India Today",
@@ -1309,7 +2129,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-71",
-    "order": 125
+    "order": 207
   },
   {
     "name": "Iran Press",
@@ -1319,7 +2139,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-72",
-    "order": 126
+    "order": 208
   },
   {
     "name": "LIFE TIME",
@@ -1329,7 +2149,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-73",
-    "order": 127
+    "order": 209
   },
   {
     "name": "MSNBC News",
@@ -1339,7 +2159,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-74",
-    "order": 128
+    "order": 210
   },
   {
     "name": "MTV",
@@ -1349,7 +2169,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-75",
-    "order": 129
+    "order": 211
   },
   {
     "name": "News 1 India",
@@ -1359,7 +2179,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-76",
-    "order": 130
+    "order": 212
   },
   {
     "name": "News India 24x7",
@@ -1369,7 +2189,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-77",
-    "order": 131
+    "order": 213
   },
   {
     "name": "NFL Network",
@@ -1379,7 +2199,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-78",
-    "order": 132
+    "order": 214
   },
   {
     "name": "Republic TV Bharat",
@@ -1389,7 +2209,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-79",
-    "order": 133
+    "order": 215
   },
   {
     "name": "Sadhna Prime News",
@@ -1399,7 +2219,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-80",
-    "order": 134
+    "order": 216
   },
   {
     "name": "Sky News",
@@ -1409,7 +2229,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-81",
-    "order": 135
+    "order": 217
   },
   {
     "name": "Sky News Weather",
@@ -1419,7 +2239,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-82",
-    "order": 136
+    "order": 218
   },
   {
     "name": "TRT World",
@@ -1429,7 +2249,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-83",
-    "order": 137
+    "order": 219
   },
   {
     "name": "TV9 Bharatvarsh",
@@ -1439,7 +2259,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-84",
-    "order": 138
+    "order": 220
   },
   {
     "name": "VTV USA",
@@ -1449,7 +2269,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-85",
-    "order": 139
+    "order": 221
   },
   {
     "name": "Weather SPY",
@@ -1459,7 +2279,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-86",
-    "order": 140
+    "order": 222
   },
   {
     "name": "Wion",
@@ -1469,7 +2289,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-87",
-    "order": 141
+    "order": 223
   },
   {
     "name": "BBC World",
@@ -1479,7 +2299,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-1",
-    "order": 142,
+    "order": 224,
     "use_proxy": true
   },
   {
@@ -1490,7 +2310,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-119",
-    "order": 143
+    "order": 225
   },
   {
     "name": "Colors Bangla",
@@ -1500,7 +2320,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-120",
-    "order": 144
+    "order": 226
   },
   {
     "name": "DD Bangla",
@@ -1510,7 +2330,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-121",
-    "order": 145
+    "order": 227
   },
   {
     "name": "Dhoom Music Bangla",
@@ -1520,7 +2340,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-122",
-    "order": 146
+    "order": 228
   },
   {
     "name": "Enter 10 Bangla",
@@ -1530,7 +2350,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-123",
-    "order": 147,
+    "order": 229,
     "backup_url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8"
   },
   {
@@ -1541,7 +2361,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-124",
-    "order": 148
+    "order": 230
   },
   {
     "name": "kolkata TV",
@@ -1551,7 +2371,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-125",
-    "order": 149
+    "order": 231
   },
   {
     "name": "Network 10",
@@ -1561,7 +2381,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-126",
-    "order": 150
+    "order": 232
   },
   {
     "name": "News Time Bangla",
@@ -1571,7 +2391,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-127",
-    "order": 151
+    "order": 233
   },
   {
     "name": "R Plus",
@@ -1581,7 +2401,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-128",
-    "order": 152
+    "order": 234
   },
   {
     "name": "Republic Bangla",
@@ -1591,7 +2411,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-129",
-    "order": 153
+    "order": 235
   },
   {
     "name": "Rongeen TV",
@@ -1601,7 +2421,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-130",
-    "order": 154
+    "order": 236
   },
   {
     "name": "Sangeet Bangla",
@@ -1611,7 +2431,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-131",
-    "order": 155
+    "order": 237
   },
   {
     "name": "Sony AATH",
@@ -1621,7 +2441,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-132",
-    "order": 156
+    "order": 238
   },
   {
     "name": "TV9 Bangla",
@@ -1631,7 +2451,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-133",
-    "order": 157
+    "order": 239
   },
   {
     "name": "Zee 24 Ghanta",
@@ -1641,7 +2461,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-134",
-    "order": 158
+    "order": 240
   },
   {
     "name": "Zee Bangla Sonar",
@@ -1651,7 +2471,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-135",
-    "order": 159
+    "order": 241
   },
   {
     "name": "& Pictures",
@@ -1661,7 +2481,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-136",
-    "order": 160
+    "order": 242
   },
   {
     "name": "9x Jalwa",
@@ -1671,7 +2491,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-137",
-    "order": 161
+    "order": 243
   },
   {
     "name": "9x Jhakaas",
@@ -1681,7 +2501,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-138",
-    "order": 162
+    "order": 244
   },
   {
     "name": "9X Tashan",
@@ -1691,7 +2511,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-139",
-    "order": 163
+    "order": 245
   },
   {
     "name": "9XM",
@@ -1701,7 +2521,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-140",
-    "order": 164
+    "order": 246
   },
   {
     "name": "And Pictures HD",
@@ -1711,7 +2531,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-141",
-    "order": 165
+    "order": 247
   },
   {
     "name": "And tv",
@@ -1721,7 +2541,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-142",
-    "order": 166
+    "order": 248
   },
   {
     "name": "B4U Hitz",
@@ -1731,7 +2551,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-143",
-    "order": 167
+    "order": 249
   },
   {
     "name": "B4U Kadak",
@@ -1741,7 +2561,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-144",
-    "order": 168
+    "order": 250
   },
   {
     "name": "B4u Music",
@@ -1751,7 +2571,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-145",
-    "order": 169
+    "order": 251
   },
   {
     "name": "Dabangg",
@@ -1761,7 +2581,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-146",
-    "order": 170
+    "order": 252
   },
   {
     "name": "Dangal",
@@ -1771,7 +2591,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-147",
-    "order": 171
+    "order": 253
   },
   {
     "name": "Dangal 2",
@@ -1781,7 +2601,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-148",
-    "order": 172
+    "order": 254
   },
   {
     "name": "Dhamaal",
@@ -1791,7 +2611,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-149",
-    "order": 173
+    "order": 255
   },
   {
     "name": "Dhinchaak",
@@ -1801,7 +2621,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-150",
-    "order": 174
+    "order": 256
   },
   {
     "name": "Goldmines",
@@ -1811,7 +2631,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-151",
-    "order": 175
+    "order": 257
   },
   {
     "name": "Goldmines Bollywood",
@@ -1821,7 +2641,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-152",
-    "order": 176
+    "order": 258
   },
   {
     "name": "Goldmines Movies",
@@ -1831,7 +2651,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-153",
-    "order": 177
+    "order": 259
   },
   {
     "name": "Hi Dost",
@@ -1841,7 +2661,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-154",
-    "order": 178
+    "order": 260
   },
   {
     "name": "HiDost",
@@ -1851,7 +2671,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-155",
-    "order": 179
+    "order": 261
   },
   {
     "name": "Hindi Movie Classic 24",
@@ -1861,7 +2681,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-156",
-    "order": 180
+    "order": 262
   },
   {
     "name": "Manoranjan Movies",
@@ -1871,7 +2691,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-157",
-    "order": 181
+    "order": 263
   },
   {
     "name": "Manoranjan TV",
@@ -1881,7 +2701,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-158",
-    "order": 182
+    "order": 264
   },
   {
     "name": "Mastiii Music",
@@ -1891,7 +2711,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-159",
-    "order": 183
+    "order": 265
   },
   {
     "name": "Music India",
@@ -1901,7 +2721,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-160",
-    "order": 184
+    "order": 266
   },
   {
     "name": "Rplus Gold",
@@ -1911,7 +2731,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-161",
-    "order": 185
+    "order": 267
   },
   {
     "name": "Shemaroo TV",
@@ -1921,7 +2741,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-162",
-    "order": 186
+    "order": 268
   },
   {
     "name": "Taaza TV",
@@ -1931,7 +2751,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-163",
-    "order": 187
+    "order": 269
   },
   {
     "name": "TheQ",
@@ -1941,7 +2761,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-164",
-    "order": 188
+    "order": 270
   },
   {
     "name": "Zoom TV",
@@ -1951,7 +2771,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-165",
-    "order": 189
+    "order": 271
   },
   {
     "name": "Adventure Earth",
@@ -1961,7 +2781,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-166",
-    "order": 190
+    "order": 272
   },
   {
     "name": "Afroturk TV",
@@ -1971,7 +2791,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-167",
-    "order": 191
+    "order": 273
   },
   {
     "name": "Animal Planet HD",
@@ -1981,7 +2801,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-169",
-    "order": 192
+    "order": 274
   },
   {
     "name": "ASPARK TV",
@@ -1991,7 +2811,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-170",
-    "order": 193
+    "order": 275
   },
   {
     "name": "AXS",
@@ -2001,7 +2821,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-171",
-    "order": 194
+    "order": 276
   },
   {
     "name": "BRAVO",
@@ -2011,7 +2831,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-172",
-    "order": 195
+    "order": 277
   },
   {
     "name": "CGTN Documentary",
@@ -2021,7 +2841,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-173",
-    "order": 196
+    "order": 278
   },
   {
     "name": "CMAC TV",
@@ -2031,7 +2851,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-174",
-    "order": 197
+    "order": 279
   },
   {
     "name": "COMEDY CENTRAL",
@@ -2041,7 +2861,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-175",
-    "order": 198
+    "order": 280
   },
   {
     "name": "COOKING TV",
@@ -2051,7 +2871,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-176",
-    "order": 199
+    "order": 281
   },
   {
     "name": "Discovery HD",
@@ -2061,7 +2881,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-177",
-    "order": 200
+    "order": 282
   },
   {
     "name": "Discovery Turbo",
@@ -2071,7 +2891,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-179",
-    "order": 201
+    "order": 283
   },
   {
     "name": "Dream Turk",
@@ -2081,7 +2901,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-180",
-    "order": 202
+    "order": 284
   },
   {
     "name": "EPIX TV",
@@ -2091,7 +2911,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-181",
-    "order": 203
+    "order": 285
   },
   {
     "name": "Food Network",
@@ -2101,7 +2921,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-182",
-    "order": 204
+    "order": 286
   },
   {
     "name": "HBO",
@@ -2111,7 +2931,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-183",
-    "order": 205
+    "order": 287
   },
   {
     "name": "HBO 2",
@@ -2121,7 +2941,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-184",
-    "order": 206
+    "order": 288
   },
   {
     "name": "HGTV",
@@ -2131,7 +2951,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-185",
-    "order": 207
+    "order": 289
   },
   {
     "name": "HISTORY TV",
@@ -2141,7 +2961,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-186",
-    "order": 208
+    "order": 290
   },
   {
     "name": "LAFF TV",
@@ -2151,7 +2971,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-187",
-    "order": 209
+    "order": 291
   },
   {
     "name": "Nat Geo TV",
@@ -2161,7 +2981,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-188",
-    "order": 210
+    "order": 292
   },
   {
     "name": "OAN",
@@ -2171,7 +2991,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-189",
-    "order": 211
+    "order": 293
   },
   {
     "name": "Pitaara TV",
@@ -2181,7 +3001,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-190",
-    "order": 212
+    "order": 294
   },
   {
     "name": "Pix 11",
@@ -2191,7 +3011,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-191",
-    "order": 213
+    "order": 295
   },
   {
     "name": "Power Turk",
@@ -2201,7 +3021,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-192",
-    "order": 214
+    "order": 296
   },
   {
     "name": "RDS Social TV",
@@ -2211,7 +3031,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-193",
-    "order": 215
+    "order": 297
   },
   {
     "name": "Revolt",
@@ -2221,7 +3041,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-194",
-    "order": 216
+    "order": 298
   },
   {
     "name": "SYFY TV",
@@ -2231,7 +3051,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-195",
-    "order": 217
+    "order": 299
   },
   {
     "name": "TBS",
@@ -2241,7 +3061,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-196",
-    "order": 218
+    "order": 300
   },
   {
     "name": "TLC HD",
@@ -2251,7 +3071,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-197",
-    "order": 219
+    "order": 301
   },
   {
     "name": "Travel Channel",
@@ -2261,7 +3081,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-198",
-    "order": 220
+    "order": 302
   },
   {
     "name": "Travel XP",
@@ -2271,7 +3091,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-199",
-    "order": 221
+    "order": 303
   },
   {
     "name": "TV ONE",
@@ -2281,7 +3101,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-200",
-    "order": 222
+    "order": 304
   },
   {
     "name": "Wild TV",
@@ -2291,7 +3111,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-201",
-    "order": 223
+    "order": 305
   },
   {
     "name": "World Muzzik",
@@ -2301,7 +3121,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-202",
-    "order": 224
+    "order": 306
   },
   {
     "name": "World War TV",
@@ -2311,7 +3131,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-203",
-    "order": 225
+    "order": 307
   },
   {
     "name": "YTV",
@@ -2321,7 +3141,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-204",
-    "order": 226
+    "order": 308
   },
   {
     "id": "ch-1797073009382-2",
@@ -2329,7 +3149,7 @@
     "url": "https://tvsen6.aynaott.com/amc/index.m3u8",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_3b1761944f03a54be03d4bf535241e41_playmist_amc_500x296.jpg",
     "category": "English",
-    "order": 227,
+    "order": 309,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -2341,7 +3161,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-205",
-    "order": 228
+    "order": 310
   },
   {
     "name": "Dios Te Ve Kids",
@@ -2351,7 +3171,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-206",
-    "order": 229
+    "order": 311
   },
   {
     "name": "Discovery Family",
@@ -2361,7 +3181,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-207",
-    "order": 230
+    "order": 312
   },
   {
     "name": "Disney Channel",
@@ -2371,7 +3191,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-208",
-    "order": 231
+    "order": 313
   },
   {
     "name": "Disney XD",
@@ -2381,7 +3201,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-209",
-    "order": 232
+    "order": 314
   },
   {
     "name": "Family JR",
@@ -2391,7 +3211,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-210",
-    "order": 233
+    "order": 315
   },
   {
     "name": "Kids Pang TV",
@@ -2401,7 +3221,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-211",
-    "order": 234
+    "order": 316
   },
   {
     "name": "Kids TV",
@@ -2411,7 +3231,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-212",
-    "order": 235
+    "order": 317
   },
   {
     "name": "Moonbug Kids",
@@ -2421,7 +3241,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-213",
-    "order": 236
+    "order": 318
   },
   {
     "name": "PBS Kids",
@@ -2431,7 +3251,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-214",
-    "order": 237
+    "order": 319
   },
   {
     "name": "SKY CINEMA ANIMATION",
@@ -2441,7 +3261,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-215",
-    "order": 238
+    "order": 320
   },
   {
     "name": "Teen Nick",
@@ -2451,7 +3271,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-216",
-    "order": 239
+    "order": 321
   },
   {
     "name": "TVC Arabic Kids",
@@ -2461,7 +3281,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-217",
-    "order": 240
+    "order": 322
   },
   {
     "name": "TVCARiB Kids & Teens",
@@ -2471,7 +3291,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-218",
-    "order": 241
+    "order": 323
   },
   {
     "name": "Channel Win",
@@ -2481,7 +3301,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-219",
-    "order": 242
+    "order": 324
   },
   {
     "name": "Deen TV",
@@ -2491,7 +3311,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-220",
-    "order": 243
+    "order": 325
   },
   {
     "name": "Eman Channel",
@@ -2501,7 +3321,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-222",
-    "order": 244
+    "order": 326
   },
   {
     "name": "Islam TV",
@@ -2511,7 +3331,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-226",
-    "order": 245
+    "order": 327
   },
   {
     "name": "Quran",
@@ -2521,7 +3341,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-228",
-    "order": 246
+    "order": 328
   },
   {
     "name": "RTV Islam",
@@ -2531,7 +3351,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-229",
-    "order": 247
+    "order": 329
   },
   {
     "name": "SUNNAH",
@@ -2541,7 +3361,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-231",
-    "order": 248
+    "order": 330
   },
   {
     "name": "TAQBEER",
@@ -2551,7 +3371,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-232",
-    "order": 249
+    "order": 331
   },
   {
     "name": "Discover Pikstan",
@@ -2561,7 +3381,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-221",
-    "order": 250
+    "order": 332
   },
   {
     "name": "Geo ENT",
@@ -2571,7 +3391,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-224",
-    "order": 251
+    "order": 333
   },
   {
     "name": "Hum TV",
@@ -2581,7 +3401,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-225",
-    "order": 252
+    "order": 334
   },
   {
     "name": "Oman Sports TV HD",
@@ -2591,7 +3411,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-227",
-    "order": 253
+    "order": 335
   },
   {
     "name": "Test Live TV",
@@ -2601,7 +3421,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132216569-233",
-    "order": 254
+    "order": 336
   },
   {
     "name": "Toffee TV",
@@ -2611,7 +3431,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-0",
-    "order": 255
+    "order": 337
   },
   {
     "name": "Sony YAY",
@@ -2621,7 +3441,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-41",
-    "order": 256
+    "order": 338
   },
   {
     "name": "Sony Entertainment Television HD",
@@ -2631,7 +3451,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-49",
-    "order": 257
+    "order": 339
   },
   {
     "name": "Sony Entertainment Television",
@@ -2641,7 +3461,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-50",
-    "order": 258
+    "order": 340
   },
   {
     "name": "Sony SAB HD",
@@ -2651,7 +3471,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-52",
-    "order": 259
+    "order": 341
   },
   {
     "name": "Sony BBC Earth HD",
@@ -2661,7 +3481,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-68",
-    "order": 260
+    "order": 342
   },
   {
     "name": "Toffee Movies",
@@ -2671,7 +3491,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-1",
-    "order": 261
+    "order": 343
   },
   {
     "name": "Sony MAX HD",
@@ -2681,7 +3501,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-54",
-    "order": 262
+    "order": 344
   },
   {
     "name": "Zee Bangla Cinema",
@@ -2691,7 +3511,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-55",
-    "order": 263
+    "order": 345
   },
   {
     "name": "Zee Bollywood",
@@ -2701,7 +3521,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-56",
-    "order": 264
+    "order": 346
   },
   {
     "name": "Zee Action",
@@ -2711,7 +3531,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-57",
-    "order": 265
+    "order": 347
   },
   {
     "name": "Sony MAX",
@@ -2721,7 +3541,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-58",
-    "order": 266
+    "order": 348
   },
   {
     "name": "Sony PIX HD",
@@ -2731,7 +3551,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-59",
-    "order": 267
+    "order": 349
   },
   {
     "name": "Zee Cafe",
@@ -2741,7 +3561,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-60",
-    "order": 268
+    "order": 350
   },
   {
     "name": "B4U Movies APAC",
@@ -2751,7 +3571,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-61",
-    "order": 269
+    "order": 351
   },
   {
     "name": "Sony MAX 2",
@@ -2761,7 +3581,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-62",
-    "order": 270
+    "order": 352
   },
   {
     "name": "Zee Cinema HD",
@@ -2771,7 +3591,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-63",
-    "order": 271
+    "order": 353
   },
   {
     "name": "& Pictures HD",
@@ -2781,7 +3601,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-75",
-    "order": 272
+    "order": 354
   },
   {
     "name": "HBO HD",
@@ -2791,7 +3611,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-10",
-    "order": 273,
+    "order": 355,
     "use_proxy": true
   },
   {
@@ -2802,7 +3622,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-12",
-    "order": 274,
+    "order": 356,
     "use_proxy": true
   },
   {
@@ -2813,7 +3633,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-13",
-    "order": 275,
+    "order": 357,
     "use_proxy": true
   },
   {
@@ -2824,7 +3644,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-17",
-    "order": 276,
+    "order": 358,
     "use_proxy": true
   },
   {
@@ -2835,7 +3655,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-27",
-    "order": 277,
+    "order": 359,
     "use_proxy": true
   },
   {
@@ -2846,7 +3666,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-28",
-    "order": 278,
+    "order": 360,
     "use_proxy": true
   },
   {
@@ -2857,7 +3677,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132297172-29",
-    "order": 279,
+    "order": 361,
     "use_proxy": true
   },
   {
@@ -2868,7 +3688,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-3",
-    "order": 280
+    "order": 362
   },
   {
     "name": "Channel S",
@@ -2878,7 +3698,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-12",
-    "order": 281
+    "order": 363
   },
   {
     "name": "Rajdhani TV",
@@ -2888,7 +3708,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-13",
-    "order": 282
+    "order": 364
   },
   {
     "name": "Movie Bangla",
@@ -2898,7 +3718,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-17",
-    "order": 283
+    "order": 365
   },
   {
     "name": "Islamic TV",
@@ -2908,7 +3728,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-19",
-    "order": 284
+    "order": 366
   },
   {
     "name": "Channel News Asia",
@@ -2918,7 +3738,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-24",
-    "order": 285
+    "order": 367
   },
   {
     "name": "DW",
@@ -2928,7 +3748,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-26",
-    "order": 286
+    "order": 368
   },
   {
     "name": "Russia Today",
@@ -2938,7 +3758,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-27",
-    "order": 287
+    "order": 369
   },
   {
     "name": "France 24",
@@ -2948,7 +3768,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-28",
-    "order": 288
+    "order": 370
   },
   {
     "name": "CGTN",
@@ -2958,7 +3778,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-29",
-    "order": 289
+    "order": 371
   },
   {
     "name": "Saudi Sunnah",
@@ -2968,7 +3788,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-31",
-    "order": 290
+    "order": 372
   },
   {
     "name": "Saudi Quran",
@@ -2978,7 +3798,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-32",
-    "order": 291
+    "order": 373
   },
   {
     "name": "Investigation Discovery HD",
@@ -2988,7 +3808,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-73",
-    "order": 292
+    "order": 374
   },
   {
     "name": "Cartoon Network HD +",
@@ -2998,7 +3818,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-37",
-    "order": 293
+    "order": 375
   },
   {
     "name": "Cartoon Network",
@@ -3008,7 +3828,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-38",
-    "order": 294
+    "order": 376
   },
   {
     "name": "POGO",
@@ -3018,7 +3838,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-39",
-    "order": 295
+    "order": 377
   },
   {
     "name": "Discovery Kids",
@@ -3028,7 +3848,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-40",
-    "order": 296
+    "order": 378
   },
   {
     "name": "Zee Bangla",
@@ -3038,7 +3858,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-42",
-    "order": 297
+    "order": 379
   },
   {
     "name": "Zee Anmol",
@@ -3048,7 +3868,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-43",
-    "order": 298
+    "order": 380
   },
   {
     "name": "HUM",
@@ -3058,7 +3878,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-45",
-    "order": 299
+    "order": 381
   },
   {
     "name": "HUM Masala",
@@ -3068,7 +3888,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-46",
-    "order": 300
+    "order": 382
   },
   {
     "name": "HUM Sitaray",
@@ -3078,7 +3898,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-47",
-    "order": 301
+    "order": 383
   },
   {
     "name": "Zee TV HD",
@@ -3088,7 +3908,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-53",
-    "order": 302
+    "order": 384
   },
   {
     "name": "&TV HD",
@@ -3098,7 +3918,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-74",
-    "order": 303
+    "order": 385
   },
   {
     "name": "Zing",
@@ -3108,7 +3928,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-44",
-    "order": 304
+    "order": 386
   },
   {
     "name": "TLC",
@@ -3118,7 +3938,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-65",
-    "order": 305
+    "order": 387
   },
   {
     "name": "Animal Planet",
@@ -3128,7 +3948,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-66",
-    "order": 306
+    "order": 388
   },
   {
     "name": "Discovery",
@@ -3138,826 +3958,6 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1796132237701-70",
-    "order": 307
-  },
-  {
-    "name": "Al Jazeera",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2019/09/AljazeeraTV-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-0",
-    "order": 308
-  },
-  {
-    "name": "ATN Bangla UK",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/atnbanglauk11-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-4",
-    "order": 309
-  },
-  {
-    "name": "ATN Islamic TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/atnislamictv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnislamictv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-5",
-    "order": 310
-  },
-  {
-    "name": "ATN Music",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnmusic.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-6",
-    "order": 311
-  },
-  {
-    "name": "Ayna TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/07/ayna-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-8",
-    "order": 312
-  },
-  {
-    "name": "Azan TV Canada",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2019/04/azantvs-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-9",
-    "order": 313
-  },
-  {
-    "name": "Banglar kontho 24",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/06/banglar-kantho-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-10",
-    "order": 314
-  },
-  {
-    "name": "Banglavision",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/bv-150x1501.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglav000.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-11",
-    "order": 315
-  },
-  {
-    "name": "BARTOMAN TELEVISION",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/02/bartoman-web-150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bartomantv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-12",
-    "order": 316
-  },
-  {
-    "name": "BD-আমার বাংলা ২৪",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/04/amr-bangla--150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/citizentv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-13",
-    "order": 317
-  },
-  {
-    "name": "BiswaBangla 24",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2022/03/Logo-Still-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-14",
-    "order": 318
-  },
-  {
-    "name": "CB24 TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/01/CB24-PP-LOGO-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-19",
-    "order": 319
-  },
-  {
-    "name": "Channel 1",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/04/Channel1Bangladesh-1-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-22",
-    "order": 320
-  },
-  {
-    "name": "Channel 16",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/01/channel16-150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-23",
-    "order": 321
-  },
-  {
-    "name": "Channel 52 USA",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/ch52-1-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-25",
-    "order": 322
-  },
-  {
-    "name": "Channel S BD",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/chsbd-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-27",
-    "order": 323
-  },
-  {
-    "name": "Channel S UK",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/channelsukup.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-28",
-    "order": 324
-  },
-  {
-    "name": "Channeli",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/chi-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-29",
-    "order": 325
-  },
-  {
-    "name": "Deen TV UK",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2021/05/Deentv-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-31",
-    "order": 326
-  },
-  {
-    "name": "Desh Bangla TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/11/Deshbangla-TV-final--150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-32",
-    "order": 327
-  },
-  {
-    "name": "DesheBideshe TV | Canada",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/deshebideshe-1-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshebideshe.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-34",
-    "order": 328
-  },
-  {
-    "name": "DIM",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/dim-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dimtv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-35",
-    "order": 329
-  },
-  {
-    "name": "Discover Pakistan",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/discoverpakistan-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-36",
-    "order": 330
-  },
-  {
-    "name": "Ekushey TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/ekusheytv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-40",
-    "order": 331
-  },
-  {
-    "name": "EP TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/03/EPTV-Logo-400x400-1-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/eptv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-41",
-    "order": 332
-  },
-  {
-    "name": "ESA WEB TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/11/ESA_Patch_2022-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bartoman.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-42",
-    "order": 333
-  },
-  {
-    "name": "Gazi Television – GTV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/11/gtv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-44",
-    "order": 334
-  },
-  {
-    "name": "Gbangla Tv",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/07/G-Bangla-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/toronitv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-45",
-    "order": 335
-  },
-  {
-    "name": "Global TV Bangladesh",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2021/11/globaltv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-46",
-    "order": 336
-  },
-  {
-    "name": "Green TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-47",
-    "order": 337
-  },
-  {
-    "name": "IN – Aamar Bangla",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2022/07/Aamar-Bangla-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-48",
-    "order": 338
-  },
-  {
-    "name": "IN – Bprimebangla",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/Bprimebangla-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Bprimebangla.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-49",
-    "order": 339
-  },
-  {
-    "name": "IN – Rana Cable Music",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/10/ranacablemusic-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacablemusic.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-50",
-    "order": 340
-  },
-  {
-    "name": "IN – Rana Cable TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/ranacabletv-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-51",
-    "order": 341
-  },
-  {
-    "name": "IN-Amar Digital",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/amardigital-1-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-52",
-    "order": 342
-  },
-  {
-    "name": "IN-Ananda Barta",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/ANANDABARTA-150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandabarta.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-53",
-    "order": 343
-  },
-  {
-    "name": "IN-Express News",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/expressnews-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/expressnews.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-54",
-    "order": 344
-  },
-  {
-    "name": "IN-Zodiak TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/zodiaktv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/zodiaktv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-55",
-    "order": 345
-  },
-  {
-    "name": "iON TV UK",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/10/iontvuk.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iontvuk.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-57",
-    "order": 346
-  },
-  {
-    "name": "IPTV Channel Z",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/chzbd-150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelzbd.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-58",
-    "order": 347
-  },
-  {
-    "name": "IPTV – Alpona TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2020/06/alponatv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/alponatv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-59",
-    "order": 348
-  },
-  {
-    "name": "IPTV- Madhupur News 24",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/05/Madhupur-News24-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/modhupurnews.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-60",
-    "order": 349
-  },
-  {
-    "name": "IQRA Bangla TV UK",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/IQRA-BANGLA-TV-150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-61",
-    "order": 350
-  },
-  {
-    "name": "Islam Ch Bangla",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/icb-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-62",
-    "order": 351
-  },
-  {
-    "name": "Jago News 24",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/pran-RFL-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-64",
-    "order": 352
-  },
-  {
-    "name": "JaTV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/05/jatv-150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jtvbd12.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-66",
-    "order": 353
-  },
-  {
-    "name": "JonmoBhumi TV |Australia",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/Jonmobhumi-Logo-2-150x120.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jonmobhumitv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-67",
-    "order": 354
-  },
-  {
-    "name": "Madani Ch. Bangla",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/Madani-Channel-Bangla-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madanitvbangla.stream1/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-68",
-    "order": 355
-  },
-  {
-    "name": "Makkah Live",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-69",
-    "order": 356
-  },
-  {
-    "name": "Makkah TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2021/04/makkahtv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkahtv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-70",
-    "order": 357
-  },
-  {
-    "name": "Matri Bhumi TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-71",
-    "order": 358
-  },
-  {
-    "name": "Medina Live",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/Medina-Live-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-72",
-    "order": 359
-  },
-  {
-    "name": "Millennium24 | USA",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2020/08/millennium24-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mnews24.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-73",
-    "order": 360
-  },
-  {
-    "name": "MillenniumTV | USA",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/mileninumTV-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/millenniumtv-odr-up2.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-74",
-    "order": 361
-  },
-  {
-    "name": "Music Bangla",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-77",
-    "order": 362
-  },
-  {
-    "name": "NAN TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nantv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-80",
-    "order": 363
-  },
-  {
-    "name": "NEWS24 TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/news24.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-81",
-    "order": 364
-  },
-  {
-    "name": "Noborup TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/12/n-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/noboruptv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-83",
-    "order": 365
-  },
-  {
-    "name": "NRB TV | Canada",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/nrb.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-84",
-    "order": 366
-  },
-  {
-    "name": "Open TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2021/06/OPEN-TV.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/boulive.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-86",
-    "order": 367
-  },
-  {
-    "name": "Peace TV Bangla",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/logo_50-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-87",
-    "order": 368
-  },
-  {
-    "name": "Prime TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/Prime-Tv-Jagobd-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-88",
-    "order": 369
-  },
-  {
-    "name": "Quran TV Bangla",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/05/Copilot_20250530_180323-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/qurantvbangla.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-89",
-    "order": 370
-  },
-  {
-    "name": "RTV Music",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvmusic-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtvmusic.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-91",
-    "order": 371
-  },
-  {
-    "name": "Ruposhi Bangla TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/unnamed-150x150.webp?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-92",
-    "order": 372
-  },
-  {
-    "name": "Salaam Channel",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/salaam-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/salamtvuk1.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-94",
-    "order": 373
-  },
-  {
-    "name": "Samay Kolkata",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/samaykolkata-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/samaykolkata.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-95",
-    "order": 374
-  },
-  {
-    "name": "Sananda TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/sananda-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-96",
-    "order": 375
-  },
-  {
-    "name": "Shikor TV Canada",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/09/shikortv1-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-97",
-    "order": 376
-  },
-  {
-    "name": "Somoy News",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/somoynews-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-98",
-    "order": 377
-  },
-  {
-    "name": "Songsad TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/songsodtv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/songsodtv-world.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-99",
-    "order": 378
-  },
-  {
-    "name": "Tehelka TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2021/03/TehelkaTV-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tehelkatv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-101",
-    "order": 379
-  },
-  {
-    "name": "Time Televison | USA",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/timetv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/timetvusa.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-102",
-    "order": 380
-  },
-  {
-    "name": "TIMES24 TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2020/04/TIMES-24-TV-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/times24tv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-103",
-    "order": 381
-  },
-  {
-    "name": "TV ONE UK",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/TVONE-LOGO-Colour-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-104",
-    "order": 382
-  },
-  {
-    "name": "UN WEB TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/01/UNTV-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/untv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-105",
-    "order": 383
-  },
-  {
-    "name": "Unmochon Television",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2026/01/unmochon-TV-web-150x150.jpeg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/unmochon.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-106",
-    "order": 384
-  },
-  {
-    "name": "V2BEAT TV Europe",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/V2BEATTV-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/v2beattv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-107",
-    "order": 385
-  },
-  {
-    "name": "Varendra TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/varendro-tv-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/varendratv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-108",
-    "order": 386
-  },
-  {
-    "name": "Vision HD",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2025/03/visionhd-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/visionhd.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-109",
-    "order": 387
-  },
-  {
-    "name": "VOA 52 Documentary",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/52doc-150x150.png?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voadoc.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-110",
-    "order": 388
-  },
-  {
-    "name": "Voice of America | VOA TV",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2019/10/vooa-150x150.jpg?x89217",
-    "category": "bangla-channel",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1796132263811-111",
     "order": 389
   },
   {
