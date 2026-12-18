@@ -23,7 +23,7 @@
     "is_pinned": true,
     "id": "ch-1797575385765-45",
     "order": 2,
-    "use_proxy": false
+    "use_proxy": true
   },
   {
     "id": "ch-panel2122-b0i7",
@@ -650,7 +650,7 @@
     "is_pinned": false,
     "id": "ch-1797575364484-0",
     "order": 59,
-    "use_proxy": false
+    "use_proxy": true
   },
   {
     "name": "Ananda TV",
@@ -969,7 +969,7 @@
     "is_pinned": false,
     "id": "ch-1797575364484-22",
     "order": 88,
-    "use_proxy": false
+    "use_proxy": true
   },
   {
     "name": "Channel 16",
@@ -2168,7 +2168,7 @@
     "is_pinned": false,
     "id": "ch-1797575385765-133",
     "order": 197,
-    "use_proxy": false
+    "use_proxy": true
   },
   {
     "name": "Star Bangla",
@@ -2597,7 +2597,7 @@
     "is_pinned": false,
     "id": "ch-1797575385765-61",
     "order": 236,
-    "use_proxy": false
+    "use_proxy": true
   },
   {
     "id": "ch-panel2122-bfuv",
@@ -3576,7 +3576,7 @@
     "is_pinned": false,
     "id": "ch-1797575385765-179",
     "order": 325,
-    "use_proxy": false
+    "use_proxy": true
   },
   {
     "name": "Discovery Turbo",
