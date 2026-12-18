@@ -642,6 +642,56 @@
     "use_proxy": false
   },
   {
+    "id": "ch-1797588568468-2",
+    "name": "WC Match Recap",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/fifa_world_cup/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/V__o054BObUt2AG6LL5C/posters/84590b8d-6430-4ba8-a0a5-757bf2f57c05.png",
+    "category": "Sports",
+    "order": 59,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-11",
+    "name": "Sony Ten Sports 1 HD",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp",
+    "category": "Sports",
+    "order": 60,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-12",
+    "name": "Sony Ten Sports 2 HD",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png",
+    "category": "Sports",
+    "order": 61,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-13",
+    "name": "Sony Ten Sports 5 HD",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png",
+    "category": "Sports",
+    "order": 62,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-14",
+    "name": "Sony Ten Cricket",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp",
+    "category": "Sports",
+    "order": 63,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
     "name": "Al Jazeera",
     "logo": "https://www.jagobd.com/wp-content/uploads/2019/09/AljazeeraTV-150x150.jpg?x89217",
     "category": "Bangla",
@@ -649,7 +699,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-0",
-    "order": 59,
+    "order": 64,
     "use_proxy": true
   },
   {
@@ -660,7 +710,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-1",
-    "order": 60,
+    "order": 65,
     "use_proxy": false
   },
   {
@@ -671,7 +721,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-2",
-    "order": 61,
+    "order": 66,
     "use_proxy": false
   },
   {
@@ -682,7 +732,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-120",
-    "order": 62,
+    "order": 67,
     "use_proxy": false
   },
   {
@@ -693,7 +743,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-3",
-    "order": 63,
+    "order": 68,
     "use_proxy": false
   },
   {
@@ -704,7 +754,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-4",
-    "order": 64,
+    "order": 69,
     "use_proxy": false
   },
   {
@@ -715,7 +765,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-5",
-    "order": 65,
+    "order": 70,
     "use_proxy": false
   },
   {
@@ -726,7 +776,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-6",
-    "order": 66,
+    "order": 71,
     "use_proxy": false
   },
   {
@@ -737,7 +787,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-7",
-    "order": 67,
+    "order": 72,
     "use_proxy": false
   },
   {
@@ -748,7 +798,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-8",
-    "order": 68,
+    "order": 73,
     "use_proxy": false
   },
   {
@@ -759,7 +809,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-9",
-    "order": 69,
+    "order": 74,
     "use_proxy": false
   },
   {
@@ -770,7 +820,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-4",
-    "order": 70,
+    "order": 75,
     "use_proxy": false
   },
   {
@@ -781,7 +831,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-5",
-    "order": 71,
+    "order": 76,
     "use_proxy": false
   },
   {
@@ -792,7 +842,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-10",
-    "order": 72,
+    "order": 77,
     "use_proxy": false
   },
   {
@@ -803,7 +853,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-11",
-    "order": 73,
+    "order": 78,
     "use_proxy": false
   },
   {
@@ -814,7 +864,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-12",
-    "order": 74,
+    "order": 79,
     "use_proxy": false
   },
   {
@@ -825,7 +875,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-13",
-    "order": 75,
+    "order": 80,
     "use_proxy": false
   },
   {
@@ -836,7 +886,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-6",
-    "order": 76,
+    "order": 81,
     "use_proxy": false
   },
   {
@@ -847,7 +897,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-14",
-    "order": 77,
+    "order": 82,
     "use_proxy": false
   },
   {
@@ -858,7 +908,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-15",
-    "order": 78,
+    "order": 83,
     "use_proxy": false
   },
   {
@@ -869,7 +919,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-16",
-    "order": 79,
+    "order": 84,
     "use_proxy": false
   },
   {
@@ -880,7 +930,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-8",
-    "order": 80,
+    "order": 85,
     "use_proxy": false
   },
   {
@@ -889,7 +939,7 @@
     "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
     "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/btvctg.png?x89217",
     "category": "Bangla",
-    "order": 81,
+    "order": 86,
     "status": "ONLINE",
     "is_pinned": false,
     "use_proxy": false
@@ -902,7 +952,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-10",
-    "order": 82,
+    "order": 87,
     "use_proxy": false
   },
   {
@@ -913,7 +963,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-18",
-    "order": 83,
+    "order": 88,
     "use_proxy": false
   },
   {
@@ -924,7 +974,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-12",
-    "order": 84,
+    "order": 89,
     "use_proxy": false
   },
   {
@@ -935,7 +985,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-19",
-    "order": 85,
+    "order": 90,
     "use_proxy": false
   },
   {
@@ -946,7 +996,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-20",
-    "order": 86,
+    "order": 91,
     "use_proxy": false
   },
   {
@@ -957,7 +1007,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-21",
-    "order": 87,
+    "order": 92,
     "use_proxy": false
   },
   {
@@ -968,7 +1018,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-22",
-    "order": 88,
+    "order": 93,
     "use_proxy": true
   },
   {
@@ -979,7 +1029,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-23",
-    "order": 89,
+    "order": 94,
     "use_proxy": false
   },
   {
@@ -990,7 +1040,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-24",
-    "order": 90,
+    "order": 95,
     "use_proxy": false
   },
   {
@@ -1001,7 +1051,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-14",
-    "order": 91,
+    "order": 96,
     "use_proxy": false
   },
   {
@@ -1012,7 +1062,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-25",
-    "order": 92,
+    "order": 97,
     "use_proxy": false
   },
   {
@@ -1023,7 +1073,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-26",
-    "order": 93,
+    "order": 98,
     "use_proxy": false
   },
   {
@@ -1034,7 +1084,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-16",
-    "order": 94,
+    "order": 99,
     "use_proxy": false
   },
   {
@@ -1045,7 +1095,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-27",
-    "order": 95,
+    "order": 100,
     "use_proxy": false
   },
   {
@@ -1056,7 +1106,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-28",
-    "order": 96,
+    "order": 101,
     "use_proxy": false
   },
   {
@@ -1067,7 +1117,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-29",
-    "order": 97,
+    "order": 102,
     "use_proxy": false
   },
   {
@@ -1078,7 +1128,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-121",
-    "order": 98,
+    "order": 103,
     "use_proxy": false
   },
   {
@@ -1089,7 +1139,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-64",
-    "order": 99,
+    "order": 104,
     "use_proxy": true
   },
   {
@@ -1100,7 +1150,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-30",
-    "order": 100,
+    "order": 105,
     "use_proxy": false
   },
   {
@@ -1111,7 +1161,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-122",
-    "order": 101,
+    "order": 106,
     "use_proxy": false
   },
   {
@@ -1122,7 +1172,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-31",
-    "order": 102,
+    "order": 107,
     "use_proxy": false
   },
   {
@@ -1133,7 +1183,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-18",
-    "order": 103,
+    "order": 108,
     "use_proxy": false
   },
   {
@@ -1144,7 +1194,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-32",
-    "order": 104,
+    "order": 109,
     "use_proxy": false
   },
   {
@@ -1155,7 +1205,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-33",
-    "order": 105,
+    "order": 110,
     "use_proxy": false
   },
   {
@@ -1166,7 +1216,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-34",
-    "order": 106,
+    "order": 111,
     "use_proxy": false
   },
   {
@@ -1177,7 +1227,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-123",
-    "order": 107,
+    "order": 112,
     "use_proxy": false
   },
   {
@@ -1188,7 +1238,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-35",
-    "order": 108,
+    "order": 113,
     "use_proxy": false
   },
   {
@@ -1199,7 +1249,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-36",
-    "order": 109,
+    "order": 114,
     "use_proxy": false
   },
   {
@@ -1210,7 +1260,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-20",
-    "order": 110,
+    "order": 115,
     "use_proxy": false
   },
   {
@@ -1221,7 +1271,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-37",
-    "order": 111,
+    "order": 116,
     "use_proxy": false
   },
   {
@@ -1232,7 +1282,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-38",
-    "order": 112,
+    "order": 117,
     "use_proxy": false
   },
   {
@@ -1243,7 +1293,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-39",
-    "order": 113,
+    "order": 118,
     "use_proxy": false
   },
   {
@@ -1254,7 +1304,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-40",
-    "order": 114,
+    "order": 119,
     "use_proxy": false
   },
   {
@@ -1265,7 +1315,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-124",
-    "order": 115,
+    "order": 120,
     "use_proxy": false
   },
   {
@@ -1276,7 +1326,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-2",
-    "order": 116,
+    "order": 121,
     "use_proxy": true
   },
   {
@@ -1287,7 +1337,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-41",
-    "order": 117,
+    "order": 122,
     "use_proxy": false
   },
   {
@@ -1298,7 +1348,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-42",
-    "order": 118,
+    "order": 123,
     "use_proxy": false
   },
   {
@@ -1309,7 +1359,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-23",
-    "order": 119,
+    "order": 124,
     "use_proxy": false
   },
   {
@@ -1320,7 +1370,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-43",
-    "order": 120,
+    "order": 125,
     "use_proxy": false
   },
   {
@@ -1331,7 +1381,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-44",
-    "order": 121,
+    "order": 126,
     "use_proxy": false
   },
   {
@@ -1342,7 +1392,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-24",
-    "order": 122,
+    "order": 127,
     "use_proxy": false
   },
   {
@@ -1353,7 +1403,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-45",
-    "order": 123,
+    "order": 128,
     "use_proxy": false
   },
   {
@@ -1364,7 +1414,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-25",
-    "order": 124,
+    "order": 129,
     "use_proxy": false
   },
   {
@@ -1375,7 +1425,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-46",
-    "order": 125,
+    "order": 130,
     "use_proxy": false
   },
   {
@@ -1386,7 +1436,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-47",
-    "order": 126,
+    "order": 131,
     "use_proxy": false
   },
   {
@@ -1397,7 +1447,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-26",
-    "order": 127,
+    "order": 132,
     "use_proxy": false
   },
   {
@@ -1408,7 +1458,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-48",
-    "order": 128,
+    "order": 133,
     "use_proxy": false
   },
   {
@@ -1419,7 +1469,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-49",
-    "order": 129,
+    "order": 134,
     "use_proxy": false
   },
   {
@@ -1430,7 +1480,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-50",
-    "order": 130,
+    "order": 135,
     "use_proxy": false
   },
   {
@@ -1441,7 +1491,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-51",
-    "order": 131,
+    "order": 136,
     "use_proxy": false
   },
   {
@@ -1452,7 +1502,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-52",
-    "order": 132,
+    "order": 137,
     "use_proxy": false
   },
   {
@@ -1463,7 +1513,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-53",
-    "order": 133,
+    "order": 138,
     "use_proxy": false
   },
   {
@@ -1474,7 +1524,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-54",
-    "order": 134,
+    "order": 139,
     "use_proxy": false
   },
   {
@@ -1485,7 +1535,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-55",
-    "order": 135,
+    "order": 140,
     "use_proxy": false
   },
   {
@@ -1496,7 +1546,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-56",
-    "order": 136,
+    "order": 141,
     "use_proxy": false
   },
   {
@@ -1507,7 +1557,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-57",
-    "order": 137,
+    "order": 142,
     "use_proxy": false
   },
   {
@@ -1518,7 +1568,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-58",
-    "order": 138,
+    "order": 143,
     "use_proxy": false
   },
   {
@@ -1529,7 +1579,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-59",
-    "order": 139,
+    "order": 144,
     "use_proxy": false
   },
   {
@@ -1540,7 +1590,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-60",
-    "order": 140,
+    "order": 145,
     "use_proxy": false
   },
   {
@@ -1551,7 +1601,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-28",
-    "order": 141,
+    "order": 146,
     "use_proxy": false
   },
   {
@@ -1562,7 +1612,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-61",
-    "order": 142,
+    "order": 147,
     "use_proxy": false
   },
   {
@@ -1573,7 +1623,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-62",
-    "order": 143,
+    "order": 148,
     "use_proxy": false
   },
   {
@@ -1584,7 +1634,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-63",
-    "order": 144,
+    "order": 149,
     "use_proxy": false
   },
   {
@@ -1595,7 +1645,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-64",
-    "order": 145,
+    "order": 150,
     "use_proxy": false
   },
   {
@@ -1606,7 +1656,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-65",
-    "order": 146,
+    "order": 151,
     "use_proxy": false
   },
   {
@@ -1617,7 +1667,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-66",
-    "order": 147,
+    "order": 152,
     "use_proxy": false
   },
   {
@@ -1628,7 +1678,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-67",
-    "order": 148,
+    "order": 153,
     "use_proxy": false
   },
   {
@@ -1639,7 +1689,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-125",
-    "order": 149,
+    "order": 154,
     "use_proxy": false
   },
   {
@@ -1650,7 +1700,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-126",
-    "order": 150,
+    "order": 155,
     "use_proxy": false
   },
   {
@@ -1661,7 +1711,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-30",
-    "order": 151,
+    "order": 156,
     "use_proxy": false
   },
   {
@@ -1672,7 +1722,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-68",
-    "order": 152,
+    "order": 157,
     "use_proxy": false
   },
   {
@@ -1683,7 +1733,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-31",
-    "order": 153,
+    "order": 158,
     "use_proxy": false
   },
   {
@@ -1694,7 +1744,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-69",
-    "order": 154,
+    "order": 159,
     "use_proxy": false
   },
   {
@@ -1705,7 +1755,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-70",
-    "order": 155,
+    "order": 160,
     "use_proxy": false
   },
   {
@@ -1716,7 +1766,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-71",
-    "order": 156,
+    "order": 161,
     "use_proxy": false
   },
   {
@@ -1727,7 +1777,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-72",
-    "order": 157,
+    "order": 162,
     "use_proxy": false
   },
   {
@@ -1738,7 +1788,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-32",
-    "order": 158,
+    "order": 163,
     "use_proxy": false
   },
   {
@@ -1749,7 +1799,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-73",
-    "order": 159,
+    "order": 164,
     "use_proxy": false
   },
   {
@@ -1760,7 +1810,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-74",
-    "order": 160,
+    "order": 165,
     "use_proxy": false
   },
   {
@@ -1771,7 +1821,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-75",
-    "order": 161,
+    "order": 166,
     "use_proxy": false
   },
   {
@@ -1782,7 +1832,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-76",
-    "order": 162,
+    "order": 167,
     "use_proxy": false
   },
   {
@@ -1793,7 +1843,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-77",
-    "order": 163,
+    "order": 168,
     "use_proxy": false
   },
   {
@@ -1804,7 +1854,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-79",
-    "order": 164,
+    "order": 169,
     "use_proxy": false
   },
   {
@@ -1815,7 +1865,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-80",
-    "order": 165,
+    "order": 170,
     "use_proxy": false
   },
   {
@@ -1826,7 +1876,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-127",
-    "order": 166,
+    "order": 171,
     "use_proxy": false
   },
   {
@@ -1837,7 +1887,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-35",
-    "order": 167,
+    "order": 172,
     "use_proxy": false
   },
   {
@@ -1848,7 +1898,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-128",
-    "order": 168,
+    "order": 173,
     "use_proxy": false
   },
   {
@@ -1859,7 +1909,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-81",
-    "order": 169,
+    "order": 174,
     "use_proxy": false
   },
   {
@@ -1870,7 +1920,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-82",
-    "order": 170,
+    "order": 175,
     "use_proxy": false
   },
   {
@@ -1881,7 +1931,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-83",
-    "order": 171,
+    "order": 176,
     "use_proxy": false
   },
   {
@@ -1892,7 +1942,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-84",
-    "order": 172,
+    "order": 177,
     "use_proxy": false
   },
   {
@@ -1903,7 +1953,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-37",
-    "order": 173,
+    "order": 178,
     "use_proxy": false
   },
   {
@@ -1914,7 +1964,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-85",
-    "order": 174,
+    "order": 179,
     "use_proxy": false
   },
   {
@@ -1925,7 +1975,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-86",
-    "order": 175,
+    "order": 180,
     "use_proxy": false
   },
   {
@@ -1936,7 +1986,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-87",
-    "order": 176,
+    "order": 181,
     "use_proxy": false
   },
   {
@@ -1947,7 +1997,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-39",
-    "order": 177,
+    "order": 182,
     "use_proxy": false
   },
   {
@@ -1958,7 +2008,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-88",
-    "order": 178,
+    "order": 183,
     "use_proxy": false
   },
   {
@@ -1969,7 +2019,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-89",
-    "order": 179,
+    "order": 184,
     "use_proxy": false
   },
   {
@@ -1980,7 +2030,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-129",
-    "order": 180,
+    "order": 185,
     "use_proxy": false
   },
   {
@@ -1991,7 +2041,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-130",
-    "order": 181,
+    "order": 186,
     "use_proxy": false
   },
   {
@@ -2002,7 +2052,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-131",
-    "order": 182,
+    "order": 187,
     "use_proxy": false
   },
   {
@@ -2013,7 +2063,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-90",
-    "order": 183,
+    "order": 188,
     "use_proxy": false
   },
   {
@@ -2024,7 +2074,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-91",
-    "order": 184,
+    "order": 189,
     "use_proxy": false
   },
   {
@@ -2035,7 +2085,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-63",
-    "order": 185,
+    "order": 190,
     "use_proxy": true
   },
   {
@@ -2046,7 +2096,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-92",
-    "order": 186,
+    "order": 191,
     "use_proxy": false
   },
   {
@@ -2057,7 +2107,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-41",
-    "order": 187,
+    "order": 192,
     "use_proxy": false
   },
   {
@@ -2068,7 +2118,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-93",
-    "order": 188,
+    "order": 193,
     "use_proxy": false
   },
   {
@@ -2079,7 +2129,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-94",
-    "order": 189,
+    "order": 194,
     "use_proxy": false
   },
   {
@@ -2090,7 +2140,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-95",
-    "order": 190,
+    "order": 195,
     "use_proxy": false
   },
   {
@@ -2101,7 +2151,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-96",
-    "order": 191,
+    "order": 196,
     "use_proxy": false
   },
   {
@@ -2112,7 +2162,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-132",
-    "order": 192,
+    "order": 197,
     "use_proxy": false
   },
   {
@@ -2123,7 +2173,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-97",
-    "order": 193,
+    "order": 198,
     "use_proxy": false
   },
   {
@@ -2134,7 +2184,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-98",
-    "order": 194,
+    "order": 199,
     "use_proxy": false
   },
   {
@@ -2145,7 +2195,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-43",
-    "order": 195,
+    "order": 200,
     "use_proxy": false
   },
   {
@@ -2156,7 +2206,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-99",
-    "order": 196,
+    "order": 201,
     "use_proxy": false
   },
   {
@@ -2167,7 +2217,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-133",
-    "order": 197,
+    "order": 202,
     "use_proxy": true
   },
   {
@@ -2178,7 +2228,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-76",
-    "order": 198,
+    "order": 203,
     "use_proxy": true
   },
   {
@@ -2189,7 +2239,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-20",
-    "order": 199,
+    "order": 204,
     "use_proxy": true
   },
   {
@@ -2200,7 +2250,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-73",
-    "order": 200,
+    "order": 205,
     "use_proxy": true
   },
   {
@@ -2211,7 +2261,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-100",
-    "order": 201,
+    "order": 206,
     "use_proxy": false
   },
   {
@@ -2222,7 +2272,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-30",
-    "order": 202,
+    "order": 207,
     "use_proxy": true
   },
   {
@@ -2233,7 +2283,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-101",
-    "order": 203,
+    "order": 208,
     "use_proxy": false
   },
   {
@@ -2244,7 +2294,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-46",
-    "order": 204,
+    "order": 209,
     "use_proxy": false
   },
   {
@@ -2255,7 +2305,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-102",
-    "order": 205,
+    "order": 210,
     "use_proxy": false
   },
   {
@@ -2266,7 +2316,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-47",
-    "order": 206,
+    "order": 211,
     "use_proxy": false
   },
   {
@@ -2277,7 +2327,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-103",
-    "order": 207,
+    "order": 212,
     "use_proxy": false
   },
   {
@@ -2288,7 +2338,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-104",
-    "order": 208,
+    "order": 213,
     "use_proxy": false
   },
   {
@@ -2299,7 +2349,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-134",
-    "order": 209,
+    "order": 214,
     "use_proxy": false
   },
   {
@@ -2310,7 +2360,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-105",
-    "order": 210,
+    "order": 215,
     "use_proxy": false
   },
   {
@@ -2321,7 +2371,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-106",
-    "order": 211,
+    "order": 216,
     "use_proxy": false
   },
   {
@@ -2332,7 +2382,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-107",
-    "order": 212,
+    "order": 217,
     "use_proxy": false
   },
   {
@@ -2343,7 +2393,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-108",
-    "order": 213,
+    "order": 218,
     "use_proxy": false
   },
   {
@@ -2354,7 +2404,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-109",
-    "order": 214,
+    "order": 219,
     "use_proxy": false
   },
   {
@@ -2365,7 +2415,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-110",
-    "order": 215,
+    "order": 220,
     "use_proxy": false
   },
   {
@@ -2376,7 +2426,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-111",
-    "order": 216,
+    "order": 221,
     "use_proxy": false
   },
   {
@@ -2387,7 +2437,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-135",
-    "order": 217,
+    "order": 222,
     "use_proxy": false
   },
   {
@@ -2398,7 +2448,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-66",
-    "order": 218,
+    "order": 223,
     "use_proxy": true
   },
   {
@@ -2409,7 +2459,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-23",
-    "order": 219,
+    "order": 224,
     "use_proxy": true
   },
   {
@@ -2420,7 +2470,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-65",
-    "order": 220,
+    "order": 225,
     "use_proxy": true
   },
   {
@@ -2431,7 +2481,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-136",
-    "order": 221,
+    "order": 226,
     "use_proxy": false
   },
   {
@@ -2442,7 +2492,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-49",
-    "order": 222,
+    "order": 227,
     "use_proxy": false
   },
   {
@@ -2453,7 +2503,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-50",
-    "order": 223,
+    "order": 228,
     "use_proxy": false
   },
   {
@@ -2464,7 +2514,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-51",
-    "order": 224,
+    "order": 229,
     "use_proxy": false
   },
   {
@@ -2475,7 +2525,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-52",
-    "order": 225,
+    "order": 230,
     "use_proxy": false
   },
   {
@@ -2486,7 +2536,7 @@
     "url": "http://103.151.60.162:2122/play/b9yb/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 226,
+    "order": 231,
     "use_proxy": true
   },
   {
@@ -2497,7 +2547,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-53",
-    "order": 227,
+    "order": 232,
     "use_proxy": false
   },
   {
@@ -2508,7 +2558,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-54",
-    "order": 228,
+    "order": 233,
     "use_proxy": false
   },
   {
@@ -2519,7 +2569,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-55",
-    "order": 229,
+    "order": 234,
     "use_proxy": false
   },
   {
@@ -2530,7 +2580,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-56",
-    "order": 230,
+    "order": 235,
     "use_proxy": false
   },
   {
@@ -2541,7 +2591,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-13",
-    "order": 231,
+    "order": 236,
     "use_proxy": true
   },
   {
@@ -2552,7 +2602,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-57",
-    "order": 232,
+    "order": 237,
     "use_proxy": false
   },
   {
@@ -2563,7 +2613,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-58",
-    "order": 233,
+    "order": 238,
     "use_proxy": false
   },
   {
@@ -2574,7 +2624,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-59",
-    "order": 234,
+    "order": 239,
     "use_proxy": false
   },
   {
@@ -2585,7 +2635,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-60",
-    "order": 235,
+    "order": 240,
     "use_proxy": false
   },
   {
@@ -2596,7 +2646,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-61",
-    "order": 236,
+    "order": 241,
     "use_proxy": true
   },
   {
@@ -2607,7 +2657,7 @@
     "url": "http://103.151.60.162:2122/play/bfuv/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 237,
+    "order": 242,
     "use_proxy": true
   },
   {
@@ -2618,7 +2668,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-62",
-    "order": 238,
+    "order": 243,
     "use_proxy": false
   },
   {
@@ -2629,7 +2679,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-222",
-    "order": 239,
+    "order": 244,
     "use_proxy": false
   },
   {
@@ -2640,7 +2690,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-63",
-    "order": 240,
+    "order": 245,
     "use_proxy": false
   },
   {
@@ -2651,7 +2701,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-65",
-    "order": 241,
+    "order": 246,
     "use_proxy": false
   },
   {
@@ -2662,7 +2712,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-66",
-    "order": 242,
+    "order": 247,
     "use_proxy": false
   },
   {
@@ -2673,7 +2723,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-67",
-    "order": 243,
+    "order": 248,
     "use_proxy": false
   },
   {
@@ -2684,7 +2734,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-68",
-    "order": 244,
+    "order": 249,
     "use_proxy": false
   },
   {
@@ -2695,7 +2745,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-69",
-    "order": 245,
+    "order": 250,
     "use_proxy": false
   },
   {
@@ -2706,7 +2756,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-70",
-    "order": 246,
+    "order": 251,
     "use_proxy": false
   },
   {
@@ -2717,7 +2767,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-71",
-    "order": 247,
+    "order": 252,
     "use_proxy": false
   },
   {
@@ -2728,7 +2778,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-72",
-    "order": 248,
+    "order": 253,
     "use_proxy": false
   },
   {
@@ -2739,7 +2789,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-73",
-    "order": 249,
+    "order": 254,
     "use_proxy": false
   },
   {
@@ -2750,7 +2800,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-74",
-    "order": 250,
+    "order": 255,
     "use_proxy": false
   },
   {
@@ -2761,7 +2811,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-75",
-    "order": 251,
+    "order": 256,
     "use_proxy": false
   },
   {
@@ -2772,7 +2822,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-76",
-    "order": 252,
+    "order": 257,
     "use_proxy": false
   },
   {
@@ -2783,7 +2833,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-77",
-    "order": 253,
+    "order": 258,
     "use_proxy": false
   },
   {
@@ -2794,7 +2844,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-78",
-    "order": 254,
+    "order": 259,
     "use_proxy": false
   },
   {
@@ -2805,7 +2855,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-79",
-    "order": 255,
+    "order": 260,
     "use_proxy": false
   },
   {
@@ -2816,7 +2866,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-80",
-    "order": 256,
+    "order": 261,
     "use_proxy": false
   },
   {
@@ -2827,7 +2877,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-81",
-    "order": 257,
+    "order": 262,
     "use_proxy": false
   },
   {
@@ -2838,7 +2888,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-82",
-    "order": 258,
+    "order": 263,
     "use_proxy": false
   },
   {
@@ -2849,7 +2899,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-83",
-    "order": 259,
+    "order": 264,
     "use_proxy": false
   },
   {
@@ -2860,7 +2910,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-84",
-    "order": 260,
+    "order": 265,
     "use_proxy": false
   },
   {
@@ -2871,7 +2921,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-48",
-    "order": 261,
+    "order": 266,
     "use_proxy": false
   },
   {
@@ -2882,7 +2932,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-85",
-    "order": 262,
+    "order": 267,
     "use_proxy": false
   },
   {
@@ -2893,7 +2943,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-86",
-    "order": 263,
+    "order": 268,
     "use_proxy": false
   },
   {
@@ -2904,7 +2954,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-87",
-    "order": 264,
+    "order": 269,
     "use_proxy": false
   },
   {
@@ -2915,7 +2965,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-62",
-    "order": 265,
+    "order": 270,
     "use_proxy": true
   },
   {
@@ -2926,7 +2976,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-9",
-    "order": 266,
+    "order": 271,
     "use_proxy": true
   },
   {
@@ -2937,7 +2987,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-67",
-    "order": 267,
+    "order": 272,
     "use_proxy": true
   },
   {
@@ -2948,7 +2998,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-72",
-    "order": 268,
+    "order": 273,
     "use_proxy": true
   },
   {
@@ -2959,7 +3009,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-37",
-    "order": 269,
+    "order": 274,
     "use_proxy": true
   },
   {
@@ -2970,7 +3020,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-38",
-    "order": 270,
+    "order": 275,
     "use_proxy": true
   },
   {
@@ -2981,7 +3031,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-35",
-    "order": 271,
+    "order": 276,
     "use_proxy": true
   },
   {
@@ -2992,7 +3042,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-45",
-    "order": 272,
+    "order": 277,
     "use_proxy": true
   },
   {
@@ -3003,7 +3053,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-50",
-    "order": 273,
+    "order": 278,
     "use_proxy": true
   },
   {
@@ -3014,7 +3064,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-59",
-    "order": 274,
+    "order": 279,
     "use_proxy": true
   },
   {
@@ -3025,7 +3075,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-60",
-    "order": 275,
+    "order": 280,
     "use_proxy": true
   },
   {
@@ -3036,8 +3086,118 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-24",
-    "order": 276,
+    "order": 281,
     "use_proxy": true
+  },
+  {
+    "id": "ch-1797588568468-1",
+    "name": "Toffee Movies",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/b60Ss5UBrjBfS2_RJPb8/posters/c68ede73-0be0-41b7-9130-9628a16f2feb.png",
+    "category": "Movies",
+    "order": 282,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568470-27",
+    "name": "Sony MAX HD",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_max_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/Ai51-JQBv9knK3AH_jWs/posters/663e52a6-1a9f-4458-b4aa-7c03d84972f1.webp",
+    "category": "Movies",
+    "order": 283,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568470-28",
+    "name": "Zee Bangla Cinema",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla_cinema/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/-C7MX5UBv9knK3AHdKOi/posters/e37fef13-9bf3-4ecc-8b74-fca091874fa0.png",
+    "category": "Movies",
+    "order": 284,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568470-29",
+    "name": "Zee Bollywood",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bollywood/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/OnSlPJYBcqxnFHJB6lFX/posters/d9ccb2a6-227f-4a41-8714-efaddab5cf5e.png",
+    "category": "Movies",
+    "order": 285,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568470-30",
+    "name": "Zee Action",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_action/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/Pc3RD5YBtpl-Sbt7doxr/posters/33d667ae-bcc3-4f6b-b376-76c552136923.png",
+    "category": "Movies",
+    "order": 286,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568470-31",
+    "name": "Sony MAX",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_max/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp",
+    "category": "Movies",
+    "order": 287,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568470-32",
+    "name": "Sony PIX HD",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/Ly6C-JQBv9knK3AHOjXt/posters/252e64ca-8d99-46e7-a951-e10c1703c11d.webp",
+    "category": "Movies",
+    "order": 288,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568470-33",
+    "name": "Zee Cafe",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/U3QEd5YBcqxnFHJBpYzc/posters/8bc7ae1b-1a46-4b76-bdb1-13c7dbd3a95c.png",
+    "category": "Movies",
+    "order": 289,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568471-34",
+    "name": "B4U Movies APAC",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/PC6F-JQBv9knK3AHlTUO/posters/fb0243ba-39a0-4101-a78c-c197be550c6c.webp",
+    "category": "Movies",
+    "order": 290,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568472-35",
+    "name": "Sony MAX 2",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/Ii5_-JQBv9knK3AHLDV3/posters/d961cc87-81b6-4b30-8414-8c0af2774818.webp",
+    "category": "Movies",
+    "order": 291,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568472-41",
+    "name": "& Pictures HD",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/andpicture_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/QMwWnZUBtpl-Sbt7S2sx/posters/8cad9a82-842a-47bf-a060-f17011f11c07.png",
+    "category": "Movies",
+    "order": 292,
+    "status": "ONLINE",
+    "is_pinned": false
   },
   {
     "name": "& Pictures",
@@ -3047,7 +3207,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-137",
-    "order": 277,
+    "order": 293,
     "use_proxy": false
   },
   {
@@ -3058,7 +3218,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-138",
-    "order": 278,
+    "order": 294,
     "use_proxy": false
   },
   {
@@ -3069,7 +3229,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-139",
-    "order": 279,
+    "order": 295,
     "use_proxy": false
   },
   {
@@ -3080,7 +3240,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-140",
-    "order": 280,
+    "order": 296,
     "use_proxy": false
   },
   {
@@ -3091,7 +3251,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-141",
-    "order": 281,
+    "order": 297,
     "use_proxy": false
   },
   {
@@ -3102,7 +3262,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-142",
-    "order": 282,
+    "order": 298,
     "use_proxy": false
   },
   {
@@ -3113,7 +3273,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-143",
-    "order": 283,
+    "order": 299,
     "use_proxy": false
   },
   {
@@ -3124,7 +3284,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-144",
-    "order": 284,
+    "order": 300,
     "use_proxy": false
   },
   {
@@ -3135,7 +3295,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-145",
-    "order": 285,
+    "order": 301,
     "use_proxy": false
   },
   {
@@ -3146,7 +3306,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-146",
-    "order": 286,
+    "order": 302,
     "use_proxy": false
   },
   {
@@ -3157,7 +3317,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-68",
-    "order": 287,
+    "order": 303,
     "use_proxy": true
   },
   {
@@ -3168,7 +3328,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-69",
-    "order": 288,
+    "order": 304,
     "use_proxy": true
   },
   {
@@ -3179,7 +3339,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-147",
-    "order": 289,
+    "order": 305,
     "use_proxy": false
   },
   {
@@ -3190,7 +3350,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-148",
-    "order": 290,
+    "order": 306,
     "use_proxy": false
   },
   {
@@ -3201,7 +3361,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-149",
-    "order": 291,
+    "order": 307,
     "use_proxy": false
   },
   {
@@ -3212,7 +3372,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-150",
-    "order": 292,
+    "order": 308,
     "use_proxy": false
   },
   {
@@ -3223,7 +3383,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-151",
-    "order": 293,
+    "order": 309,
     "use_proxy": false
   },
   {
@@ -3234,7 +3394,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-152",
-    "order": 294,
+    "order": 310,
     "use_proxy": false
   },
   {
@@ -3245,7 +3405,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-153",
-    "order": 295,
+    "order": 311,
     "use_proxy": false
   },
   {
@@ -3256,7 +3416,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-154",
-    "order": 296,
+    "order": 312,
     "use_proxy": false
   },
   {
@@ -3267,7 +3427,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-155",
-    "order": 297,
+    "order": 313,
     "use_proxy": false
   },
   {
@@ -3278,7 +3438,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-156",
-    "order": 298,
+    "order": 314,
     "use_proxy": false
   },
   {
@@ -3289,7 +3449,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-157",
-    "order": 299,
+    "order": 315,
     "use_proxy": false
   },
   {
@@ -3300,7 +3460,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-158",
-    "order": 300,
+    "order": 316,
     "use_proxy": false
   },
   {
@@ -3311,7 +3471,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-159",
-    "order": 301,
+    "order": 317,
     "use_proxy": false
   },
   {
@@ -3322,7 +3482,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-160",
-    "order": 302,
+    "order": 318,
     "use_proxy": false
   },
   {
@@ -3333,7 +3493,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-161",
-    "order": 303,
+    "order": 319,
     "use_proxy": false
   },
   {
@@ -3344,7 +3504,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-162",
-    "order": 304,
+    "order": 320,
     "use_proxy": false
   },
   {
@@ -3355,7 +3515,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-163",
-    "order": 305,
+    "order": 321,
     "use_proxy": false
   },
   {
@@ -3366,7 +3526,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-31",
-    "order": 306,
+    "order": 322,
     "use_proxy": true
   },
   {
@@ -3377,7 +3537,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-16",
-    "order": 307,
+    "order": 323,
     "use_proxy": true
   },
   {
@@ -3388,7 +3548,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-61",
-    "order": 308,
+    "order": 324,
     "use_proxy": true
   },
   {
@@ -3399,7 +3559,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-44",
-    "order": 309,
+    "order": 325,
     "use_proxy": true
   },
   {
@@ -3410,7 +3570,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-164",
-    "order": 310,
+    "order": 326,
     "use_proxy": false
   },
   {
@@ -3421,7 +3581,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-165",
-    "order": 311,
+    "order": 327,
     "use_proxy": false
   },
   {
@@ -3432,7 +3592,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-34",
-    "order": 312,
+    "order": 328,
     "use_proxy": true
   },
   {
@@ -3443,7 +3603,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-166",
-    "order": 313,
+    "order": 329,
     "use_proxy": false
   },
   {
@@ -3454,7 +3614,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-167",
-    "order": 314,
+    "order": 330,
     "use_proxy": false
   },
   {
@@ -3465,7 +3625,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-168",
-    "order": 315,
+    "order": 331,
     "use_proxy": false
   },
   {
@@ -3476,7 +3636,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-169",
-    "order": 316,
+    "order": 332,
     "use_proxy": false
   },
   {
@@ -3487,7 +3647,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-170",
-    "order": 317,
+    "order": 333,
     "use_proxy": false
   },
   {
@@ -3498,7 +3658,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-171",
-    "order": 318,
+    "order": 334,
     "use_proxy": false
   },
   {
@@ -3509,7 +3669,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-172",
-    "order": 319,
+    "order": 335,
     "use_proxy": false
   },
   {
@@ -3520,7 +3680,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-173",
-    "order": 320,
+    "order": 336,
     "use_proxy": false
   },
   {
@@ -3531,7 +3691,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-175",
-    "order": 321,
+    "order": 337,
     "use_proxy": false
   },
   {
@@ -3542,7 +3702,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-176",
-    "order": 322,
+    "order": 338,
     "use_proxy": false
   },
   {
@@ -3553,7 +3713,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-177",
-    "order": 323,
+    "order": 339,
     "use_proxy": false
   },
   {
@@ -3564,7 +3724,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-178",
-    "order": 324,
+    "order": 340,
     "use_proxy": false
   },
   {
@@ -3575,7 +3735,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-179",
-    "order": 325,
+    "order": 341,
     "use_proxy": true
   },
   {
@@ -3586,7 +3746,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-180",
-    "order": 326,
+    "order": 342,
     "use_proxy": false
   },
   {
@@ -3597,7 +3757,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-181",
-    "order": 327,
+    "order": 343,
     "use_proxy": false
   },
   {
@@ -3608,7 +3768,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-182",
-    "order": 328,
+    "order": 344,
     "use_proxy": false
   },
   {
@@ -3619,7 +3779,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-183",
-    "order": 329,
+    "order": 345,
     "use_proxy": false
   },
   {
@@ -3630,7 +3790,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-184",
-    "order": 330,
+    "order": 346,
     "use_proxy": false
   },
   {
@@ -3641,7 +3801,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-185",
-    "order": 331,
+    "order": 347,
     "use_proxy": false
   },
   {
@@ -3652,7 +3812,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-186",
-    "order": 332,
+    "order": 348,
     "use_proxy": false
   },
   {
@@ -3663,7 +3823,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-187",
-    "order": 333,
+    "order": 349,
     "use_proxy": false
   },
   {
@@ -3674,7 +3834,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-188",
-    "order": 334,
+    "order": 350,
     "use_proxy": false
   },
   {
@@ -3685,7 +3845,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-189",
-    "order": 335,
+    "order": 351,
     "use_proxy": false
   },
   {
@@ -3696,7 +3856,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-190",
-    "order": 336,
+    "order": 352,
     "use_proxy": false
   },
   {
@@ -3707,7 +3867,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-191",
-    "order": 337,
+    "order": 353,
     "use_proxy": false
   },
   {
@@ -3718,7 +3878,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-192",
-    "order": 338,
+    "order": 354,
     "use_proxy": false
   },
   {
@@ -3729,7 +3889,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-193",
-    "order": 339,
+    "order": 355,
     "use_proxy": false
   },
   {
@@ -3740,7 +3900,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-194",
-    "order": 340,
+    "order": 356,
     "use_proxy": false
   },
   {
@@ -3751,7 +3911,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-195",
-    "order": 341,
+    "order": 357,
     "use_proxy": false
   },
   {
@@ -3762,7 +3922,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-196",
-    "order": 342,
+    "order": 358,
     "use_proxy": false
   },
   {
@@ -3773,7 +3933,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-197",
-    "order": 343,
+    "order": 359,
     "use_proxy": false
   },
   {
@@ -3784,7 +3944,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-198",
-    "order": 344,
+    "order": 360,
     "use_proxy": false
   },
   {
@@ -3795,7 +3955,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-199",
-    "order": 345,
+    "order": 361,
     "use_proxy": false
   },
   {
@@ -3806,7 +3966,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-200",
-    "order": 346,
+    "order": 362,
     "use_proxy": false
   },
   {
@@ -3817,7 +3977,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-201",
-    "order": 347,
+    "order": 363,
     "use_proxy": false
   },
   {
@@ -3828,7 +3988,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-202",
-    "order": 348,
+    "order": 364,
     "use_proxy": false
   },
   {
@@ -3839,7 +3999,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-203",
-    "order": 349,
+    "order": 365,
     "use_proxy": false
   },
   {
@@ -3850,7 +4010,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-204",
-    "order": 350,
+    "order": 366,
     "use_proxy": false
   },
   {
@@ -3861,7 +4021,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-205",
-    "order": 351,
+    "order": 367,
     "use_proxy": false
   },
   {
@@ -3872,7 +4032,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-48",
-    "order": 352,
+    "order": 368,
     "use_proxy": true
   },
   {
@@ -3883,7 +4043,7 @@
     "url": "http://103.151.60.162:2122/play/bryg/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 353,
+    "order": 369,
     "use_proxy": true
   },
   {
@@ -3894,7 +4054,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-21",
-    "order": 354,
+    "order": 370,
     "use_proxy": true
   },
   {
@@ -3905,7 +4065,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-56",
-    "order": 355,
+    "order": 371,
     "use_proxy": true
   },
   {
@@ -3916,8 +4076,68 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-32",
-    "order": 356,
+    "order": 372,
     "use_proxy": true
+  },
+  {
+    "id": "ch-1797588568468-6",
+    "name": "Channel News Asia",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/channels_news_asia/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/rYOv_p8BJIOHmUelrnXh/posters/d537453f-7e5b-45f3-9b52-42f6f65950c8.png",
+    "category": "Documentary",
+    "order": 373,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-7",
+    "name": "DW",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/dw_tv/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/7oPt_p8BJIOHmUelhXWj/posters/d6328092-9437-4806-8dc7-d00732d56832.png",
+    "category": "Documentary",
+    "order": 374,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-8",
+    "name": "Russia Today",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/russia_today/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/CNT2_p8BalKyvLQIBSUG/posters/1e937055-a014-4274-bb69-b1b56d18c434.png",
+    "category": "Documentary",
+    "order": 375,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-9",
+    "name": "Saudi Sunnah",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/saudi_sunnah/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/JNQA_58BalKyvLQIhiVD/posters/11e764bf-7969-4dcb-a94c-937a3bde2a7f.png",
+    "category": "Documentary",
+    "order": 376,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-10",
+    "name": "Saudi Quran",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/saudi_quran/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/FdT9_p8BalKyvLQIpCUP/posters/6b39f2c6-6fe8-4720-a986-379e09968b5b.png",
+    "category": "Documentary",
+    "order": 377,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568472-39",
+    "name": "Investigation Discovery HD",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovary_investigation_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/ay7uX5UBv9knK3AHs6TI/posters/deb3c186-b2e1-4a91-aafb-d86f9128b851.png",
+    "category": "Documentary",
+    "order": 378,
+    "status": "ONLINE",
+    "is_pinned": false
   },
   {
     "name": "Hits",
@@ -3927,7 +4147,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-54",
-    "order": 357,
+    "order": 379,
     "use_proxy": true
   },
   {
@@ -3938,7 +4158,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-52",
-    "order": 358,
+    "order": 380,
     "use_proxy": true
   },
   {
@@ -3949,7 +4169,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-220",
-    "order": 359,
+    "order": 381,
     "use_proxy": false
   },
   {
@@ -3960,7 +4180,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-221",
-    "order": 360,
+    "order": 382,
     "use_proxy": false
   },
   {
@@ -3971,7 +4191,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-223",
-    "order": 361,
+    "order": 383,
     "use_proxy": false
   },
   {
@@ -3982,7 +4202,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-227",
-    "order": 362,
+    "order": 384,
     "use_proxy": false
   },
   {
@@ -3993,7 +4213,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-229",
-    "order": 363,
+    "order": 385,
     "use_proxy": false
   },
   {
@@ -4004,7 +4224,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-230",
-    "order": 364,
+    "order": 386,
     "use_proxy": false
   },
   {
@@ -4015,7 +4235,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-232",
-    "order": 365,
+    "order": 387,
     "use_proxy": false
   },
   {
@@ -4026,7 +4246,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-233",
-    "order": 366,
+    "order": 388,
     "use_proxy": false
   },
   {
@@ -4037,7 +4257,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-225",
-    "order": 367,
+    "order": 389,
     "use_proxy": false
   },
   {
@@ -4048,7 +4268,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-18",
-    "order": 368,
+    "order": 390,
     "use_proxy": true
   },
   {
@@ -4059,7 +4279,7 @@
     "url": "http://103.151.60.162:2122/play/b56t/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 369,
+    "order": 391,
     "use_proxy": true
   },
   {
@@ -4070,7 +4290,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-49",
-    "order": 370,
+    "order": 392,
     "use_proxy": true
   },
   {
@@ -4081,7 +4301,7 @@
     "url": "http://103.151.60.162:2122/play/b6um/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 371,
+    "order": 393,
     "use_proxy": true
   },
   {
@@ -4092,7 +4312,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-58",
-    "order": 372,
+    "order": 394,
     "use_proxy": true
   },
   {
@@ -4103,7 +4323,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-10",
-    "order": 373,
+    "order": 395,
     "use_proxy": true
   },
   {
@@ -4114,7 +4334,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-43",
-    "order": 374,
+    "order": 396,
     "use_proxy": true
   },
   {
@@ -4125,7 +4345,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-53",
-    "order": 375,
+    "order": 397,
     "use_proxy": true
   },
   {
@@ -4136,7 +4356,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-42",
-    "order": 376,
+    "order": 398,
     "use_proxy": true
   },
   {
@@ -4147,7 +4367,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-226",
-    "order": 377,
+    "order": 399,
     "use_proxy": false
   },
   {
@@ -4158,7 +4378,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-234",
-    "order": 378,
+    "order": 400,
     "use_proxy": false
   },
   {
@@ -4169,7 +4389,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-206",
-    "order": 379,
+    "order": 401,
     "use_proxy": false
   },
   {
@@ -4180,7 +4400,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-22",
-    "order": 380,
+    "order": 402,
     "use_proxy": true
   },
   {
@@ -4191,7 +4411,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-207",
-    "order": 381,
+    "order": 403,
     "use_proxy": false
   },
   {
@@ -4202,7 +4422,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-208",
-    "order": 382,
+    "order": 404,
     "use_proxy": false
   },
   {
@@ -4213,7 +4433,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-209",
-    "order": 383,
+    "order": 405,
     "use_proxy": false
   },
   {
@@ -4224,7 +4444,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-27",
-    "order": 384,
+    "order": 406,
     "use_proxy": true
   },
   {
@@ -4235,7 +4455,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-25",
-    "order": 385,
+    "order": 407,
     "use_proxy": true
   },
   {
@@ -4246,7 +4466,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-210",
-    "order": 386,
+    "order": 408,
     "use_proxy": false
   },
   {
@@ -4257,7 +4477,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-211",
-    "order": 387,
+    "order": 409,
     "use_proxy": false
   },
   {
@@ -4268,7 +4488,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-212",
-    "order": 388,
+    "order": 410,
     "use_proxy": false
   },
   {
@@ -4279,7 +4499,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-213",
-    "order": 389,
+    "order": 411,
     "use_proxy": false
   },
   {
@@ -4290,7 +4510,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-214",
-    "order": 390,
+    "order": 412,
     "use_proxy": false
   },
   {
@@ -4301,7 +4521,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-57",
-    "order": 391,
+    "order": 413,
     "use_proxy": true
   },
   {
@@ -4312,7 +4532,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-77",
-    "order": 392,
+    "order": 414,
     "use_proxy": true
   },
   {
@@ -4323,7 +4543,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-26",
-    "order": 393,
+    "order": 415,
     "use_proxy": true
   },
   {
@@ -4334,7 +4554,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-215",
-    "order": 394,
+    "order": 416,
     "use_proxy": false
   },
   {
@@ -4345,7 +4565,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-28",
-    "order": 395,
+    "order": 417,
     "use_proxy": true
   },
   {
@@ -4356,7 +4576,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-216",
-    "order": 396,
+    "order": 418,
     "use_proxy": false
   },
   {
@@ -4367,7 +4587,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-71",
-    "order": 397,
+    "order": 419,
     "use_proxy": true
   },
   {
@@ -4378,7 +4598,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-217",
-    "order": 398,
+    "order": 420,
     "use_proxy": false
   },
   {
@@ -4389,7 +4609,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-218",
-    "order": 399,
+    "order": 421,
     "use_proxy": false
   },
   {
@@ -4400,7 +4620,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-219",
-    "order": 400,
+    "order": 422,
     "use_proxy": false
   },
   {
@@ -4409,7 +4629,7 @@
     "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
     "logo": "https://d2y2efdi5wgkcl.cloudfront.net/fit-in/1600x900/media-io/2025/5/8/anime_24_7_thumbnail.db105fd9.png",
     "category": "Anime",
-    "order": 401,
+    "order": 423,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4419,7 +4639,7 @@
     "url": "https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
     "logo": "https://i.imgur.com/v0BlxCa.png",
     "category": "Anime",
-    "order": 402,
+    "order": 424,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4429,7 +4649,7 @@
     "url": "https://dvu7aia8rjlfm.cloudfront.net/master.m3u8",
     "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fcff7361f-e0ba-4aeb-9251-9530f4eb1d80%2FFilmRise_Anime_1500x1000_Light_Logo.png",
     "category": "Anime",
-    "order": 403,
+    "order": 425,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4439,167 +4659,7 @@
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
     "logo": "https://assets-prod.services.toffeelive.com/DNMXs5UBm1RY_In7IJ72/posters/737b5c6e-8435-4cd8-81de-16a499fa6f4e.png",
     "category": "Family",
-    "order": 404,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568468-1",
-    "name": "Toffee Movies",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/b60Ss5UBrjBfS2_RJPb8/posters/c68ede73-0be0-41b7-9130-9628a16f2feb.png",
-    "category": "Movies",
-    "order": 405,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568468-2",
-    "name": "WC Match Recap",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/fifa_world_cup/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/V__o054BObUt2AG6LL5C/posters/84590b8d-6430-4ba8-a0a5-757bf2f57c05.png",
-    "category": "Sports",
-    "order": 406,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568468-3",
-    "name": "AWSN TV",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/awsn/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/F9UM56ABalKyvLQIr9B1/posters/26081e64-671e-44a8-95ba-a692bfaae49c.jpeg",
-    "category": "Live Action",
-    "order": 407,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568468-4",
-    "name": "Channel S",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/WyPuDJsBEef-9-uVUA_z/posters/ea20055c-a824-443c-8083-ce8e2da8b922.png",
-    "category": "Live Action",
-    "order": 408,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568468-5",
-    "name": "Rajdhani TV",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png",
-    "category": "Live Action",
-    "order": 409,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568468-6",
-    "name": "Channel News Asia",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/channels_news_asia/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/rYOv_p8BJIOHmUelrnXh/posters/d537453f-7e5b-45f3-9b52-42f6f65950c8.png",
-    "category": "Documentary",
-    "order": 410,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-7",
-    "name": "DW",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/dw_tv/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/7oPt_p8BJIOHmUelhXWj/posters/d6328092-9437-4806-8dc7-d00732d56832.png",
-    "category": "Documentary",
-    "order": 411,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-8",
-    "name": "Russia Today",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/russia_today/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/CNT2_p8BalKyvLQIBSUG/posters/1e937055-a014-4274-bb69-b1b56d18c434.png",
-    "category": "Documentary",
-    "order": 412,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-9",
-    "name": "Saudi Sunnah",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/saudi_sunnah/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/JNQA_58BalKyvLQIhiVD/posters/11e764bf-7969-4dcb-a94c-937a3bde2a7f.png",
-    "category": "Documentary",
-    "order": 413,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-10",
-    "name": "Saudi Quran",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/saudi_quran/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/FdT9_p8BalKyvLQIpCUP/posters/6b39f2c6-6fe8-4720-a986-379e09968b5b.png",
-    "category": "Documentary",
-    "order": 414,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-11",
-    "name": "Sony Ten Sports 1 HD",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp",
-    "category": "Sports",
-    "order": 415,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-12",
-    "name": "Sony Ten Sports 2 HD",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png",
-    "category": "Sports",
-    "order": 416,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-13",
-    "name": "Sony Ten Sports 5 HD",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/vi5n-JQBv9knK3AHqzTC/posters/d171fd4d-0369-4213-b0c5-e241974f5459.png",
-    "category": "Sports",
-    "order": 417,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-14",
-    "name": "Sony Ten Cricket",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/ra2x_pQBrjBfS2_RWG9l/posters/795170c2-ec78-457e-9fa0-54a23d23361c.webp",
-    "category": "Sports",
-    "order": 418,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-15",
-    "name": "Cartoon Network HD +",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/1y6e-JQBv9knK3AHNDWb/posters/ee9ba01b-1bcf-436b-b273-7b857f0810fb.webp",
-    "category": "Teen",
-    "order": 419,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-16",
-    "name": "Discovery Kids",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/1i6e-JQBv9knK3AHHTXR/posters/325887a7-84ea-4cf9-a6fd-6111ddc25671.webp",
-    "category": "Teen",
-    "order": 420,
+    "order": 426,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4609,57 +4669,7 @@
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
     "logo": "https://assets-prod.services.toffeelive.com/IC5_-JQBv9knK3AHFDXh/posters/36df4012-80f2-4a98-9970-3b663f62093f.webp",
     "category": "Family",
-    "order": 421,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-18",
-    "name": "Zee Anmol",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/7x0Jd5YBEef-9-uVv_Gy/posters/f9c07bfc-9fde-40d0-91a1-e28c5840f400.png",
-    "category": "Drama",
-    "order": 422,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-19",
-    "name": "Zing",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zing_sd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/DK8dd5YBrjBfS2_Ru22e/posters/a4e57fd0-1853-4540-a9bc-0265ee43b5cb.png",
-    "category": "Comedy",
-    "order": 423,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-20",
-    "name": "HUM",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_tv/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/0C63X5UBv9knK3AHxaOs/posters/6dce1143-1045-4fec-ac4f-86d2bfb32447.png",
-    "category": "Drama",
-    "order": 424,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-21",
-    "name": "HUM Masala",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_masala/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/T9O9X5UBm1RY_In7UXFv/posters/30e0f372-eb3e-4cf9-be1e-b196a40c2fc7.png",
-    "category": "Drama",
-    "order": 425,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568469-22",
-    "name": "HUM Sitaray",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_sitaray/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/WtPBX5UBm1RY_In7mXEU/posters/188d51f6-aeef-41ed-835b-e25ff911e209.png",
-    "category": "Drama",
-    "order": 426,
+    "order": 427,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4669,7 +4679,7 @@
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonyentertainmnt_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
     "logo": "https://assets-prod.services.toffeelive.com/-y50-JQBv9knK3AHLzSn/posters/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp",
     "category": "Family",
-    "order": 427,
+    "order": 428,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4679,7 +4689,7 @@
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_entertainment/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
     "logo": "https://assets-prod.services.toffeelive.com/2S5t-JQBv9knK3AHJTTW/posters/ae74f943-77c9-4395-a16c-8ed84b439080.webp",
     "category": "Family",
-    "order": 428,
+    "order": 429,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4689,117 +4699,7 @@
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
     "logo": "https://assets-prod.services.toffeelive.com/ES55-JQBv9knK3AHNDWC/posters/13411be9-62b9-4a99-a062-b6e91dfb1099.webp",
     "category": "Family",
-    "order": 429,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568470-26",
-    "name": "Zee TV HD",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_tv_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/ltPQX5UBm1RY_In7b3F1/posters/d039d9df-9877-4969-a0b6-56888ebe2385.png",
-    "category": "Drama",
     "order": 430,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568470-27",
-    "name": "Sony MAX HD",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_max_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/Ai51-JQBv9knK3AH_jWs/posters/663e52a6-1a9f-4458-b4aa-7c03d84972f1.webp",
-    "category": "Movies",
-    "order": 431,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568470-28",
-    "name": "Zee Bangla Cinema",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla_cinema/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/-C7MX5UBv9knK3AHdKOi/posters/e37fef13-9bf3-4ecc-8b74-fca091874fa0.png",
-    "category": "Movies",
-    "order": 432,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568470-29",
-    "name": "Zee Bollywood",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bollywood/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/OnSlPJYBcqxnFHJB6lFX/posters/d9ccb2a6-227f-4a41-8714-efaddab5cf5e.png",
-    "category": "Movies",
-    "order": 433,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568470-30",
-    "name": "Zee Action",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_action/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/Pc3RD5YBtpl-Sbt7doxr/posters/33d667ae-bcc3-4f6b-b376-76c552136923.png",
-    "category": "Movies",
-    "order": 434,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568470-31",
-    "name": "Sony MAX",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_max/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp",
-    "category": "Movies",
-    "order": 435,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568470-32",
-    "name": "Sony PIX HD",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/Ly6C-JQBv9knK3AHOjXt/posters/252e64ca-8d99-46e7-a951-e10c1703c11d.webp",
-    "category": "Movies",
-    "order": 436,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568470-33",
-    "name": "Zee Cafe",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/U3QEd5YBcqxnFHJBpYzc/posters/8bc7ae1b-1a46-4b76-bdb1-13c7dbd3a95c.png",
-    "category": "Movies",
-    "order": 437,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568471-34",
-    "name": "B4U Movies APAC",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/PC6F-JQBv9knK3AHlTUO/posters/fb0243ba-39a0-4101-a78c-c197be550c6c.webp",
-    "category": "Movies",
-    "order": 438,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568472-35",
-    "name": "Sony MAX 2",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/Ii5_-JQBv9knK3AHLDV3/posters/d961cc87-81b6-4b30-8414-8c0af2774818.webp",
-    "category": "Movies",
-    "order": 439,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568472-36",
-    "name": "TLC",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/tlc_sd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/7C6j-JQBv9knK3AHVzUA/posters/e8f84105-5efe-4e91-a0d4-18a0849cf2f2.webp",
-    "category": "Fantasy",
-    "order": 440,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4809,27 +4709,107 @@
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonybbc_earth_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
     "logo": "https://assets-prod.services.toffeelive.com/MC6C-JQBv9knK3AHUzUT/posters/a8c32fd3-2ba7-437c-85ac-de2f1b2fa6ca.webp",
     "category": "Family",
+    "order": 431,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568468-3",
+    "name": "AWSN TV",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/awsn/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/F9UM56ABalKyvLQIr9B1/posters/26081e64-671e-44a8-95ba-a692bfaae49c.jpeg",
+    "category": "Live Action",
+    "order": 432,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568468-4",
+    "name": "Channel S",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/WyPuDJsBEef-9-uVUA_z/posters/ea20055c-a824-443c-8083-ce8e2da8b922.png",
+    "category": "Live Action",
+    "order": 433,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568468-5",
+    "name": "Rajdhani TV",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png",
+    "category": "Live Action",
+    "order": 434,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-15",
+    "name": "Cartoon Network HD +",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/1y6e-JQBv9knK3AHNDWb/posters/ee9ba01b-1bcf-436b-b273-7b857f0810fb.webp",
+    "category": "Teen",
+    "order": 435,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-16",
+    "name": "Discovery Kids",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/1i6e-JQBv9knK3AHHTXR/posters/325887a7-84ea-4cf9-a6fd-6111ddc25671.webp",
+    "category": "Teen",
+    "order": 436,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-18",
+    "name": "Zee Anmol",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/7x0Jd5YBEef-9-uVv_Gy/posters/f9c07bfc-9fde-40d0-91a1-e28c5840f400.png",
+    "category": "Drama",
+    "order": 437,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-20",
+    "name": "HUM",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_tv/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/0C63X5UBv9knK3AHxaOs/posters/6dce1143-1045-4fec-ac4f-86d2bfb32447.png",
+    "category": "Drama",
+    "order": 438,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-21",
+    "name": "HUM Masala",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_masala/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/T9O9X5UBm1RY_In7UXFv/posters/30e0f372-eb3e-4cf9-be1e-b196a40c2fc7.png",
+    "category": "Drama",
+    "order": 439,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-22",
+    "name": "HUM Sitaray",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_sitaray/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/WtPBX5UBm1RY_In7mXEU/posters/188d51f6-aeef-41ed-835b-e25ff911e209.png",
+    "category": "Drama",
+    "order": 440,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568470-26",
+    "name": "Zee TV HD",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_tv_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/ltPQX5UBm1RY_In7b3F1/posters/d039d9df-9877-4969-a0b6-56888ebe2385.png",
+    "category": "Drama",
     "order": 441,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568472-38",
-    "name": "Discovery",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_sd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp",
-    "category": "Adventure",
-    "order": 442,
-    "status": "ONLINE",
-    "is_pinned": false
-  },
-  {
-    "id": "ch-1797588568472-39",
-    "name": "Investigation Discovery HD",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovary_investigation_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/ay7uX5UBv9knK3AHs6TI/posters/deb3c186-b2e1-4a91-aafb-d86f9128b851.png",
-    "category": "Documentary",
-    "order": 443,
     "status": "ONLINE",
     "is_pinned": false
   },
@@ -4839,16 +4819,36 @@
     "url": "https://prod-linear-media.toffeelive.com/cdn/live/and_tv_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
     "logo": "https://assets-prod.services.toffeelive.com/5cwRnZUBtpl-Sbt7wWrN/posters/5779ade3-e9ba-4107-b3da-bae6f891500a.png",
     "category": "Drama",
+    "order": 442,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568469-19",
+    "name": "Zing",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/zing_sd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/DK8dd5YBrjBfS2_Ru22e/posters/a4e57fd0-1853-4540-a9bc-0265ee43b5cb.png",
+    "category": "Comedy",
+    "order": 443,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797588568472-36",
+    "name": "TLC",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/tlc_sd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/7C6j-JQBv9knK3AHVzUA/posters/e8f84105-5efe-4e91-a0d4-18a0849cf2f2.webp",
+    "category": "Fantasy",
     "order": 444,
     "status": "ONLINE",
     "is_pinned": false
   },
   {
-    "id": "ch-1797588568472-41",
-    "name": "& Pictures HD",
-    "url": "https://prod-linear-media.toffeelive.com/cdn/live/andpicture_hd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
-    "logo": "https://assets-prod.services.toffeelive.com/QMwWnZUBtpl-Sbt7S2sx/posters/8cad9a82-842a-47bf-a060-f17011f11c07.png",
-    "category": "Movies",
+    "id": "ch-1797588568472-38",
+    "name": "Discovery",
+    "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_sd/playlist.m3u8?edge-cache-token=Expires=1797591637~Starts=1797588037~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=kXRvYs6vy36KkXJUA-fBqgBA-El2iCh0IykOTUTEaIrEMmAudzR5eUXyyuVAElGJs_e8kOoDwbCdyhXCsBObBA",
+    "logo": "https://assets-prod.services.toffeelive.com/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp",
+    "category": "Adventure",
     "order": 445,
     "status": "ONLINE",
     "is_pinned": false
