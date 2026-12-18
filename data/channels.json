@@ -4402,5 +4402,35 @@
     "id": "ch-1797575385766-219",
     "order": 400,
     "use_proxy": false
+  },
+  {
+    "id": "ch-1797587404464-1",
+    "name": "24/7 Anime",
+    "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
+    "logo": "https://d2y2efdi5wgkcl.cloudfront.net/fit-in/1600x900/media-io/2025/5/8/anime_24_7_thumbnail.db105fd9.png",
+    "category": "Anime",
+    "order": 401,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797587404464-2",
+    "name": "Anime x HIDIVE",
+    "url": "https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
+    "logo": "https://i.imgur.com/v0BlxCa.png",
+    "category": "Anime",
+    "order": 402,
+    "status": "ONLINE",
+    "is_pinned": false
+  },
+  {
+    "id": "ch-1797587404464-3",
+    "name": "FilmRise Anime",
+    "url": "https://dvu7aia8rjlfm.cloudfront.net/master.m3u8",
+    "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fcff7361f-e0ba-4aeb-9251-9530f4eb1d80%2FFilmRise_Anime_1500x1000_Light_Logo.png",
+    "category": "Anime",
+    "order": 403,
+    "status": "ONLINE",
+    "is_pinned": false
   }
 ]
