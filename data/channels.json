@@ -3837,9 +3837,9 @@
     "use_proxy": "True"
   },
   {
-    "name": "UDP 228.2.2.2:1094 #2817",
-    "logo": "",
-    "category": "Others",
+    "name": "Zee Bangla",
+    "logo": "http://103.151.60.162:2122/logos/Zee%20Bangla%20HD.png",
+    "category": "Bangla",
     "url": "http://103.151.60.162:2122/play/buss/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
     "status": "ONLINE",
     "is_pinned": false,
