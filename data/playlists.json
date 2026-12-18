@@ -1,14 +1,5 @@
 [
   {
-    "name": "Easy ips",
-    "url": "https://raw.githubusercontent.com/kauserahamed424-debug/HDTV/main/playlists/live.m3u",
-    "format": "M3U Playlist",
-    "channelCount": 37,
-    "active": true,
-    "id": "pl-1796131867702",
-    "savedAt": "2026-12-16T09:56:46.286Z"
-  },
-  {
     "name": "Jago BD",
     "url": "https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd_main.m3u",
     "format": "M3U Playlist",
