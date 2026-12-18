@@ -156,6 +156,9 @@ module.exports = async (req, res) => {
           play_url: c.use_proxy
             ? `https://bdtvfree.vercel.app/api/proxy?ch=${encodeURIComponent(c.id)}`
             : c.url,
+          // App direct play: raw stream URL for every channel, including
+          // panel channels, so the app can play directly without proxy.
+          direct_url: c.url,
           headers: headers
         };
 
