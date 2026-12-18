@@ -18,22 +18,11 @@
     "name": "T Sports HD",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
     "category": "Sports",
-    "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+    "url": "http://103.151.60.162:2122/play/b0i7/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
     "status": "ONLINE",
     "is_pinned": true,
     "id": "ch-1797575385765-45",
     "order": 2,
-    "use_proxy": false
-  },
-  {
-    "name": "T Sports FHD",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
-    "category": "Sports",
-    "url": "http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox",
-    "status": "ONLINE",
-    "is_pinned": true,
-    "id": "ch-1797575768522-78",
-    "order": 3,
     "use_proxy": false
   },
   {
@@ -44,7 +33,7 @@
     "url": "http://103.151.60.162:2122/play/b0i7/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": true,
-    "order": 4,
+    "order": 3,
     "use_proxy": true
   },
   {
@@ -55,7 +44,7 @@
     "status": "ONLINE",
     "is_pinned": true,
     "id": "ch-1797575768522-17",
-    "order": 5,
+    "order": 4,
     "use_proxy": true
   },
   {
@@ -66,7 +55,7 @@
     "status": "ONLINE",
     "is_pinned": true,
     "id": "ch-1797575385765-100",
-    "order": 6,
+    "order": 5,
     "use_proxy": false
   },
   {
@@ -77,7 +66,7 @@
     "status": "ONLINE",
     "is_pinned": true,
     "id": "ch-1797575385765-117",
-    "order": 7,
+    "order": 6,
     "use_proxy": false
   },
   {
@@ -88,7 +77,7 @@
     "status": "ONLINE",
     "is_pinned": true,
     "id": "ch-1797575768522-19",
-    "order": 8,
+    "order": 7,
     "use_proxy": true
   },
   {
@@ -99,7 +88,7 @@
     "status": "ONLINE",
     "is_pinned": true,
     "id": "ch-1797575364484-17",
-    "order": 9,
+    "order": 8,
     "use_proxy": false
   },
   {
@@ -110,7 +99,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-88",
-    "order": 10,
+    "order": 9,
     "use_proxy": false
   },
   {
@@ -121,7 +110,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-89",
-    "order": 11,
+    "order": 10,
     "use_proxy": false
   },
   {
@@ -132,7 +121,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-3",
-    "order": 12,
+    "order": 11,
     "use_proxy": true
   },
   {
@@ -143,7 +132,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-4",
-    "order": 13,
+    "order": 12,
     "use_proxy": true
   },
   {
@@ -154,7 +143,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-90",
-    "order": 14,
+    "order": 13,
     "use_proxy": false
   },
   {
@@ -165,7 +154,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-91",
-    "order": 15,
+    "order": 14,
     "use_proxy": false
   },
   {
@@ -176,7 +165,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-92",
-    "order": 16,
+    "order": 15,
     "use_proxy": false
   },
   {
@@ -187,7 +176,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-93",
-    "order": 17,
+    "order": 16,
     "use_proxy": false
   },
   {
@@ -198,7 +187,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-94",
-    "order": 18,
+    "order": 17,
     "use_proxy": false
   },
   {
@@ -209,7 +198,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-95",
-    "order": 19,
+    "order": 18,
     "use_proxy": false
   },
   {
@@ -220,7 +209,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-96",
-    "order": 20,
+    "order": 19,
     "use_proxy": false
   },
   {
@@ -231,7 +220,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-97",
-    "order": 21,
+    "order": 20,
     "use_proxy": false
   },
   {
@@ -242,7 +231,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-98",
-    "order": 22,
+    "order": 21,
     "use_proxy": false
   },
   {
@@ -253,7 +242,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-29",
-    "order": 23,
+    "order": 22,
     "use_proxy": true
   },
   {
@@ -264,7 +253,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-36",
-    "order": 24,
+    "order": 23,
     "use_proxy": true
   },
   {
@@ -275,7 +264,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-99",
-    "order": 25,
+    "order": 24,
     "use_proxy": false
   },
   {
@@ -286,7 +275,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-101",
-    "order": 26,
+    "order": 25,
     "use_proxy": false
   },
   {
@@ -297,7 +286,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-74",
-    "order": 27,
+    "order": 26,
     "use_proxy": true
   },
   {
@@ -308,7 +297,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-102",
-    "order": 28,
+    "order": 27,
     "use_proxy": false
   },
   {
@@ -319,7 +308,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-103",
-    "order": 29,
+    "order": 28,
     "use_proxy": false
   },
   {
@@ -330,7 +319,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-47",
-    "order": 30,
+    "order": 29,
     "use_proxy": true
   },
   {
@@ -341,7 +330,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-104",
-    "order": 31,
+    "order": 30,
     "use_proxy": false
   },
   {
@@ -352,7 +341,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-105",
-    "order": 32,
+    "order": 31,
     "use_proxy": false
   },
   {
@@ -363,7 +352,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-106",
-    "order": 33,
+    "order": 32,
     "use_proxy": false
   },
   {
@@ -374,7 +363,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-228",
-    "order": 34,
+    "order": 33,
     "use_proxy": false
   },
   {
@@ -385,7 +374,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-107",
-    "order": 35,
+    "order": 34,
     "use_proxy": false
   },
   {
@@ -396,7 +385,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-1",
-    "order": 36,
+    "order": 35,
     "use_proxy": true
   },
   {
@@ -407,7 +396,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-108",
-    "order": 37,
+    "order": 36,
     "use_proxy": false
   },
   {
@@ -418,7 +407,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-39",
-    "order": 38,
+    "order": 37,
     "use_proxy": true
   },
   {
@@ -429,7 +418,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-5",
-    "order": 39,
+    "order": 38,
     "use_proxy": true
   },
   {
@@ -440,7 +429,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-6",
-    "order": 40,
+    "order": 39,
     "use_proxy": true
   },
   {
@@ -451,7 +440,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-109",
-    "order": 41,
+    "order": 40,
     "use_proxy": false
   },
   {
@@ -462,7 +451,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-110",
-    "order": 42,
+    "order": 41,
     "use_proxy": false
   },
   {
@@ -473,7 +462,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-111",
-    "order": 43,
+    "order": 42,
     "use_proxy": false
   },
   {
@@ -484,7 +473,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-46",
-    "order": 44,
+    "order": 43,
     "use_proxy": true
   },
   {
@@ -495,7 +484,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-40",
-    "order": 45,
+    "order": 44,
     "use_proxy": true
   },
   {
@@ -506,7 +495,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-41",
-    "order": 46,
+    "order": 45,
     "use_proxy": true
   },
   {
@@ -517,7 +506,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-112",
-    "order": 47,
+    "order": 46,
     "use_proxy": false
   },
   {
@@ -528,7 +517,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-33",
-    "order": 48,
+    "order": 47,
     "use_proxy": true
   },
   {
@@ -539,7 +528,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-11",
-    "order": 49,
+    "order": 48,
     "use_proxy": true
   },
   {
@@ -550,7 +539,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-14",
-    "order": 50,
+    "order": 49,
     "use_proxy": true
   },
   {
@@ -561,7 +550,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-15",
-    "order": 51,
+    "order": 50,
     "use_proxy": true
   },
   {
@@ -572,7 +561,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-113",
-    "order": 52,
+    "order": 51,
     "use_proxy": false
   },
   {
@@ -583,7 +572,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-114",
-    "order": 53,
+    "order": 52,
     "use_proxy": false
   },
   {
@@ -594,7 +583,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-115",
-    "order": 54,
+    "order": 53,
     "use_proxy": false
   },
   {
@@ -605,7 +594,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-116",
-    "order": 55,
+    "order": 54,
     "use_proxy": false
   },
   {
@@ -616,7 +605,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-0",
-    "order": 56,
+    "order": 55,
     "use_proxy": true
   },
   {
@@ -627,7 +616,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-118",
-    "order": 57,
+    "order": 56,
     "use_proxy": false
   },
   {
@@ -638,7 +627,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-12",
-    "order": 58,
+    "order": 57,
     "use_proxy": true
   },
   {
@@ -649,18 +638,18 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-119",
-    "order": 59,
+    "order": 58,
     "use_proxy": false
   },
   {
     "name": "Al Jazeera",
     "logo": "https://www.jagobd.com/wp-content/uploads/2019/09/AljazeeraTV-150x150.jpg?x89217",
     "category": "Bangla",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/playlist.m3u8",
+    "url": "http://103.151.60.162:2122/play/b9yb/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-0",
-    "order": 60,
+    "order": 59,
     "use_proxy": false
   },
   {
@@ -671,7 +660,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-1",
-    "order": 61,
+    "order": 60,
     "use_proxy": false
   },
   {
@@ -682,7 +671,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-2",
-    "order": 62,
+    "order": 61,
     "use_proxy": false
   },
   {
@@ -693,7 +682,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-120",
-    "order": 63,
+    "order": 62,
     "use_proxy": false
   },
   {
@@ -704,7 +693,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-3",
-    "order": 64,
+    "order": 63,
     "use_proxy": false
   },
   {
@@ -715,7 +704,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-4",
-    "order": 65,
+    "order": 64,
     "use_proxy": false
   },
   {
@@ -726,7 +715,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-5",
-    "order": 66,
+    "order": 65,
     "use_proxy": false
   },
   {
@@ -737,7 +726,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-6",
-    "order": 67,
+    "order": 66,
     "use_proxy": false
   },
   {
@@ -748,7 +737,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-7",
-    "order": 68,
+    "order": 67,
     "use_proxy": false
   },
   {
@@ -759,7 +748,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-8",
-    "order": 69,
+    "order": 68,
     "use_proxy": false
   },
   {
@@ -770,7 +759,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-9",
-    "order": 70,
+    "order": 69,
     "use_proxy": false
   },
   {
@@ -781,7 +770,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-4",
-    "order": 71,
+    "order": 70,
     "use_proxy": false
   },
   {
@@ -792,7 +781,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-5",
-    "order": 72,
+    "order": 71,
     "use_proxy": false
   },
   {
@@ -803,7 +792,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-10",
-    "order": 73,
+    "order": 72,
     "use_proxy": false
   },
   {
@@ -814,7 +803,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-11",
-    "order": 74,
+    "order": 73,
     "use_proxy": false
   },
   {
@@ -825,7 +814,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-12",
-    "order": 75,
+    "order": 74,
     "use_proxy": false
   },
   {
@@ -836,7 +825,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-13",
-    "order": 76,
+    "order": 75,
     "use_proxy": false
   },
   {
@@ -847,7 +836,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-6",
-    "order": 77,
+    "order": 76,
     "use_proxy": false
   },
   {
@@ -858,7 +847,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-14",
-    "order": 78,
+    "order": 77,
     "use_proxy": false
   },
   {
@@ -869,7 +858,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-15",
-    "order": 79,
+    "order": 78,
     "use_proxy": false
   },
   {
@@ -880,7 +869,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-16",
-    "order": 80,
+    "order": 79,
     "use_proxy": false
   },
   {
@@ -891,7 +880,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-8",
-    "order": 81,
+    "order": 80,
     "use_proxy": false
   },
   {
@@ -902,7 +891,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-10",
-    "order": 82,
+    "order": 81,
     "use_proxy": false
   },
   {
@@ -913,7 +902,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-18",
-    "order": 83,
+    "order": 82,
     "use_proxy": false
   },
   {
@@ -924,7 +913,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-12",
-    "order": 84,
+    "order": 83,
     "use_proxy": false
   },
   {
@@ -935,7 +924,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-19",
-    "order": 85,
+    "order": 84,
     "use_proxy": false
   },
   {
@@ -946,7 +935,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-20",
-    "order": 86,
+    "order": 85,
     "use_proxy": false
   },
   {
@@ -957,18 +946,18 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-21",
-    "order": 87,
+    "order": 86,
     "use_proxy": false
   },
   {
     "name": "Channel 1",
     "logo": "https://www.jagobd.com/wp-content/uploads/2026/04/Channel1Bangladesh-1-150x150.png?x89217",
     "category": "Bangla",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8",
+    "url": "http://103.151.60.162:2122/play/b56t/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-22",
-    "order": 88,
+    "order": 87,
     "use_proxy": false
   },
   {
@@ -979,7 +968,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-23",
-    "order": 89,
+    "order": 88,
     "use_proxy": false
   },
   {
@@ -990,7 +979,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-24",
-    "order": 90,
+    "order": 89,
     "use_proxy": false
   },
   {
@@ -1001,7 +990,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-14",
-    "order": 91,
+    "order": 90,
     "use_proxy": false
   },
   {
@@ -1012,7 +1001,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-25",
-    "order": 92,
+    "order": 91,
     "use_proxy": false
   },
   {
@@ -1023,7 +1012,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-26",
-    "order": 93,
+    "order": 92,
     "use_proxy": false
   },
   {
@@ -1034,7 +1023,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-16",
-    "order": 94,
+    "order": 93,
     "use_proxy": false
   },
   {
@@ -1045,7 +1034,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-27",
-    "order": 95,
+    "order": 94,
     "use_proxy": false
   },
   {
@@ -1056,7 +1045,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-28",
-    "order": 96,
+    "order": 95,
     "use_proxy": false
   },
   {
@@ -1067,7 +1056,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-29",
-    "order": 97,
+    "order": 96,
     "use_proxy": false
   },
   {
@@ -1078,7 +1067,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-121",
-    "order": 98,
+    "order": 97,
     "use_proxy": false
   },
   {
@@ -1089,7 +1078,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-64",
-    "order": 99,
+    "order": 98,
     "use_proxy": true
   },
   {
@@ -1100,7 +1089,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-30",
-    "order": 100,
+    "order": 99,
     "use_proxy": false
   },
   {
@@ -1111,7 +1100,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-122",
-    "order": 101,
+    "order": 100,
     "use_proxy": false
   },
   {
@@ -1122,7 +1111,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-31",
-    "order": 102,
+    "order": 101,
     "use_proxy": false
   },
   {
@@ -1133,7 +1122,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-18",
-    "order": 103,
+    "order": 102,
     "use_proxy": false
   },
   {
@@ -1144,7 +1133,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-32",
-    "order": 104,
+    "order": 103,
     "use_proxy": false
   },
   {
@@ -1155,7 +1144,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-33",
-    "order": 105,
+    "order": 104,
     "use_proxy": false
   },
   {
@@ -1166,7 +1155,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-34",
-    "order": 106,
+    "order": 105,
     "use_proxy": false
   },
   {
@@ -1177,7 +1166,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-123",
-    "order": 107,
+    "order": 106,
     "use_proxy": false
   },
   {
@@ -1188,7 +1177,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-35",
-    "order": 108,
+    "order": 107,
     "use_proxy": false
   },
   {
@@ -1199,7 +1188,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-36",
-    "order": 109,
+    "order": 108,
     "use_proxy": false
   },
   {
@@ -1210,7 +1199,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-20",
-    "order": 110,
+    "order": 109,
     "use_proxy": false
   },
   {
@@ -1221,7 +1210,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-37",
-    "order": 111,
+    "order": 110,
     "use_proxy": false
   },
   {
@@ -1232,7 +1221,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-38",
-    "order": 112,
+    "order": 111,
     "use_proxy": false
   },
   {
@@ -1243,7 +1232,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-39",
-    "order": 113,
+    "order": 112,
     "use_proxy": false
   },
   {
@@ -1254,7 +1243,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-40",
-    "order": 114,
+    "order": 113,
     "use_proxy": false
   },
   {
@@ -1265,7 +1254,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-124",
-    "order": 115,
+    "order": 114,
     "use_proxy": false
   },
   {
@@ -1276,7 +1265,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-2",
-    "order": 116,
+    "order": 115,
     "use_proxy": true
   },
   {
@@ -1287,7 +1276,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-41",
-    "order": 117,
+    "order": 116,
     "use_proxy": false
   },
   {
@@ -1298,7 +1287,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-42",
-    "order": 118,
+    "order": 117,
     "use_proxy": false
   },
   {
@@ -1309,7 +1298,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-23",
-    "order": 119,
+    "order": 118,
     "use_proxy": false
   },
   {
@@ -1320,7 +1309,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-43",
-    "order": 120,
+    "order": 119,
     "use_proxy": false
   },
   {
@@ -1331,7 +1320,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-44",
-    "order": 121,
+    "order": 120,
     "use_proxy": false
   },
   {
@@ -1342,7 +1331,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-24",
-    "order": 122,
+    "order": 121,
     "use_proxy": false
   },
   {
@@ -1353,7 +1342,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-45",
-    "order": 123,
+    "order": 122,
     "use_proxy": false
   },
   {
@@ -1364,7 +1353,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-25",
-    "order": 124,
+    "order": 123,
     "use_proxy": false
   },
   {
@@ -1375,7 +1364,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-46",
-    "order": 125,
+    "order": 124,
     "use_proxy": false
   },
   {
@@ -1386,7 +1375,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-47",
-    "order": 126,
+    "order": 125,
     "use_proxy": false
   },
   {
@@ -1397,7 +1386,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-26",
-    "order": 127,
+    "order": 126,
     "use_proxy": false
   },
   {
@@ -1408,7 +1397,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-48",
-    "order": 128,
+    "order": 127,
     "use_proxy": false
   },
   {
@@ -1419,7 +1408,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-49",
-    "order": 129,
+    "order": 128,
     "use_proxy": false
   },
   {
@@ -1430,7 +1419,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-50",
-    "order": 130,
+    "order": 129,
     "use_proxy": false
   },
   {
@@ -1441,7 +1430,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-51",
-    "order": 131,
+    "order": 130,
     "use_proxy": false
   },
   {
@@ -1452,7 +1441,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-52",
-    "order": 132,
+    "order": 131,
     "use_proxy": false
   },
   {
@@ -1463,7 +1452,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-53",
-    "order": 133,
+    "order": 132,
     "use_proxy": false
   },
   {
@@ -1474,7 +1463,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-54",
-    "order": 134,
+    "order": 133,
     "use_proxy": false
   },
   {
@@ -1485,7 +1474,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-55",
-    "order": 135,
+    "order": 134,
     "use_proxy": false
   },
   {
@@ -1496,7 +1485,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-56",
-    "order": 136,
+    "order": 135,
     "use_proxy": false
   },
   {
@@ -1507,7 +1496,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-57",
-    "order": 137,
+    "order": 136,
     "use_proxy": false
   },
   {
@@ -1518,7 +1507,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-58",
-    "order": 138,
+    "order": 137,
     "use_proxy": false
   },
   {
@@ -1529,7 +1518,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-59",
-    "order": 139,
+    "order": 138,
     "use_proxy": false
   },
   {
@@ -1540,7 +1529,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-60",
-    "order": 140,
+    "order": 139,
     "use_proxy": false
   },
   {
@@ -1551,7 +1540,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-28",
-    "order": 141,
+    "order": 140,
     "use_proxy": false
   },
   {
@@ -1562,7 +1551,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-61",
-    "order": 142,
+    "order": 141,
     "use_proxy": false
   },
   {
@@ -1573,7 +1562,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-62",
-    "order": 143,
+    "order": 142,
     "use_proxy": false
   },
   {
@@ -1584,7 +1573,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-63",
-    "order": 144,
+    "order": 143,
     "use_proxy": false
   },
   {
@@ -1595,7 +1584,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-64",
-    "order": 145,
+    "order": 144,
     "use_proxy": false
   },
   {
@@ -1606,7 +1595,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-65",
-    "order": 146,
+    "order": 145,
     "use_proxy": false
   },
   {
@@ -1617,7 +1606,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-66",
-    "order": 147,
+    "order": 146,
     "use_proxy": false
   },
   {
@@ -1628,7 +1617,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-67",
-    "order": 148,
+    "order": 147,
     "use_proxy": false
   },
   {
@@ -1639,7 +1628,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-125",
-    "order": 149,
+    "order": 148,
     "use_proxy": false
   },
   {
@@ -1650,7 +1639,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-126",
-    "order": 150,
+    "order": 149,
     "use_proxy": false
   },
   {
@@ -1661,7 +1650,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-30",
-    "order": 151,
+    "order": 150,
     "use_proxy": false
   },
   {
@@ -1672,7 +1661,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-68",
-    "order": 152,
+    "order": 151,
     "use_proxy": false
   },
   {
@@ -1683,7 +1672,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-31",
-    "order": 153,
+    "order": 152,
     "use_proxy": false
   },
   {
@@ -1694,7 +1683,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-69",
-    "order": 154,
+    "order": 153,
     "use_proxy": false
   },
   {
@@ -1705,7 +1694,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-70",
-    "order": 155,
+    "order": 154,
     "use_proxy": false
   },
   {
@@ -1716,7 +1705,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-71",
-    "order": 156,
+    "order": 155,
     "use_proxy": false
   },
   {
@@ -1727,7 +1716,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-72",
-    "order": 157,
+    "order": 156,
     "use_proxy": false
   },
   {
@@ -1738,7 +1727,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-32",
-    "order": 158,
+    "order": 157,
     "use_proxy": false
   },
   {
@@ -1749,7 +1738,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-73",
-    "order": 159,
+    "order": 158,
     "use_proxy": false
   },
   {
@@ -1760,7 +1749,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-74",
-    "order": 160,
+    "order": 159,
     "use_proxy": false
   },
   {
@@ -1771,7 +1760,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-75",
-    "order": 161,
+    "order": 160,
     "use_proxy": false
   },
   {
@@ -1782,7 +1771,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-76",
-    "order": 162,
+    "order": 161,
     "use_proxy": false
   },
   {
@@ -1793,7 +1782,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-77",
-    "order": 163,
+    "order": 162,
     "use_proxy": false
   },
   {
@@ -1804,7 +1793,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-79",
-    "order": 164,
+    "order": 163,
     "use_proxy": false
   },
   {
@@ -1815,7 +1804,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-80",
-    "order": 165,
+    "order": 164,
     "use_proxy": false
   },
   {
@@ -1826,7 +1815,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-127",
-    "order": 166,
+    "order": 165,
     "use_proxy": false
   },
   {
@@ -1837,7 +1826,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-35",
-    "order": 167,
+    "order": 166,
     "use_proxy": false
   },
   {
@@ -1848,7 +1837,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-128",
-    "order": 168,
+    "order": 167,
     "use_proxy": false
   },
   {
@@ -1859,7 +1848,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-81",
-    "order": 169,
+    "order": 168,
     "use_proxy": false
   },
   {
@@ -1870,7 +1859,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-82",
-    "order": 170,
+    "order": 169,
     "use_proxy": false
   },
   {
@@ -1881,7 +1870,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-83",
-    "order": 171,
+    "order": 170,
     "use_proxy": false
   },
   {
@@ -1892,7 +1881,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-84",
-    "order": 172,
+    "order": 171,
     "use_proxy": false
   },
   {
@@ -1903,7 +1892,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-37",
-    "order": 173,
+    "order": 172,
     "use_proxy": false
   },
   {
@@ -1914,7 +1903,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-85",
-    "order": 174,
+    "order": 173,
     "use_proxy": false
   },
   {
@@ -1925,7 +1914,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-86",
-    "order": 175,
+    "order": 174,
     "use_proxy": false
   },
   {
@@ -1936,7 +1925,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-87",
-    "order": 176,
+    "order": 175,
     "use_proxy": false
   },
   {
@@ -1947,7 +1936,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-39",
-    "order": 177,
+    "order": 176,
     "use_proxy": false
   },
   {
@@ -1958,7 +1947,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-88",
-    "order": 178,
+    "order": 177,
     "use_proxy": false
   },
   {
@@ -1969,7 +1958,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-89",
-    "order": 179,
+    "order": 178,
     "use_proxy": false
   },
   {
@@ -1980,7 +1969,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-129",
-    "order": 180,
+    "order": 179,
     "use_proxy": false
   },
   {
@@ -1991,7 +1980,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-130",
-    "order": 181,
+    "order": 180,
     "use_proxy": false
   },
   {
@@ -2002,7 +1991,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-131",
-    "order": 182,
+    "order": 181,
     "use_proxy": false
   },
   {
@@ -2013,7 +2002,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-90",
-    "order": 183,
+    "order": 182,
     "use_proxy": false
   },
   {
@@ -2024,7 +2013,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-91",
-    "order": 184,
+    "order": 183,
     "use_proxy": false
   },
   {
@@ -2035,7 +2024,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-63",
-    "order": 185,
+    "order": 184,
     "use_proxy": true
   },
   {
@@ -2046,7 +2035,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-92",
-    "order": 186,
+    "order": 185,
     "use_proxy": false
   },
   {
@@ -2057,7 +2046,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-41",
-    "order": 187,
+    "order": 186,
     "use_proxy": false
   },
   {
@@ -2068,7 +2057,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-93",
-    "order": 188,
+    "order": 187,
     "use_proxy": false
   },
   {
@@ -2079,7 +2068,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-94",
-    "order": 189,
+    "order": 188,
     "use_proxy": false
   },
   {
@@ -2090,7 +2079,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-95",
-    "order": 190,
+    "order": 189,
     "use_proxy": false
   },
   {
@@ -2101,7 +2090,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-96",
-    "order": 191,
+    "order": 190,
     "use_proxy": false
   },
   {
@@ -2112,7 +2101,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-132",
-    "order": 192,
+    "order": 191,
     "use_proxy": false
   },
   {
@@ -2123,7 +2112,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-97",
-    "order": 193,
+    "order": 192,
     "use_proxy": false
   },
   {
@@ -2134,7 +2123,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-98",
-    "order": 194,
+    "order": 193,
     "use_proxy": false
   },
   {
@@ -2145,7 +2134,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-43",
-    "order": 195,
+    "order": 194,
     "use_proxy": false
   },
   {
@@ -2156,18 +2145,18 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-99",
-    "order": 196,
+    "order": 195,
     "use_proxy": false
   },
   {
     "name": "Sony AATH",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_6b500d2d4c6979f37f2854565a68bcf0_playmist_sony_aath_logowine.jpg",
     "category": "Bangla",
-    "url": "https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8",
+    "url": "http://103.151.60.162:2122/play/b6um/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-133",
-    "order": 197,
+    "order": 196,
     "use_proxy": false
   },
   {
@@ -2178,7 +2167,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-76",
-    "order": 198,
+    "order": 197,
     "use_proxy": true
   },
   {
@@ -2189,7 +2178,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-20",
-    "order": 199,
+    "order": 198,
     "use_proxy": true
   },
   {
@@ -2200,7 +2189,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-73",
-    "order": 200,
+    "order": 199,
     "use_proxy": true
   },
   {
@@ -2211,7 +2200,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-100",
-    "order": 201,
+    "order": 200,
     "use_proxy": false
   },
   {
@@ -2222,7 +2211,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-30",
-    "order": 202,
+    "order": 201,
     "use_proxy": true
   },
   {
@@ -2233,7 +2222,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-101",
-    "order": 203,
+    "order": 202,
     "use_proxy": false
   },
   {
@@ -2244,7 +2233,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-46",
-    "order": 204,
+    "order": 203,
     "use_proxy": false
   },
   {
@@ -2255,7 +2244,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-102",
-    "order": 205,
+    "order": 204,
     "use_proxy": false
   },
   {
@@ -2266,7 +2255,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-47",
-    "order": 206,
+    "order": 205,
     "use_proxy": false
   },
   {
@@ -2277,7 +2266,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-103",
-    "order": 207,
+    "order": 206,
     "use_proxy": false
   },
   {
@@ -2288,7 +2277,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-104",
-    "order": 208,
+    "order": 207,
     "use_proxy": false
   },
   {
@@ -2299,7 +2288,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-134",
-    "order": 209,
+    "order": 208,
     "use_proxy": false
   },
   {
@@ -2310,7 +2299,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-105",
-    "order": 210,
+    "order": 209,
     "use_proxy": false
   },
   {
@@ -2321,7 +2310,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-106",
-    "order": 211,
+    "order": 210,
     "use_proxy": false
   },
   {
@@ -2332,7 +2321,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-107",
-    "order": 212,
+    "order": 211,
     "use_proxy": false
   },
   {
@@ -2343,7 +2332,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-108",
-    "order": 213,
+    "order": 212,
     "use_proxy": false
   },
   {
@@ -2354,7 +2343,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-109",
-    "order": 214,
+    "order": 213,
     "use_proxy": false
   },
   {
@@ -2365,7 +2354,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-110",
-    "order": 215,
+    "order": 214,
     "use_proxy": false
   },
   {
@@ -2376,7 +2365,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575364484-111",
-    "order": 216,
+    "order": 215,
     "use_proxy": false
   },
   {
@@ -2387,7 +2376,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-135",
-    "order": 217,
+    "order": 216,
     "use_proxy": false
   },
   {
@@ -2398,7 +2387,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-66",
-    "order": 218,
+    "order": 217,
     "use_proxy": true
   },
   {
@@ -2409,7 +2398,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-23",
-    "order": 219,
+    "order": 218,
     "use_proxy": true
   },
   {
@@ -2420,7 +2409,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-65",
-    "order": 220,
+    "order": 219,
     "use_proxy": true
   },
   {
@@ -2431,7 +2420,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-136",
-    "order": 221,
+    "order": 220,
     "use_proxy": false
   },
   {
@@ -2442,7 +2431,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-49",
-    "order": 222,
+    "order": 221,
     "use_proxy": false
   },
   {
@@ -2453,7 +2442,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-50",
-    "order": 223,
+    "order": 222,
     "use_proxy": false
   },
   {
@@ -2464,7 +2453,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-51",
-    "order": 224,
+    "order": 223,
     "use_proxy": false
   },
   {
@@ -2475,7 +2464,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-52",
-    "order": 225,
+    "order": 224,
     "use_proxy": false
   },
   {
@@ -2486,7 +2475,7 @@
     "url": "http://103.151.60.162:2122/play/b9yb/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 226,
+    "order": 225,
     "use_proxy": true
   },
   {
@@ -2497,7 +2486,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-53",
-    "order": 227,
+    "order": 226,
     "use_proxy": false
   },
   {
@@ -2508,7 +2497,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-54",
-    "order": 228,
+    "order": 227,
     "use_proxy": false
   },
   {
@@ -2519,7 +2508,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-55",
-    "order": 229,
+    "order": 228,
     "use_proxy": false
   },
   {
@@ -2530,7 +2519,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-56",
-    "order": 230,
+    "order": 229,
     "use_proxy": false
   },
   {
@@ -2541,7 +2530,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-13",
-    "order": 231,
+    "order": 230,
     "use_proxy": true
   },
   {
@@ -2552,7 +2541,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-57",
-    "order": 232,
+    "order": 231,
     "use_proxy": false
   },
   {
@@ -2563,7 +2552,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-58",
-    "order": 233,
+    "order": 232,
     "use_proxy": false
   },
   {
@@ -2574,7 +2563,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-59",
-    "order": 234,
+    "order": 233,
     "use_proxy": false
   },
   {
@@ -2585,18 +2574,18 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-60",
-    "order": 235,
+    "order": 234,
     "use_proxy": false
   },
   {
     "name": "CNN",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_3ce5ce236141274767c8ee8148b88a5d_playmist_cnn_400x400.jpg",
     "category": "News",
-    "url": "https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8",
+    "url": "http://103.151.60.162:2122/play/bfuv/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-61",
-    "order": 236,
+    "order": 235,
     "use_proxy": false
   },
   {
@@ -2607,7 +2596,7 @@
     "url": "http://103.151.60.162:2122/play/bfuv/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 237,
+    "order": 236,
     "use_proxy": true
   },
   {
@@ -2618,7 +2607,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-62",
-    "order": 238,
+    "order": 237,
     "use_proxy": false
   },
   {
@@ -2629,7 +2618,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-222",
-    "order": 239,
+    "order": 238,
     "use_proxy": false
   },
   {
@@ -2640,7 +2629,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-63",
-    "order": 240,
+    "order": 239,
     "use_proxy": false
   },
   {
@@ -2651,7 +2640,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-65",
-    "order": 241,
+    "order": 240,
     "use_proxy": false
   },
   {
@@ -2662,7 +2651,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-66",
-    "order": 242,
+    "order": 241,
     "use_proxy": false
   },
   {
@@ -2673,7 +2662,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-67",
-    "order": 243,
+    "order": 242,
     "use_proxy": false
   },
   {
@@ -2684,7 +2673,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-68",
-    "order": 244,
+    "order": 243,
     "use_proxy": false
   },
   {
@@ -2695,7 +2684,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-69",
-    "order": 245,
+    "order": 244,
     "use_proxy": false
   },
   {
@@ -2706,7 +2695,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-70",
-    "order": 246,
+    "order": 245,
     "use_proxy": false
   },
   {
@@ -2717,7 +2706,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-71",
-    "order": 247,
+    "order": 246,
     "use_proxy": false
   },
   {
@@ -2728,7 +2717,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-72",
-    "order": 248,
+    "order": 247,
     "use_proxy": false
   },
   {
@@ -2739,7 +2728,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-73",
-    "order": 249,
+    "order": 248,
     "use_proxy": false
   },
   {
@@ -2750,7 +2739,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-74",
-    "order": 250,
+    "order": 249,
     "use_proxy": false
   },
   {
@@ -2761,7 +2750,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-75",
-    "order": 251,
+    "order": 250,
     "use_proxy": false
   },
   {
@@ -2772,7 +2761,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-76",
-    "order": 252,
+    "order": 251,
     "use_proxy": false
   },
   {
@@ -2783,7 +2772,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-77",
-    "order": 253,
+    "order": 252,
     "use_proxy": false
   },
   {
@@ -2794,7 +2783,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-78",
-    "order": 254,
+    "order": 253,
     "use_proxy": false
   },
   {
@@ -2805,7 +2794,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-79",
-    "order": 255,
+    "order": 254,
     "use_proxy": false
   },
   {
@@ -2816,7 +2805,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-80",
-    "order": 256,
+    "order": 255,
     "use_proxy": false
   },
   {
@@ -2827,7 +2816,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-81",
-    "order": 257,
+    "order": 256,
     "use_proxy": false
   },
   {
@@ -2838,7 +2827,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-82",
-    "order": 258,
+    "order": 257,
     "use_proxy": false
   },
   {
@@ -2849,7 +2838,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-83",
-    "order": 259,
+    "order": 258,
     "use_proxy": false
   },
   {
@@ -2860,7 +2849,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-84",
-    "order": 260,
+    "order": 259,
     "use_proxy": false
   },
   {
@@ -2871,7 +2860,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-48",
-    "order": 261,
+    "order": 260,
     "use_proxy": false
   },
   {
@@ -2882,7 +2871,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-85",
-    "order": 262,
+    "order": 261,
     "use_proxy": false
   },
   {
@@ -2893,7 +2882,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-86",
-    "order": 263,
+    "order": 262,
     "use_proxy": false
   },
   {
@@ -2904,7 +2893,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-87",
-    "order": 264,
+    "order": 263,
     "use_proxy": false
   },
   {
@@ -2915,7 +2904,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-62",
-    "order": 265,
+    "order": 264,
     "use_proxy": true
   },
   {
@@ -2926,7 +2915,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-9",
-    "order": 266,
+    "order": 265,
     "use_proxy": true
   },
   {
@@ -2937,7 +2926,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-67",
-    "order": 267,
+    "order": 266,
     "use_proxy": true
   },
   {
@@ -2948,7 +2937,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-72",
-    "order": 268,
+    "order": 267,
     "use_proxy": true
   },
   {
@@ -2959,7 +2948,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-37",
-    "order": 269,
+    "order": 268,
     "use_proxy": true
   },
   {
@@ -2970,7 +2959,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-38",
-    "order": 270,
+    "order": 269,
     "use_proxy": true
   },
   {
@@ -2981,7 +2970,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-35",
-    "order": 271,
+    "order": 270,
     "use_proxy": true
   },
   {
@@ -2992,7 +2981,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-45",
-    "order": 272,
+    "order": 271,
     "use_proxy": true
   },
   {
@@ -3003,7 +2992,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-50",
-    "order": 273,
+    "order": 272,
     "use_proxy": true
   },
   {
@@ -3014,7 +3003,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-59",
-    "order": 274,
+    "order": 273,
     "use_proxy": true
   },
   {
@@ -3025,7 +3014,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-60",
-    "order": 275,
+    "order": 274,
     "use_proxy": true
   },
   {
@@ -3036,7 +3025,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-24",
-    "order": 276,
+    "order": 275,
     "use_proxy": true
   },
   {
@@ -3047,7 +3036,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-206",
-    "order": 277,
+    "order": 276,
     "use_proxy": false
   },
   {
@@ -3058,7 +3047,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-22",
-    "order": 278,
+    "order": 277,
     "use_proxy": true
   },
   {
@@ -3069,7 +3058,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-207",
-    "order": 279,
+    "order": 278,
     "use_proxy": false
   },
   {
@@ -3080,7 +3069,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-208",
-    "order": 280,
+    "order": 279,
     "use_proxy": false
   },
   {
@@ -3091,7 +3080,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-209",
-    "order": 281,
+    "order": 280,
     "use_proxy": false
   },
   {
@@ -3102,7 +3091,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-27",
-    "order": 282,
+    "order": 281,
     "use_proxy": true
   },
   {
@@ -3113,7 +3102,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-25",
-    "order": 283,
+    "order": 282,
     "use_proxy": true
   },
   {
@@ -3124,7 +3113,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-210",
-    "order": 284,
+    "order": 283,
     "use_proxy": false
   },
   {
@@ -3135,7 +3124,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-211",
-    "order": 285,
+    "order": 284,
     "use_proxy": false
   },
   {
@@ -3146,7 +3135,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-212",
-    "order": 286,
+    "order": 285,
     "use_proxy": false
   },
   {
@@ -3157,7 +3146,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-213",
-    "order": 287,
+    "order": 286,
     "use_proxy": false
   },
   {
@@ -3168,7 +3157,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-214",
-    "order": 288,
+    "order": 287,
     "use_proxy": false
   },
   {
@@ -3179,7 +3168,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-57",
-    "order": 289,
+    "order": 288,
     "use_proxy": true
   },
   {
@@ -3190,7 +3179,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-77",
-    "order": 290,
+    "order": 289,
     "use_proxy": true
   },
   {
@@ -3201,7 +3190,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-26",
-    "order": 291,
+    "order": 290,
     "use_proxy": true
   },
   {
@@ -3212,7 +3201,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-215",
-    "order": 292,
+    "order": 291,
     "use_proxy": false
   },
   {
@@ -3223,7 +3212,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-28",
-    "order": 293,
+    "order": 292,
     "use_proxy": true
   },
   {
@@ -3234,7 +3223,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-216",
-    "order": 294,
+    "order": 293,
     "use_proxy": false
   },
   {
@@ -3245,7 +3234,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-71",
-    "order": 295,
+    "order": 294,
     "use_proxy": true
   },
   {
@@ -3256,7 +3245,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-217",
-    "order": 296,
+    "order": 295,
     "use_proxy": false
   },
   {
@@ -3267,7 +3256,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-218",
-    "order": 297,
+    "order": 296,
     "use_proxy": false
   },
   {
@@ -3278,7 +3267,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-219",
-    "order": 298,
+    "order": 297,
     "use_proxy": false
   },
   {
@@ -3289,7 +3278,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-137",
-    "order": 299,
+    "order": 298,
     "use_proxy": false
   },
   {
@@ -3300,7 +3289,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-138",
-    "order": 300,
+    "order": 299,
     "use_proxy": false
   },
   {
@@ -3311,7 +3300,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-139",
-    "order": 301,
+    "order": 300,
     "use_proxy": false
   },
   {
@@ -3322,7 +3311,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-140",
-    "order": 302,
+    "order": 301,
     "use_proxy": false
   },
   {
@@ -3333,7 +3322,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-141",
-    "order": 303,
+    "order": 302,
     "use_proxy": false
   },
   {
@@ -3344,7 +3333,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-142",
-    "order": 304,
+    "order": 303,
     "use_proxy": false
   },
   {
@@ -3355,7 +3344,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-143",
-    "order": 305,
+    "order": 304,
     "use_proxy": false
   },
   {
@@ -3366,7 +3355,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-144",
-    "order": 306,
+    "order": 305,
     "use_proxy": false
   },
   {
@@ -3377,7 +3366,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-145",
-    "order": 307,
+    "order": 306,
     "use_proxy": false
   },
   {
@@ -3388,7 +3377,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-146",
-    "order": 308,
+    "order": 307,
     "use_proxy": false
   },
   {
@@ -3399,7 +3388,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-68",
-    "order": 309,
+    "order": 308,
     "use_proxy": true
   },
   {
@@ -3410,7 +3399,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-69",
-    "order": 310,
+    "order": 309,
     "use_proxy": true
   },
   {
@@ -3421,7 +3410,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-147",
-    "order": 311,
+    "order": 310,
     "use_proxy": false
   },
   {
@@ -3432,7 +3421,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-148",
-    "order": 312,
+    "order": 311,
     "use_proxy": false
   },
   {
@@ -3443,7 +3432,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-149",
-    "order": 313,
+    "order": 312,
     "use_proxy": false
   },
   {
@@ -3454,7 +3443,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-150",
-    "order": 314,
+    "order": 313,
     "use_proxy": false
   },
   {
@@ -3465,7 +3454,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-151",
-    "order": 315,
+    "order": 314,
     "use_proxy": false
   },
   {
@@ -3476,7 +3465,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-152",
-    "order": 316,
+    "order": 315,
     "use_proxy": false
   },
   {
@@ -3487,7 +3476,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-153",
-    "order": 317,
+    "order": 316,
     "use_proxy": false
   },
   {
@@ -3498,7 +3487,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-154",
-    "order": 318,
+    "order": 317,
     "use_proxy": false
   },
   {
@@ -3509,7 +3498,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-155",
-    "order": 319,
+    "order": 318,
     "use_proxy": false
   },
   {
@@ -3520,7 +3509,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-156",
-    "order": 320,
+    "order": 319,
     "use_proxy": false
   },
   {
@@ -3531,7 +3520,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-157",
-    "order": 321,
+    "order": 320,
     "use_proxy": false
   },
   {
@@ -3542,7 +3531,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-158",
-    "order": 322,
+    "order": 321,
     "use_proxy": false
   },
   {
@@ -3553,7 +3542,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-159",
-    "order": 323,
+    "order": 322,
     "use_proxy": false
   },
   {
@@ -3564,7 +3553,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-160",
-    "order": 324,
+    "order": 323,
     "use_proxy": false
   },
   {
@@ -3575,7 +3564,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-161",
-    "order": 325,
+    "order": 324,
     "use_proxy": false
   },
   {
@@ -3586,7 +3575,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-162",
-    "order": 326,
+    "order": 325,
     "use_proxy": false
   },
   {
@@ -3597,7 +3586,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-163",
-    "order": 327,
+    "order": 326,
     "use_proxy": false
   },
   {
@@ -3608,7 +3597,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-31",
-    "order": 328,
+    "order": 327,
     "use_proxy": true
   },
   {
@@ -3619,7 +3608,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-16",
-    "order": 329,
+    "order": 328,
     "use_proxy": true
   },
   {
@@ -3630,7 +3619,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-61",
-    "order": 330,
+    "order": 329,
     "use_proxy": true
   },
   {
@@ -3641,7 +3630,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-44",
-    "order": 331,
+    "order": 330,
     "use_proxy": true
   },
   {
@@ -3652,7 +3641,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-164",
-    "order": 332,
+    "order": 331,
     "use_proxy": false
   },
   {
@@ -3663,7 +3652,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-165",
-    "order": 333,
+    "order": 332,
     "use_proxy": false
   },
   {
@@ -3674,7 +3663,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-34",
-    "order": 334,
+    "order": 333,
     "use_proxy": true
   },
   {
@@ -3685,7 +3674,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-166",
-    "order": 335,
+    "order": 334,
     "use_proxy": false
   },
   {
@@ -3696,7 +3685,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-167",
-    "order": 336,
+    "order": 335,
     "use_proxy": false
   },
   {
@@ -3707,7 +3696,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-168",
-    "order": 337,
+    "order": 336,
     "use_proxy": false
   },
   {
@@ -3718,7 +3707,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-169",
-    "order": 338,
+    "order": 337,
     "use_proxy": false
   },
   {
@@ -3729,7 +3718,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-170",
-    "order": 339,
+    "order": 338,
     "use_proxy": false
   },
   {
@@ -3740,7 +3729,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-171",
-    "order": 340,
+    "order": 339,
     "use_proxy": false
   },
   {
@@ -3751,7 +3740,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-172",
-    "order": 341,
+    "order": 340,
     "use_proxy": false
   },
   {
@@ -3762,7 +3751,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-173",
-    "order": 342,
+    "order": 341,
     "use_proxy": false
   },
   {
@@ -3773,7 +3762,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-175",
-    "order": 343,
+    "order": 342,
     "use_proxy": false
   },
   {
@@ -3784,7 +3773,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-176",
-    "order": 344,
+    "order": 343,
     "use_proxy": false
   },
   {
@@ -3795,7 +3784,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-177",
-    "order": 345,
+    "order": 344,
     "use_proxy": false
   },
   {
@@ -3806,18 +3795,18 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-178",
-    "order": 346,
+    "order": 345,
     "use_proxy": false
   },
   {
     "name": "Discovery Science",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg",
     "category": "English",
-    "url": "https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8",
+    "url": "http://103.151.60.162:2122/play/bryg/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-179",
-    "order": 347,
+    "order": 346,
     "use_proxy": false
   },
   {
@@ -3828,7 +3817,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-180",
-    "order": 348,
+    "order": 347,
     "use_proxy": false
   },
   {
@@ -3839,7 +3828,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-181",
-    "order": 349,
+    "order": 348,
     "use_proxy": false
   },
   {
@@ -3850,7 +3839,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-182",
-    "order": 350,
+    "order": 349,
     "use_proxy": false
   },
   {
@@ -3861,7 +3850,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-183",
-    "order": 351,
+    "order": 350,
     "use_proxy": false
   },
   {
@@ -3872,7 +3861,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-184",
-    "order": 352,
+    "order": 351,
     "use_proxy": false
   },
   {
@@ -3883,7 +3872,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-185",
-    "order": 353,
+    "order": 352,
     "use_proxy": false
   },
   {
@@ -3894,7 +3883,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-186",
-    "order": 354,
+    "order": 353,
     "use_proxy": false
   },
   {
@@ -3905,7 +3894,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-187",
-    "order": 355,
+    "order": 354,
     "use_proxy": false
   },
   {
@@ -3916,7 +3905,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-188",
-    "order": 356,
+    "order": 355,
     "use_proxy": false
   },
   {
@@ -3927,7 +3916,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-189",
-    "order": 357,
+    "order": 356,
     "use_proxy": false
   },
   {
@@ -3938,7 +3927,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-190",
-    "order": 358,
+    "order": 357,
     "use_proxy": false
   },
   {
@@ -3949,7 +3938,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-191",
-    "order": 359,
+    "order": 358,
     "use_proxy": false
   },
   {
@@ -3960,7 +3949,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-192",
-    "order": 360,
+    "order": 359,
     "use_proxy": false
   },
   {
@@ -3971,7 +3960,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-193",
-    "order": 361,
+    "order": 360,
     "use_proxy": false
   },
   {
@@ -3982,7 +3971,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-194",
-    "order": 362,
+    "order": 361,
     "use_proxy": false
   },
   {
@@ -3993,7 +3982,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-195",
-    "order": 363,
+    "order": 362,
     "use_proxy": false
   },
   {
@@ -4004,7 +3993,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-196",
-    "order": 364,
+    "order": 363,
     "use_proxy": false
   },
   {
@@ -4015,7 +4004,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-197",
-    "order": 365,
+    "order": 364,
     "use_proxy": false
   },
   {
@@ -4026,7 +4015,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-198",
-    "order": 366,
+    "order": 365,
     "use_proxy": false
   },
   {
@@ -4037,7 +4026,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385765-199",
-    "order": 367,
+    "order": 366,
     "use_proxy": false
   },
   {
@@ -4048,7 +4037,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-200",
-    "order": 368,
+    "order": 367,
     "use_proxy": false
   },
   {
@@ -4059,7 +4048,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-201",
-    "order": 369,
+    "order": 368,
     "use_proxy": false
   },
   {
@@ -4070,7 +4059,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-202",
-    "order": 370,
+    "order": 369,
     "use_proxy": false
   },
   {
@@ -4081,7 +4070,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-203",
-    "order": 371,
+    "order": 370,
     "use_proxy": false
   },
   {
@@ -4092,7 +4081,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-204",
-    "order": 372,
+    "order": 371,
     "use_proxy": false
   },
   {
@@ -4103,7 +4092,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-205",
-    "order": 373,
+    "order": 372,
     "use_proxy": false
   },
   {
@@ -4114,7 +4103,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-48",
-    "order": 374,
+    "order": 373,
     "use_proxy": true
   },
   {
@@ -4125,7 +4114,7 @@
     "url": "http://103.151.60.162:2122/play/bryg/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 375,
+    "order": 374,
     "use_proxy": true
   },
   {
@@ -4136,7 +4125,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-21",
-    "order": 376,
+    "order": 375,
     "use_proxy": true
   },
   {
@@ -4147,7 +4136,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-56",
-    "order": 377,
+    "order": 376,
     "use_proxy": true
   },
   {
@@ -4158,7 +4147,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-32",
-    "order": 378,
+    "order": 377,
     "use_proxy": true
   },
   {
@@ -4169,7 +4158,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-54",
-    "order": 379,
+    "order": 378,
     "use_proxy": true
   },
   {
@@ -4180,7 +4169,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-52",
-    "order": 380,
+    "order": 379,
     "use_proxy": true
   },
   {
@@ -4191,7 +4180,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-220",
-    "order": 381,
+    "order": 380,
     "use_proxy": false
   },
   {
@@ -4202,7 +4191,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-221",
-    "order": 382,
+    "order": 381,
     "use_proxy": false
   },
   {
@@ -4213,7 +4202,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-223",
-    "order": 383,
+    "order": 382,
     "use_proxy": false
   },
   {
@@ -4224,7 +4213,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-227",
-    "order": 384,
+    "order": 383,
     "use_proxy": false
   },
   {
@@ -4235,7 +4224,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-229",
-    "order": 385,
+    "order": 384,
     "use_proxy": false
   },
   {
@@ -4246,7 +4235,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-230",
-    "order": 386,
+    "order": 385,
     "use_proxy": false
   },
   {
@@ -4257,7 +4246,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-232",
-    "order": 387,
+    "order": 386,
     "use_proxy": false
   },
   {
@@ -4268,7 +4257,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-233",
-    "order": 388,
+    "order": 387,
     "use_proxy": false
   },
   {
@@ -4279,7 +4268,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-225",
-    "order": 389,
+    "order": 388,
     "use_proxy": false
   },
   {
@@ -4290,7 +4279,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-18",
-    "order": 390,
+    "order": 389,
     "use_proxy": true
   },
   {
@@ -4301,7 +4290,7 @@
     "url": "http://103.151.60.162:2122/play/b56t/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 391,
+    "order": 390,
     "use_proxy": true
   },
   {
@@ -4312,7 +4301,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-49",
-    "order": 392,
+    "order": 391,
     "use_proxy": true
   },
   {
@@ -4323,7 +4312,7 @@
     "url": "http://103.151.60.162:2122/play/b6um/web.m3u8?device=web-bdtvproxy&token=w.1797619186.DgkKiT3TXOk5K2whNdtn9s",
     "status": "ONLINE",
     "is_pinned": false,
-    "order": 393,
+    "order": 392,
     "use_proxy": true
   },
   {
@@ -4334,7 +4323,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-58",
-    "order": 394,
+    "order": 393,
     "use_proxy": true
   },
   {
@@ -4345,7 +4334,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-10",
-    "order": 395,
+    "order": 394,
     "use_proxy": true
   },
   {
@@ -4356,7 +4345,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-43",
-    "order": 396,
+    "order": 395,
     "use_proxy": true
   },
   {
@@ -4367,7 +4356,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-53",
-    "order": 397,
+    "order": 396,
     "use_proxy": true
   },
   {
@@ -4378,7 +4367,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575768522-42",
-    "order": 398,
+    "order": 397,
     "use_proxy": true
   },
   {
@@ -4389,7 +4378,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-226",
-    "order": 399,
+    "order": 398,
     "use_proxy": false
   },
   {
@@ -4400,7 +4389,17 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797575385766-234",
-    "order": 400,
+    "order": 399,
     "use_proxy": false
+  },
+  {
+    "id": "ch-1797576779595-0",
+    "name": "BTV National 2",
+    "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/btvctg.png?x89217",
+    "category": "Bangla",
+    "order": 400,
+    "status": "ONLINE",
+    "is_pinned": false
   }
 ]
