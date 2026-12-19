@@ -1,5 +1,14 @@
 [
   {
+    "name": "indian playlist",
+    "url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+    "format": "M3U Playlist",
+    "channelCount": 821,
+    "active": true,
+    "id": "pl-1797652922490",
+    "savedAt": "2026-12-19T04:02:02.490Z"
+  },
+  {
     "name": "BD Playlist",
     "url": "https://iptv-org.github.io/iptv/countries/bd.m3u",
     "format": "M3U Playlist",
