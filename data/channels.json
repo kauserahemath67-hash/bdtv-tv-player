@@ -3668,5 +3668,715 @@
     "is_pinned": false,
     "id": "ch-1797652520928-70",
     "order": 367
+  },
+  {
+    "name": "Unite8 SD1",
+    "logo": "https://i.postimg.cc/nhVXfN2N/Unite8-Sports-1.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bnqe/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-0",
+    "order": 368
+  },
+  {
+    "name": "PTV-SPORTS-HD",
+    "logo": "http://103.151.60.162:2122/logos/PTV-SPORTS-HD.png?v=1796457789104",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bfj1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-1",
+    "order": 369
+  },
+  {
+    "name": "Enterr10 Bangla",
+    "logo": "http://103.151.60.162:2122/logos/Enterr10%20Bangla.png?v=1796457789784",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/b8di/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-2",
+    "order": 370
+  },
+  {
+    "name": "Bein Sport 1",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_02eb54f07cbc8c01db3c545aca60d37c_playmist_4g.jpg",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bhxm/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-3",
+    "order": 371
+  },
+  {
+    "name": "Bein Sport 2",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/ba4t/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-4",
+    "order": 372
+  },
+  {
+    "name": "Sony Sports  Ten 1",
+    "logo": "http://103.151.60.162:2122/logos/Sony%20Sports%20Ten%201.png?v=1796457789844",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bj95/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-5",
+    "order": 373
+  },
+  {
+    "name": "Sony Sports 2",
+    "logo": "https://assets-prod.services.toffeelive.com/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bqln/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-6",
+    "order": 374
+  },
+  {
+    "name": "HBO HD",
+    "logo": "http://103.151.60.162:2122/logos/HBO%20HD.png?v=1796457797076",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/blz3/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-9",
+    "order": 375
+  },
+  {
+    "name": "SRK TV",
+    "logo": "http://103.151.60.162:2122/logos/SRK%20TV.jpg?v=1796457797724",
+    "category": "Others",
+    "url": "http://103.151.60.162:2122/play/bljr/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-10",
+    "order": 376
+  },
+  {
+    "name": "Ten Cricket",
+    "logo": "http://103.151.60.162:2122/logos/Ten%20Cricket.png?v=1796457798016",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/b3bi/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-11",
+    "order": 377
+  },
+  {
+    "name": "WWE 24*7",
+    "logo": "http://103.151.60.162:2122/logos/WWE%2024%207.png?v=1796457798988",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bee1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-12",
+    "order": 378
+  },
+  {
+    "name": "BBC World",
+    "logo": "https://images.seeklogo.com/logo-png/46/1/bbc-world-news-2022-logo-png_seeklogo-467195.png",
+    "category": "News",
+    "url": "http://103.151.60.162:2122/play/bbor/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-13",
+    "order": 379
+  },
+  {
+    "name": "ThePapare 1",
+    "logo": "http://103.151.60.162:2122/logos/ThePapare%201.png?v=1796457799264",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bhi0/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-14",
+    "order": 380
+  },
+  {
+    "name": "ThePapare 2",
+    "logo": "http://103.151.60.162:2122/logos/ThePapare%202.png?v=1796457799516",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bv9k/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-15",
+    "order": 381
+  },
+  {
+    "name": "Star Plus",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Plus.png?v=1796457799668",
+    "category": "Indian",
+    "url": "http://103.151.60.162:2122/play/bkfd/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-16",
+    "order": 382
+  },
+  {
+    "name": "Bein Xtra",
+    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bhfn/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-17",
+    "order": 383
+  },
+  {
+    "name": "Hum Sitary",
+    "logo": "https://img.dishanywhere.com/dish/d4/fa/d4fafde4597d7446a530b923f3bb4ed7.jpg",
+    "category": "Pakistani",
+    "url": "http://103.151.60.162:2122/play/bw0o/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-18",
+    "order": 384
+  },
+  {
+    "name": "Star Sports 2 DL",
+    "logo": "https://i.postimg.cc/2yhw5M0c/20241005-170916.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/b3ze/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-19",
+    "order": 385
+  },
+  {
+    "name": "Star Jalsha",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Jalsha.png?v=1796457799784",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/bb7t/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-20",
+    "order": 386
+  },
+  {
+    "name": "History 18",
+    "logo": "http://103.151.60.162:2122/logos/History%2018.png?v=1796457799936",
+    "category": "Documentary",
+    "url": "http://103.151.60.162:2122/play/blrw/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-21",
+    "order": 387
+  },
+  {
+    "name": "Zee Bangla E",
+    "logo": "http://103.151.60.162:2122/logos/Zee%20Bangla%20HD.png?v=1796457811233",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/bzcp/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-23",
+    "order": 388
+  },
+  {
+    "name": "Disney Jr",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
+    "category": "Kids",
+    "url": "http://103.151.60.162:2122/play/bi3j/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-25",
+    "order": 389
+  },
+  {
+    "name": "Nickelodeon",
+    "logo": "http://103.151.60.162:2122/logos/Nickelodeon.png?v=1796457801872",
+    "category": "Kids",
+    "url": "http://103.151.60.162:2122/play/b0jn/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-26",
+    "order": 390
+  },
+  {
+    "name": "Disney International",
+    "logo": "http://103.151.60.162:2122/logos/Disney%20International.png?v=1796457801928",
+    "category": "Kids",
+    "url": "http://103.151.60.162:2122/play/brt5/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-27",
+    "order": 391
+  },
+  {
+    "name": "Eurosport",
+    "logo": "http://103.151.60.162:2122/logos/Eurosport.png?v=1796457802800",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bjcl/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-29",
+    "order": 392
+  },
+  {
+    "name": "Sun Bangla HD",
+    "logo": "http://103.151.60.162:2122/logos/Sun%20Bangla%20HD.png?v=1796457803064",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/b1ws/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-30",
+    "order": 393
+  },
+  {
+    "name": "Sony Sab",
+    "logo": "http://103.151.60.162:2122/logos/Sony%20Sab.png?v=1796457803116",
+    "category": "Indian",
+    "url": "http://103.151.60.162:2122/play/bqmc/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-31",
+    "order": 394
+  },
+  {
+    "name": "Travelxp HD",
+    "logo": "http://103.151.60.162:2122/logos/Travelxp%20HD.png?v=1796457803348",
+    "category": "Documentary",
+    "url": "http://103.151.60.162:2122/play/betd/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-32",
+    "order": 395
+  },
+  {
+    "name": "TEN 3",
+    "logo": "http://103.151.60.162:2122/logos/TEN%203.png?v=1796457803368",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bm51/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-33",
+    "order": 396
+  },
+  {
+    "name": "Zee TV",
+    "logo": "http://103.151.60.162:2122/logos/Zee%20TV.png?v=1796457803436",
+    "category": "Indian",
+    "url": "http://103.151.60.162:2122/play/b1i1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-34",
+    "order": 397
+  },
+  {
+    "name": "Star Gold 2 HD",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Gold%202%20HD.png?v=1796457804144",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/b0id/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-35",
+    "order": 398
+  },
+  {
+    "name": "SONY MAX HD - Rs 19.00",
+    "logo": "https://assets-prod.services.toffeelive.com/Ai51-JQBv9knK3AH_jWs/posters/663e52a6-1a9f-4458-b4aa-7c03d84972f1.webp",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/bf0b/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-37",
+    "order": 399
+  },
+  {
+    "name": "Sony Pix",
+    "logo": "http://103.151.60.162:2122/logos/Sony%20Pix.png?v=1796457804216",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/bnp1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-38",
+    "order": 400
+  },
+  {
+    "name": "SKYNET SPORTS",
+    "logo": "http://103.151.60.162:2122/logos/SKYNET%20SPORTS.png?v=1796457804472",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bz5y/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-39",
+    "order": 401
+  },
+  {
+    "name": "Star Sports Select 1 HD",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Sports%20Select%201%20HD.png?v=1796457804492",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/b1q9/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-40",
+    "order": 402
+  },
+  {
+    "name": "Star Sports Select 2 HD",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Sports%20Select%202%20HD.png?v=1796457804596",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bbgy/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-41",
+    "order": 403
+  },
+  {
+    "name": "TEN 5 HD",
+    "logo": "http://103.151.60.162:2122/logos/TEN%205%20HD.png?v=1796457804620",
+    "category": "Others",
+    "url": "http://103.151.60.162:2122/play/blkj/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-42",
+    "order": 404
+  },
+  {
+    "name": "STar Spor 3",
+    "logo": "https://i.postimg.cc/rmQ7XZg7/20241005-170805.png",
+    "category": "Others",
+    "url": "http://103.151.60.162:2122/play/bs0m/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-43",
+    "order": 405
+  },
+  {
+    "name": "sun tv tamil",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Sun_Bangla_Logo_2026_01.png",
+    "category": "Indian",
+    "url": "http://103.151.60.162:2122/play/b8zp/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-44",
+    "order": 406
+  },
+  {
+    "name": "star gold hd",
+    "logo": "http://103.151.60.162:2122/logos/star%20gold%20hd.png?v=1796457804628",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/bk54/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-45",
+    "order": 407
+  },
+  {
+    "name": "Star Sports 1 Hindi - Rs 19.00",
+    "logo": "https://i.postimg.cc/rmQ7XZg7/20241005-170805.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bygo/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-46",
+    "order": 408
+  },
+  {
+    "name": "KSA Sport 1",
+    "logo": "https://mondial.tv/wp-content/uploads/2025/06/KSA-Sport.png",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/bra6/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-47",
+    "order": 409
+  },
+  {
+    "name": "Disnep HD International",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
+    "category": "Others",
+    "url": "http://103.151.60.162:2122/play/bi25/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-49",
+    "order": 410
+  },
+  {
+    "name": "Star Gold Romance",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Gold%20Romance.png?v=1796457804696",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/bhdx/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-50",
+    "order": 411
+  },
+  {
+    "name": "HITS MOVIES",
+    "logo": "http://103.151.60.162:2122/logos/HITS%20MOVIES.png?v=1796457807837",
+    "category": "Music",
+    "url": "http://103.151.60.162:2122/play/bvjr/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-52",
+    "order": 412
+  },
+  {
+    "name": "SUPER HIT",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYNPjSIkhgYS_IAwh9RiBLA-uRDRfBnNhjbbUvMAU1KU34qMmG3tiZoQ&s=10",
+    "category": "Others",
+    "url": "http://103.151.60.162:2122/play/b32e/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-53",
+    "order": 413
+  },
+  {
+    "name": "Hits",
+    "logo": "http://103.151.60.162:2122/logos/Hits.png?v=1796457808049",
+    "category": "Music",
+    "url": "http://103.151.60.162:2122/play/bnoj/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-54",
+    "order": 414
+  },
+  {
+    "name": "Nat Geo Wild HD",
+    "logo": "http://103.151.60.162:2122/logos/Nat%20Geo%20Wild%20HD.png?v=1796457808117",
+    "category": "Documentary",
+    "url": "http://103.151.60.162:2122/play/bgfi/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-56",
+    "order": 415
+  },
+  {
+    "name": "Nick",
+    "logo": "http://103.151.60.162:2122/logos/Nick.png?v=1796457810697",
+    "category": "Kids",
+    "url": "http://103.151.60.162:2122/play/bif8/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-57",
+    "order": 416
+  },
+  {
+    "name": "Sony SET HD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/b02e7be82b9b488e5a79b0f7e8f7ca1c.png",
+    "category": "Others",
+    "url": "http://103.151.60.162:2122/play/bcy9/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-58",
+    "order": 417
+  },
+  {
+    "name": "Star Movies HD",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Movies%20HD.png?v=1796457810777",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/bjcw/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-59",
+    "order": 418
+  },
+  {
+    "name": "Star Movies Select HD",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Movies%20Select%20HD.png?v=1796457810869",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/bxuc/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-60",
+    "order": 419
+  },
+  {
+    "name": "STAR Plus HD",
+    "logo": "http://103.151.60.162:2122/logos/STAR%20Plus%20HD.png?v=1796457810913",
+    "category": "Indian",
+    "url": "http://103.151.60.162:2122/play/b3pu/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-61",
+    "order": 420
+  },
+  {
+    "name": "BANGLA CINEMA",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/bwv1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-62",
+    "order": 421
+  },
+  {
+    "name": "Ruposhi Bangla",
+    "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/uzzwmq.png",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/b7i9/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-63",
+    "order": 422
+  },
+  {
+    "name": "Colors Bangla HD",
+    "logo": "http://103.151.60.162:2122/logos/Colors%20Bangla%20HD.png?v=1796457810929",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/b7zx/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-64",
+    "order": 423
+  },
+  {
+    "name": "Zee Bangla HD",
+    "logo": "http://103.151.60.162:2122/logos/Zee%20Bangla%20HD.png?v=1796457811233",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/bod8/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-65",
+    "order": 424
+  },
+  {
+    "name": "Jalsha Movies HD",
+    "logo": "http://103.151.60.162:2122/logos/Jalsha%20Movies%20HD.png?v=1796457811245",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/b1xk/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-67",
+    "order": 425
+  },
+  {
+    "name": "Colors HD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_TAMIL/images/LOGO_HD/image.png",
+    "category": "Indian",
+    "url": "http://103.151.60.162:2122/play/bmfi/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-68",
+    "order": 426
+  },
+  {
+    "name": "Colors Infinity HD",
+    "logo": "http://103.151.60.162:2122/logos/Colors%20Infinity%20HD.png?v=1796457814389",
+    "category": "Indian",
+    "url": "http://103.151.60.162:2122/play/bzwu/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-69",
+    "order": 427
+  },
+  {
+    "name": "Sonic",
+    "logo": "http://103.151.60.162:2122/logos/Sonic.png?v=1796457818081",
+    "category": "Kids",
+    "url": "http://103.151.60.162:2122/play/b7pz/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-71",
+    "order": 428
+  },
+  {
+    "name": "Movies Now HD",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/63c6e6919e9ed0aa7a6fc1a3cffd5243.png",
+    "category": "Movies",
+    "url": "http://103.151.60.162:2122/play/brmp/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-72",
+    "order": 429
+  },
+  {
+    "name": "Star Jalsha HD - Rs 25.00",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Jalsha.png?v=1796457799784",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/b8gk/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-73",
+    "order": 430
+  },
+  {
+    "name": "Gazi Tv HD",
+    "logo": "http://103.151.60.162:2122/logos/Gazi%20Tv%20HD.png?v=1796457819449",
+    "category": "Sports",
+    "url": "http://103.151.60.162:2122/play/b80c/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-74",
+    "order": 431
+  },
+  {
+    "name": "Star Bangla",
+    "logo": "http://103.151.60.162:2122/logos/Star%20Jalsha.png?v=1796457799784",
+    "category": "Bangla",
+    "url": "http://103.151.60.162:2122/play/b2s9/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-76",
+    "order": 432
+  },
+  {
+    "name": "Nick Jr.",
+    "logo": "http://103.151.60.162:2122/logos/Nick%20Jr..png?v=1796457822129",
+    "category": "Kids",
+    "url": "http://103.151.60.162:2122/play/bvv1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-77",
+    "order": 433
+  },
+  {
+    "name": "T Sports FHD",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10",
+    "category": "Sports",
+    "url": "http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-78",
+    "order": 434
+  },
+  {
+    "name": "BTV National 2",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/btvctg.png?x89217",
+    "category": "Bangla",
+    "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-79",
+    "order": 435
+  },
+  {
+    "name": "24/7 Anime",
+    "logo": "https://d2y2efdi5wgkcl.cloudfront.net/fit-in/1600x900/media-io/2025/5/8/anime_24_7_thumbnail.db105fd9.png",
+    "category": "Anime",
+    "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-80",
+    "order": 436
+  },
+  {
+    "name": "Anime x HIDIVE",
+    "logo": "https://i.imgur.com/v0BlxCa.png",
+    "category": "Anime",
+    "url": "https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-81",
+    "order": 437
+  },
+  {
+    "name": "FilmRise Anime",
+    "logo": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fcff7361f-e0ba-4aeb-9251-9530f4eb1d80%2FFilmRise_Anime_1500x1000_Light_Logo.png",
+    "category": "Anime",
+    "url": "https://dvu7aia8rjlfm.cloudfront.net/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652762835-82",
+    "order": 438
   }
 ]
