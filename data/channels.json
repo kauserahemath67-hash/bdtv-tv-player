@@ -12260,936 +12260,6 @@
     "order": 1226
   },
   {
-    "name": "Cartoon Network (Pakistan)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "category": "Animation;Kids",
-    "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652887121-7",
-    "order": 1227
-  },
-  {
-    "name": "Mr Bean Animated (1080p)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
-    "category": "Animation;Kids",
-    "url": "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-420",
-    "order": 1228
-  },
-  {
-    "name": "Shin-chan (720p)",
-    "logo": "https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png",
-    "category": "Animation;Kids",
-    "url": "https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-642",
-    "order": 1229
-  },
-  {
-    "name": "Channel S (Bangladesh) (720p)",
-    "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
-    "category": "Culture",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652887121-8",
-    "order": 1230
-  },
-  {
-    "name": "Channel S (United Kingdom) (576p)",
-    "logo": "https://i.imgur.com/hJxFLvF.png",
-    "category": "Culture",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652887121-9",
-    "order": 1231
-  },
-  {
-    "name": "DD Bharati (720p)",
-    "logo": "https://i.imgur.com/4tfUIEo.png",
-    "category": "Culture",
-    "url": "https://cdn.pishow.tv/ott/live/10/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-150",
-    "order": 1232
-  },
-  {
-    "name": "DD Punjabi (504p)",
-    "logo": "https://dtil.tmsimg.com/assets/s142800_ld_h15_aa.png?lock=720x540",
-    "category": "Culture",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-173",
-    "order": 1233
-  },
-  {
-    "name": "Hyder TV (720p)",
-    "logo": "https://i.imgur.com/reHjjRZ.png",
-    "category": "Culture",
-    "url": "https://cdn.live247stream.com/hyder/tv/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-288",
-    "order": 1234
-  },
-  {
-    "name": "Odisha TV (720p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540",
-    "category": "Culture",
-    "url": "https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-507",
-    "order": 1235
-  },
-  {
-    "name": "Ekhon TV (1080p)",
-    "logo": "https://i.imgur.com/tRrDh6z.png",
-    "category": "Business",
-    "url": "https://tplay.live/out/bangladesh/ekhontv.index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652887121-14",
-    "order": 1236
-  },
-  {
-    "name": "CNBC Awaaz (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png",
-    "category": "Business",
-    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-121",
-    "order": 1237
-  },
-  {
-    "name": "CNBC Bajar (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png",
-    "category": "Business",
-    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-122",
-    "order": 1238
-  },
-  {
-    "name": "CNBC TV18 (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png",
-    "category": "Business",
-    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-123",
-    "order": 1239
-  },
-  {
-    "name": "CNBC TV18 Prime HD (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime.png",
-    "category": "Business",
-    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-124",
-    "order": 1240
-  },
-  {
-    "name": "ET Now (720p) [Geo-blocked]",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW/images/LOGO_HD/image.png",
-    "category": "Business",
-    "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etnow/etnow_master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-215",
-    "order": 1241
-  },
-  {
-    "name": "ET Now Swadesh (1080p) [Geo-blocked]",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW_SWADESH/images/LOGO_HD/image.png",
-    "category": "Business",
-    "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-216",
-    "order": 1242
-  },
-  {
-    "name": "NDTV Profit (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_PROFIT_PRIME/images/LOGO_HD/image.png",
-    "category": "Business",
-    "url": "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-439",
-    "order": 1243
-  },
-  {
-    "name": "Republic Business (576p) [Geo-blocked]",
-    "logo": "https://yt3.googleusercontent.com/Q1oCTccWVtIPxZA79uKM6Qnm4h3s0Jo1Ipx2FHldTh-u1RNGIMfQD6_VIfM8BYcAvP2We6ydRVE=s900-c-k-c0x00ffffff-no-rj",
-    "category": "Business",
-    "url": "https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-594",
-    "order": 1244
-  },
-  {
-    "name": "The Bonus (1080p)",
-    "logo": "https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg",
-    "category": "Business",
-    "url": "https://stream.ottlive.co.in/thebonus/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-714",
-    "order": 1245
-  },
-  {
-    "name": "Zee Business (1080p)",
-    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png?lock=720x540",
-    "category": "Business",
-    "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-799",
-    "order": 1246
-  },
-  {
-    "name": "M3U World 4K (1080p)",
-    "logo": "https://i.imgur.com/9V6lrgV.png",
-    "category": "Documentary;Relax",
-    "url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652887121-18",
-    "order": 1247
-  },
-  {
-    "name": "Matribhumi TV (720p)",
-    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",
-    "category": "Undefined",
-    "url": "http://live.playmax.live/matribhumi/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652887121-21",
-    "order": 1248
-  },
-  {
-    "name": "Astroscience (576p)",
-    "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/bvwquh.png",
-    "category": "Undefined",
-    "url": "https://yuppnimrestreammum.akamaized.net/181224/smil:astrotech.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-68",
-    "order": 1249
-  },
-  {
-    "name": "Calvary TV (576p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Calvary.png",
-    "category": "Undefined",
-    "url": "https://cdn.pishow.tv/ott/live/963/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-105",
-    "order": 1250
-  },
-  {
-    "name": "Disha TV (396p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Disha_tv.png",
-    "category": "Undefined",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-192",
-    "order": 1251
-  },
-  {
-    "name": "Fast1 (576p)",
-    "logo": "https://papaji.freetvindia.com/media/channels/fast1.png",
-    "category": "Undefined",
-    "url": "https://cdn.pishow.tv/ott/live/10008/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-232",
-    "order": 1252
-  },
-  {
-    "name": "HSTV (720p)",
-    "logo": "https://ibb.co/Ng5nkX6F",
-    "category": "Undefined",
-    "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-287",
-    "order": 1253
-  },
-  {
-    "name": "Mediavision TV (576i)",
-    "logo": "https://iptv.mediavisionlive.in/image/Media-Vision-TV.png",
-    "category": "Undefined",
-    "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-402",
-    "order": 1254
-  },
-  {
-    "name": "Prarthana Bhawan TV (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PRARTHANA_BHAWAN/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://fta.ektv.in/live/623/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-539",
-    "order": 1255
-  },
-  {
-    "name": "Prarthana Life (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Prarthana_Life.png",
-    "category": "Undefined",
-    "url": "https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-540",
-    "order": 1256
-  },
-  {
-    "name": "Pravasi Channel (1080p)",
-    "logo": "https://i.imgur.com/1dHarb7.png",
-    "category": "Undefined",
-    "url": "https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-544",
-    "order": 1257
-  },
-  {
-    "name": "Puthuyugam TV (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540",
-    "category": "Undefined",
-    "url": "https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-569",
-    "order": 1258
-  },
-  {
-    "name": "R Plus (1080p)",
-    "logo": "https://i.imgur.com/XUnWcZF.png",
-    "category": "Undefined",
-    "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-572",
-    "order": 1259
-  },
-  {
-    "name": "R Plus Gold (1080p)",
-    "logo": "https://i.imgur.com/dpI7XPC.png",
-    "category": "Undefined",
-    "url": "https://stream.ottlive.co.in/rplusgold/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-573",
-    "order": 1260
-  },
-  {
-    "name": "Raftaar Media (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAFTAAR_MEDIA/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://fta.ektv.in/live/306/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-575",
-    "order": 1261
-  },
-  {
-    "name": "Ramdhenu (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png?lock=720x540",
-    "category": "Undefined",
-    "url": "https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-586",
-    "order": 1262
-  },
-  {
-    "name": "Rang (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RANG/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://cdn.pishow.tv/ott/live/10017/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-587",
-    "order": 1263
-  },
-  {
-    "name": "Rengoni (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540",
-    "category": "Undefined",
-    "url": "https://fta.ektv.in/live/709/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-590",
-    "order": 1264
-  },
-  {
-    "name": "Rongeen TV (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Rongeen_TV.png",
-    "category": "Undefined",
-    "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-597",
-    "order": 1265
-  },
-  {
-    "name": "Saam TV (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAAM_TV/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://fta.ektv.in/live/650/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-601",
-    "order": 1266
-  },
-  {
-    "name": "Sai TV (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAI_TV/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://cdn.pishow.tv/ott/live/1235/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-612",
-    "order": 1267
-  },
-  {
-    "name": "Santvani Channel (720p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143763_ld_h15_aa.png?lock=720x540",
-    "category": "Undefined",
-    "url": "https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-630",
-    "order": 1268
-  },
-  {
-    "name": "Sarv Dharm Sangam (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SARV_DHARAM_SANGAM/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sarvdharmsangam/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-631",
-    "order": 1269
-  },
-  {
-    "name": "Sharnam TV (576p)",
-    "logo": "https://papaji.freetvindia.com/media/channels/SarnamTV.png",
-    "category": "Undefined",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sharanamtv/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-635",
-    "order": 1270
-  },
-  {
-    "name": "Shekinah TV (576p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Shekinah.png",
-    "category": "Undefined",
-    "url": "https://cdn.pishow.tv/ott/live/447/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-636",
-    "order": 1271
-  },
-  {
-    "name": "Shemaroo Marathi Bana (720p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-639",
-    "order": 1272
-  },
-  {
-    "name": "Shubh TV (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHUBH_TV/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://d2g1vdc6ozl2o8.cloudfront.net/out/v1/0a0dc7d7911b4fddbb4dfc963fdd4b9e/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-647",
-    "order": 1273
-  },
-  {
-    "name": "Sristi TV (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png",
-    "category": "Undefined",
-    "url": "https://stream.ottlive.co.in/sristitv/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-665",
-    "order": 1274
-  },
-  {
-    "name": "Taaza TV (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taaza_TV.png",
-    "category": "Undefined",
-    "url": "https://live.we2live.in/taazatv/live/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-700",
-    "order": 1275
-  },
-  {
-    "name": "Tamilan TV (576p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png",
-    "category": "Undefined",
-    "url": "https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-703",
-    "order": 1276
-  },
-  {
-    "name": "TamilVision-TV (1080p)",
-    "logo": "https://i.imgur.com/DodsLuW.png",
-    "category": "Undefined",
-    "url": "https://live.cmr24.fm/TVI/HD/chunks.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-704",
-    "order": 1277
-  },
-  {
-    "name": "Tehzeeb TV (720p)",
-    "logo": "https://i.imgur.com/PCVOdup.png",
-    "category": "Undefined",
-    "url": "https://cdn.pishow.tv/ott/live/239/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-708",
-    "order": 1278
-  },
-  {
-    "name": "The Q India (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s144002_ld_h15_aa.png?lock=720x540",
-    "category": "Undefined",
-    "url": "http://103.175.73.12:8080/live/25/25_0.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-719",
-    "order": 1279
-  },
-  {
-    "name": "Thendral TV (576p)",
-    "logo": "https://i.imgur.com/kQK80gB.png",
-    "category": "Undefined",
-    "url": "https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-722",
-    "order": 1280
-  },
-  {
-    "name": "Total TV Haryana (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TOTAL_TV/images/LOGO_HD/image.png",
-    "category": "Undefined",
-    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/4836fb71b5764f70ab1f3815e0295dfd/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-730",
-    "order": 1281
-  },
-  {
-    "name": "TV 100 (India) (576p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TV_100.png",
-    "category": "Undefined",
-    "url": "https://fta.ektv.in/live/310/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-748",
-    "order": 1282
-  },
-  {
-    "name": "U Bangla (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png",
-    "category": "Undefined",
-    "url": "https://stream.ottlive.co.in/ubangla/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-752",
-    "order": 1283
-  },
-  {
-    "name": "Andy Haryana (576p)",
-    "logo": "https://i.imgur.com/rmCBD3e.png",
-    "category": "Culture;Music",
-    "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-49",
-    "order": 1284
-  },
-  {
-    "name": "Animax Asia India (1080p) [Geo-blocked]",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png",
-    "category": "Animation",
-    "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-51",
-    "order": 1285
-  },
-  {
-    "name": "Ayush Next Communication Network (576p)",
-    "logo": "https://i.imgur.com/g68oamL.jpeg",
-    "category": "Lifestyle",
-    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-71",
-    "order": 1286
-  },
-  {
-    "name": "Ayush TV (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s142692_ld_h15_aa.png?lock=720x540",
-    "category": "Lifestyle",
-    "url": "http://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-72",
-    "order": 1287
-  },
-  {
-    "name": "CVR Health (576p)",
-    "logo": "https://i.imgur.com/bCyW32I.png",
-    "category": "Lifestyle",
-    "url": "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-138",
-    "order": 1288
-  },
-  {
-    "name": "ETV Life (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_LIFE/images/LOGO_HD/image.png",
-    "category": "Lifestyle",
-    "url": "https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_LIFE_H264-5_cloud_in/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-223",
-    "order": 1289
-  },
-  {
-    "name": "FashionTV (India) (576p)",
-    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png",
-    "category": "Lifestyle",
-    "url": "https://fta.ektv.in/live/144/144_0.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-231",
-    "order": 1290
-  },
-  {
-    "name": "INFAST (1080p)",
-    "logo": "https://i.imgur.com/VwAMqA7.png",
-    "category": "Lifestyle",
-    "url": "https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-307",
-    "order": 1291
-  },
-  {
-    "name": "Kappa TV (576p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Kappa_TV.png",
-    "category": "Lifestyle",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-340",
-    "order": 1292
-  },
-  {
-    "name": "NDTV Good Times (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png",
-    "category": "Lifestyle",
-    "url": "https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-435",
-    "order": 1293
-  },
-  {
-    "name": "BT TV (720p)",
-    "logo": "https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png",
-    "category": "Business;News",
-    "url": "https://feeds.intoday.in/bttv/itgd.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-101",
-    "order": 1294
-  },
-  {
-    "name": "BVG (576p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/BVG.png",
-    "category": "Education",
-    "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-103",
-    "order": 1295
-  },
-  {
-    "name": "Gyandarshan (720p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png",
-    "category": "Education",
-    "url": "https://cdn.pishow.tv/ott/live/14/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-262",
-    "order": 1296
-  },
-  {
-    "name": "Gyandarshan HD (576p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png",
-    "category": "Education",
-    "url": "https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-263",
-    "order": 1297
-  },
-  {
-    "name": "Kite Victers (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/kj4OEsb.png",
-    "category": "Education",
-    "url": "https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-354",
-    "order": 1298
-  },
-  {
-    "name": "Vyas Channel (576p)",
-    "logo": "https://www.yupptv.com/seo_img/UGC_GEC_big.jpg",
-    "category": "Education",
-    "url": "https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-777",
-    "order": 1299
-  },
-  {
-    "name": "DD Kisan (1080p)",
-    "logo": "https://i.imgur.com/x56WJEa.png",
-    "category": "Education;Outdoor",
-    "url": "https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-161",
-    "order": 1300
-  },
-  {
-    "name": "DD Mizoram (576p)",
-    "logo": "https://i.imgur.com/I5zT1DG.png",
-    "category": "Culture;News",
-    "url": "https://fta.ektv.in/live/381/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-166",
-    "order": 1301
-  },
-  {
-    "name": "Food Food (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Food_Food.png",
-    "category": "Cooking;Lifestyle",
-    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-236",
-    "order": 1302
-  },
-  {
-    "name": "Hare Krsna Music (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_music.png",
-    "category": "Music;Religious",
-    "url": "https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-266",
-    "order": 1303
-  },
-  {
-    "name": "Indywood TV (720p)",
-    "logo": "https://i.ibb.co/jT3NCPp/logo-tv.png",
-    "category": "Movies;News",
-    "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-305",
-    "order": 1304
-  },
-  {
-    "name": "InWonder (1080p)",
-    "logo": "https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png",
-    "category": "Science",
-    "url": "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-311",
-    "order": 1305
-  },
-  {
-    "name": "JTBS Classic",
-    "logo": "https://jtbsclassic.dpdns.org/logo.png",
-    "category": "Culture;Religious",
-    "url": "https://jtbsclassic.dpdns.org/live.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-325",
-    "order": 1306
-  },
-  {
-    "name": "Sanskar TV (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSKAR/images/LOGO_HD/image.png",
-    "category": "Culture;Religious",
-    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-629",
-    "order": 1307
-  },
-  {
-    "name": "KCM India (1080p) [Geo-blocked]",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
-    "category": "Entertainment;Movies",
-    "url": "https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-347",
-    "order": 1308
-  },
-  {
-    "name": "MediBizTV (720p)",
-    "logo": "https://www.medibiztv.com/assets/logo-E76jcvP9.png",
-    "category": "Education;News;Science",
-    "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-403",
-    "order": 1309
-  },
-  {
-    "name": "Sansad TV 1 HD (1080p)",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png",
-    "category": "Legislative",
-    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-626",
-    "order": 1310
-  },
-  {
-    "name": "Sansad TV 2 (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540",
-    "category": "Legislative",
-    "url": "https://cdn.pishow.tv/ott/live/39/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-627",
-    "order": 1311
-  },
-  {
-    "name": "Sansad TV 2 HD (1080p)",
-    "logo": "https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540",
-    "category": "Legislative",
-    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-628",
-    "order": 1312
-  },
-  {
-    "name": "Shemaroo Filmi Gaane (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/0d5b07555b2d4415aa9f145273095ed7.png",
-    "category": "Movies;Music",
-    "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-637",
-    "order": 1313
-  },
-  {
-    "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
-    "category": "Travel",
-    "url": "https://deltatesttatasky.akamaized.net/out/i/968284.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-731",
-    "order": 1314
-  },
-  {
-    "name": "Travelxp HD (1080p) [Geo-blocked]",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
-    "category": "Travel",
-    "url": "https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-732",
-    "order": 1315
-  },
-  {
-    "name": "Unique TV (576p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
-    "category": "Entertainment;Kids",
-    "url": "https://fta.ektv.in/live/688/master.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-754",
-    "order": 1316
-  },
-  {
-    "name": "ZB Cinema (1080p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",
-    "category": "Classic;Movies",
-    "url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-790",
-    "order": 1317
-  },
-  {
-    "name": "Zee Cine Classic (1080p)",
-    "logo": "https://i.imgur.com/QCRhS1n.png",
-    "category": "Classic",
-    "url": "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-800",
-    "order": 1318
-  },
-  {
-    "name": "ZillarBarta News (720p)",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png",
-    "category": "Classic;News",
-    "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8",
-    "status": "ONLINE",
-    "is_pinned": false,
-    "id": "ch-1797652919092-817",
-    "order": 1319
-  },
-  {
     "name": "BTV Chottogram",
     "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidLOAmvdWLh79d_6x9I_3d8O754gHmTtyrpvK5yMPxr4F54rV2S-3LANS1BX4dvoQ1K1C7RZ8V8mgENMFLsPlR_czrknoFfVL79F9tRe4TKsPRk7ey_1GucmiE6b1Nws3XL9IPu3kqWj1qmtc1cR-XwSrRT1j08sH55orupxHxIZTJAk0NSP8e-EYajA/s1080/1000023430.png",
     "category": "General",
@@ -13197,7 +12267,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-2",
-    "order": 1320
+    "order": 1227
   },
   {
     "name": "Shangsad TV",
@@ -13207,7 +12277,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-3",
-    "order": 1321
+    "order": 1228
   },
   {
     "name": "RTV HD",
@@ -13217,7 +12287,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-5",
-    "order": 1322
+    "order": 1229
   },
   {
     "name": "EPTV HD",
@@ -13227,7 +12297,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-8",
-    "order": 1323
+    "order": 1230
   },
   {
     "name": "MyTV",
@@ -13237,7 +12307,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-11",
-    "order": 1324
+    "order": 1231
   },
   {
     "name": "ATN  Nerws",
@@ -13247,7 +12317,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-15",
-    "order": 1325
+    "order": 1232
   },
   {
     "name": "Al-Jazeera HD",
@@ -13257,7 +12327,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-16",
-    "order": 1326
+    "order": 1233
   },
   {
     "name": "News24 HD",
@@ -13267,7 +12337,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-21",
-    "order": 1327
+    "order": 1234
   },
   {
     "name": "SATV",
@@ -13277,7 +12347,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-30",
-    "order": 1328
+    "order": 1235
   },
   {
     "name": "GTV HD",
@@ -13287,7 +12357,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-31",
-    "order": 1329
+    "order": 1236
   },
   {
     "name": "Nexus Television",
@@ -13297,7 +12367,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-33",
-    "order": 1330
+    "order": 1237
   },
   {
     "name": "Deshi TV",
@@ -13307,7 +12377,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-35",
-    "order": 1331
+    "order": 1238
   },
   {
     "name": "Channel 9 HD",
@@ -13317,7 +12387,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-38",
-    "order": 1332
+    "order": 1239
   },
   {
     "name": "Duronto TV",
@@ -13327,7 +12397,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-41",
-    "order": 1333
+    "order": 1240
   },
   {
     "name": "KidsZone HD",
@@ -13337,7 +12407,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-42",
-    "order": 1334
+    "order": 1241
   },
   {
     "name": "Nagorik TV",
@@ -13347,7 +12417,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-43",
-    "order": 1335
+    "order": 1242
   },
   {
     "name": "Matribhumi TV HD",
@@ -13357,7 +12427,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-47",
-    "order": 1336
+    "order": 1243
   },
   {
     "name": "Movie  Bangla",
@@ -13367,7 +12437,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-48",
-    "order": 1337
+    "order": 1244
   },
   {
     "name": "Sami TV",
@@ -13377,7 +12447,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-49",
-    "order": 1338
+    "order": 1245
   },
   {
     "name": "G-Series",
@@ -13387,7 +12457,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-50",
-    "order": 1339
+    "order": 1246
   },
   {
     "name": "Al-Quran TV",
@@ -13397,7 +12467,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-53",
-    "order": 1340
+    "order": 1247
   },
   {
     "name": "Islam Channel Bangla",
@@ -13407,7 +12477,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-55",
-    "order": 1341
+    "order": 1248
   },
   {
     "name": "Peace TV",
@@ -13417,7 +12487,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-59",
-    "order": 1342
+    "order": 1249
   },
   {
     "name": "Iqraa TV HD",
@@ -13427,7 +12497,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-60",
-    "order": 1343
+    "order": 1250
   },
   {
     "name": "T-Sports HD",
@@ -13437,7 +12507,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-61",
-    "order": 1344
+    "order": 1251
   },
   {
     "name": "T Sports FHD+",
@@ -13447,7 +12517,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-62",
-    "order": 1345
+    "order": 1252
   },
   {
     "name": "A Sports HD",
@@ -13457,7 +12527,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-63",
-    "order": 1346
+    "order": 1253
   },
   {
     "name": "Sony Sports 1",
@@ -13467,7 +12537,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-65",
-    "order": 1347
+    "order": 1254
   },
   {
     "name": "Sony Sports 5",
@@ -13477,7 +12547,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-67",
-    "order": 1348
+    "order": 1255
   },
   {
     "name": "Aakash Aath",
@@ -13487,7 +12557,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-68",
-    "order": 1349
+    "order": 1256
   },
   {
     "name": "Dhoom Bangla",
@@ -13497,7 +12567,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-69",
-    "order": 1350
+    "order": 1257
   },
   {
     "name": "Zee Bangla Sonar In.",
@@ -13507,7 +12577,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-70",
-    "order": 1351
+    "order": 1258
   },
   {
     "name": "Colors Ban. Cinema",
@@ -13517,7 +12587,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-71",
-    "order": 1352
+    "order": 1259
   },
   {
     "name": "Sangeet  Bangla",
@@ -13527,7 +12597,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-74",
-    "order": 1353
+    "order": 1260
   },
   {
     "name": "Jalsha Movies",
@@ -13537,7 +12607,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-75",
-    "order": 1354
+    "order": 1261
   },
   {
     "name": "Enter10 Bangla",
@@ -13547,7 +12617,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-76",
-    "order": 1355
+    "order": 1262
   },
   {
     "name": "Colors Rishtey",
@@ -13557,7 +12627,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-79",
-    "order": 1356
+    "order": 1263
   },
   {
     "name": "And TV HD",
@@ -13567,7 +12637,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-81",
-    "order": 1357
+    "order": 1264
   },
   {
     "name": "Star Bharat",
@@ -13577,7 +12647,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-83",
-    "order": 1358
+    "order": 1265
   },
   {
     "name": "Epic Crimes",
@@ -13587,7 +12657,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-84",
-    "order": 1359
+    "order": 1266
   },
   {
     "name": "Shemaroo Umang",
@@ -13597,7 +12667,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-85",
-    "order": 1360
+    "order": 1267
   },
   {
     "name": "Sony TV (SET)",
@@ -13607,7 +12677,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-86",
-    "order": 1361
+    "order": 1268
   },
   {
     "name": "And Pictures",
@@ -13617,7 +12687,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-88",
-    "order": 1362
+    "order": 1269
   },
   {
     "name": "Zee Cinema",
@@ -13627,7 +12697,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-89",
-    "order": 1363
+    "order": 1270
   },
   {
     "name": "Star Gold",
@@ -13637,7 +12707,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-90",
-    "order": 1364
+    "order": 1271
   },
   {
     "name": "Colors Cineplex HD",
@@ -13647,7 +12717,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-91",
-    "order": 1365
+    "order": 1272
   },
   {
     "name": "AMC Anime",
@@ -13657,7 +12727,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-94",
-    "order": 1366
+    "order": 1273
   },
   {
     "name": "Animax HD",
@@ -13667,7 +12737,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-95",
-    "order": 1367
+    "order": 1274
   },
   {
     "name": "Epic Kids",
@@ -13677,7 +12747,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-97",
-    "order": 1368
+    "order": 1275
   },
   {
     "name": "Hooray Kids",
@@ -13687,7 +12757,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-98",
-    "order": 1369
+    "order": 1276
   },
   {
     "name": "CN HD+",
@@ -13697,7 +12767,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-99",
-    "order": 1370
+    "order": 1277
   },
   {
     "name": "Green Gold",
@@ -13707,7 +12777,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-101",
-    "order": 1371
+    "order": 1278
   },
   {
     "name": "MiniMax",
@@ -13717,7 +12787,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-103",
-    "order": 1372
+    "order": 1279
   },
   {
     "name": "Sony Yay HD",
@@ -13727,7 +12797,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-105",
-    "order": 1373
+    "order": 1280
   },
   {
     "name": "House of Crimes",
@@ -13737,7 +12807,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-109",
-    "order": 1374
+    "order": 1281
   },
   {
     "name": "Animal Planet Hindi",
@@ -13747,7 +12817,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-111",
-    "order": 1375
+    "order": 1282
   },
   {
     "name": "History TV18 Hindi",
@@ -13757,7 +12827,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-112",
-    "order": 1376
+    "order": 1283
   },
   {
     "name": "Sony BBC Earth",
@@ -13767,7 +12837,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-113",
-    "order": 1377
+    "order": 1284
   },
   {
     "name": "Zoom",
@@ -13777,7 +12847,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-114",
-    "order": 1378
+    "order": 1285
   },
   {
     "name": "YRF Music",
@@ -13787,7 +12857,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-115",
-    "order": 1379
+    "order": 1286
   },
   {
     "name": "Hindi Hits HD",
@@ -13797,7 +12867,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-119",
-    "order": 1380
+    "order": 1287
   },
   {
     "name": "MTV India",
@@ -13807,7 +12877,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-120",
-    "order": 1381
+    "order": 1288
   },
   {
     "name": "E24",
@@ -13817,7 +12887,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-121",
-    "order": 1382
+    "order": 1289
   },
   {
     "name": "Epic Music",
@@ -13827,7 +12897,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-122",
-    "order": 1383
+    "order": 1290
   },
   {
     "name": "Muisc India",
@@ -13837,7 +12907,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-123",
-    "order": 1384
+    "order": 1291
   },
   {
     "name": "XITE",
@@ -13847,7 +12917,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-124",
-    "order": 1385
+    "order": 1292
   },
   {
     "name": "AXN",
@@ -13857,7 +12927,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-126",
-    "order": 1386
+    "order": 1293
   },
   {
     "name": "MNX HD",
@@ -13867,7 +12937,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-127",
-    "order": 1387
+    "order": 1294
   },
   {
     "name": "MN+ HD",
@@ -13877,7 +12947,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-128",
-    "order": 1388
+    "order": 1295
   },
   {
     "name": "Ten Sports HD",
@@ -13887,7 +12957,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-132",
-    "order": 1389
+    "order": 1296
   },
   {
     "name": "Euro Sports HD",
@@ -13897,7 +12967,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-133",
-    "order": 1390
+    "order": 1297
   },
   {
     "name": "RealMadrid TV",
@@ -13907,7 +12977,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-135",
-    "order": 1391
+    "order": 1298
   },
   {
     "name": "Willow Sports",
@@ -13917,7 +12987,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-136",
-    "order": 1392
+    "order": 1299
   },
   {
     "name": "Bhojpuri Cinema",
@@ -13927,7 +12997,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-140",
-    "order": 1393
+    "order": 1300
   },
   {
     "name": "All Time Movies",
@@ -13937,7 +13007,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-141",
-    "order": 1394
+    "order": 1301
   },
   {
     "name": "The Movie Club IN",
@@ -13947,7 +13017,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-142",
-    "order": 1395
+    "order": 1302
   },
   {
     "name": "Movies",
@@ -13957,7 +13027,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-143",
-    "order": 1396
+    "order": 1303
   },
   {
     "name": "8XM",
@@ -13967,7 +13037,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-144",
-    "order": 1397
+    "order": 1304
   },
   {
     "name": "Joo Music",
@@ -13977,7 +13047,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-146",
-    "order": 1398
+    "order": 1305
   },
   {
     "name": "MH1 Music",
@@ -13987,7 +13057,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-147",
-    "order": 1399
+    "order": 1306
   },
   {
     "name": "DesheBideshe TV",
@@ -13997,7 +13067,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-150",
-    "order": 1400
+    "order": 1307
   },
   {
     "name": "NRB TV",
@@ -14007,7 +13077,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-151",
-    "order": 1401
+    "order": 1308
   },
   {
     "name": "JonmoBhumi TV",
@@ -14017,7 +13087,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-154",
-    "order": 1402
+    "order": 1309
   },
   {
     "name": "NTV UK",
@@ -14027,7 +13097,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-155",
-    "order": 1403
+    "order": 1310
   },
   {
     "name": "AmarBangla",
@@ -14037,7 +13107,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-156",
-    "order": 1404
+    "order": 1311
   },
   {
     "name": "Golden TV",
@@ -14047,7 +13117,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-157",
-    "order": 1405
+    "order": 1312
   },
   {
     "name": "MeTV",
@@ -14057,7 +13127,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-158",
-    "order": 1406
+    "order": 1313
   },
   {
     "name": "Doyel TV",
@@ -14067,7 +13137,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-159",
-    "order": 1407
+    "order": 1314
   },
   {
     "name": "Prime TV BD",
@@ -14077,7 +13147,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-161",
-    "order": 1408
+    "order": 1315
   },
   {
     "name": "Peace TV Urdu",
@@ -14087,7 +13157,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-164",
-    "order": 1409
+    "order": 1316
   },
   {
     "name": "Madani Channel",
@@ -14097,7 +13167,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-165",
-    "order": 1410
+    "order": 1317
   },
   {
     "name": "Iqraa 2",
@@ -14107,7 +13177,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-166",
-    "order": 1411
+    "order": 1318
   },
   {
     "name": "ARY QTV",
@@ -14117,7 +13187,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-169",
-    "order": 1412
+    "order": 1319
   },
   {
     "name": "Dangal HD",
@@ -14127,7 +13197,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-172",
-    "order": 1413
+    "order": 1320
   },
   {
     "name": "GREEN Ent. TV",
@@ -14137,7 +13207,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-173",
-    "order": 1414
+    "order": 1321
   },
   {
     "name": "ARY Digital HD",
@@ -14147,7 +13217,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-175",
-    "order": 1415
+    "order": 1322
   },
   {
     "name": "Cartoon Network UK",
@@ -14157,7 +13227,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-176",
-    "order": 1416
+    "order": 1323
   },
   {
     "name": "Disney Channel USA",
@@ -14167,7 +13237,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-177",
-    "order": 1417
+    "order": 1324
   },
   {
     "name": "Barbie Friends",
@@ -14177,7 +13247,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-178",
-    "order": 1418
+    "order": 1325
   },
   {
     "name": "NARUTO",
@@ -14187,7 +13257,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-179",
-    "order": 1419
+    "order": 1326
   },
   {
     "name": "Jungle Book",
@@ -14197,7 +13267,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-180",
-    "order": 1420
+    "order": 1327
   },
   {
     "name": "Mr. Bean Animation",
@@ -14207,7 +13277,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-181",
-    "order": 1421
+    "order": 1328
   },
   {
     "name": "SCIFI WORLD",
@@ -14217,7 +13287,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-183",
-    "order": 1422
+    "order": 1329
   },
   {
     "name": "Action Hollywood Movies",
@@ -14227,7 +13297,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-184",
-    "order": 1423
+    "order": 1330
   },
   {
     "name": "Sony Movies",
@@ -14237,7 +13307,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-185",
-    "order": 1424
+    "order": 1331
   },
   {
     "name": "TVRI Sports",
@@ -14247,7 +13317,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-186",
-    "order": 1425
+    "order": 1332
   },
   {
     "name": "TyC Sports",
@@ -14257,7 +13327,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-187",
-    "order": 1426
+    "order": 1333
   },
   {
     "name": "Xtream Sports",
@@ -14267,7 +13337,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-189",
-    "order": 1427
+    "order": 1334
   },
   {
     "name": "Bein Sports Xtra",
@@ -14277,7 +13347,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-190",
-    "order": 1428
+    "order": 1335
   },
   {
     "name": "W Sports",
@@ -14287,7 +13357,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-191",
-    "order": 1429
+    "order": 1336
   },
   {
     "name": "Telemundo Deportes",
@@ -14297,7 +13367,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-192",
-    "order": 1430
+    "order": 1337
   },
   {
     "name": "Alone by History",
@@ -14307,7 +13377,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-194",
-    "order": 1431
+    "order": 1338
   },
   {
     "name": "Nat Geo Wild",
@@ -14317,7 +13387,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-196",
-    "order": 1432
+    "order": 1339
   },
   {
     "name": "Investigation Discovery",
@@ -14327,7 +13397,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-197",
-    "order": 1433
+    "order": 1340
   },
   {
     "name": "BBC  Earth",
@@ -14337,7 +13407,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-199",
-    "order": 1434
+    "order": 1341
   },
   {
     "name": "NDTV 24x7",
@@ -14347,7 +13417,7 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-201",
-    "order": 1435
+    "order": 1342
   },
   {
     "name": "Ary News",
@@ -14357,6 +13427,936 @@
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797653047296-206",
+    "order": 1343
+  },
+  {
+    "name": "Cartoon Network (Pakistan)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+    "category": "Animation;Kids",
+    "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652887121-7",
+    "order": 1344
+  },
+  {
+    "name": "Mr Bean Animated (1080p)",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+    "category": "Animation;Kids",
+    "url": "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-420",
+    "order": 1345
+  },
+  {
+    "name": "Shin-chan (720p)",
+    "logo": "https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png",
+    "category": "Animation;Kids",
+    "url": "https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-642",
+    "order": 1346
+  },
+  {
+    "name": "Channel S (Bangladesh) (720p)",
+    "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
+    "category": "Culture",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652887121-8",
+    "order": 1347
+  },
+  {
+    "name": "Channel S (United Kingdom) (576p)",
+    "logo": "https://i.imgur.com/hJxFLvF.png",
+    "category": "Culture",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652887121-9",
+    "order": 1348
+  },
+  {
+    "name": "DD Bharati (720p)",
+    "logo": "https://i.imgur.com/4tfUIEo.png",
+    "category": "Culture",
+    "url": "https://cdn.pishow.tv/ott/live/10/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-150",
+    "order": 1349
+  },
+  {
+    "name": "DD Punjabi (504p)",
+    "logo": "https://dtil.tmsimg.com/assets/s142800_ld_h15_aa.png?lock=720x540",
+    "category": "Culture",
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-173",
+    "order": 1350
+  },
+  {
+    "name": "Hyder TV (720p)",
+    "logo": "https://i.imgur.com/reHjjRZ.png",
+    "category": "Culture",
+    "url": "https://cdn.live247stream.com/hyder/tv/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-288",
+    "order": 1351
+  },
+  {
+    "name": "Odisha TV (720p)",
+    "logo": "https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540",
+    "category": "Culture",
+    "url": "https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-507",
+    "order": 1352
+  },
+  {
+    "name": "Ekhon TV (1080p)",
+    "logo": "https://i.imgur.com/tRrDh6z.png",
+    "category": "Business",
+    "url": "https://tplay.live/out/bangladesh/ekhontv.index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652887121-14",
+    "order": 1353
+  },
+  {
+    "name": "CNBC Awaaz (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png",
+    "category": "Business",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-121",
+    "order": 1354
+  },
+  {
+    "name": "CNBC Bajar (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png",
+    "category": "Business",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-122",
+    "order": 1355
+  },
+  {
+    "name": "CNBC TV18 (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png",
+    "category": "Business",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-123",
+    "order": 1356
+  },
+  {
+    "name": "CNBC TV18 Prime HD (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime.png",
+    "category": "Business",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-124",
+    "order": 1357
+  },
+  {
+    "name": "ET Now (720p) [Geo-blocked]",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW/images/LOGO_HD/image.png",
+    "category": "Business",
+    "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etnow/etnow_master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-215",
+    "order": 1358
+  },
+  {
+    "name": "ET Now Swadesh (1080p) [Geo-blocked]",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW_SWADESH/images/LOGO_HD/image.png",
+    "category": "Business",
+    "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-216",
+    "order": 1359
+  },
+  {
+    "name": "NDTV Profit (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_PROFIT_PRIME/images/LOGO_HD/image.png",
+    "category": "Business",
+    "url": "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-439",
+    "order": 1360
+  },
+  {
+    "name": "Republic Business (576p) [Geo-blocked]",
+    "logo": "https://yt3.googleusercontent.com/Q1oCTccWVtIPxZA79uKM6Qnm4h3s0Jo1Ipx2FHldTh-u1RNGIMfQD6_VIfM8BYcAvP2We6ydRVE=s900-c-k-c0x00ffffff-no-rj",
+    "category": "Business",
+    "url": "https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-594",
+    "order": 1361
+  },
+  {
+    "name": "The Bonus (1080p)",
+    "logo": "https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg",
+    "category": "Business",
+    "url": "https://stream.ottlive.co.in/thebonus/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-714",
+    "order": 1362
+  },
+  {
+    "name": "Zee Business (1080p)",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png?lock=720x540",
+    "category": "Business",
+    "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-799",
+    "order": 1363
+  },
+  {
+    "name": "M3U World 4K (1080p)",
+    "logo": "https://i.imgur.com/9V6lrgV.png",
+    "category": "Documentary;Relax",
+    "url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652887121-18",
+    "order": 1364
+  },
+  {
+    "name": "Matribhumi TV (720p)",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",
+    "category": "Undefined",
+    "url": "http://live.playmax.live/matribhumi/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652887121-21",
+    "order": 1365
+  },
+  {
+    "name": "Astroscience (576p)",
+    "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/bvwquh.png",
+    "category": "Undefined",
+    "url": "https://yuppnimrestreammum.akamaized.net/181224/smil:astrotech.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-68",
+    "order": 1366
+  },
+  {
+    "name": "Calvary TV (576p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Calvary.png",
+    "category": "Undefined",
+    "url": "https://cdn.pishow.tv/ott/live/963/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-105",
+    "order": 1367
+  },
+  {
+    "name": "Disha TV (396p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Disha_tv.png",
+    "category": "Undefined",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-192",
+    "order": 1368
+  },
+  {
+    "name": "Fast1 (576p)",
+    "logo": "https://papaji.freetvindia.com/media/channels/fast1.png",
+    "category": "Undefined",
+    "url": "https://cdn.pishow.tv/ott/live/10008/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-232",
+    "order": 1369
+  },
+  {
+    "name": "HSTV (720p)",
+    "logo": "https://ibb.co/Ng5nkX6F",
+    "category": "Undefined",
+    "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-287",
+    "order": 1370
+  },
+  {
+    "name": "Mediavision TV (576i)",
+    "logo": "https://iptv.mediavisionlive.in/image/Media-Vision-TV.png",
+    "category": "Undefined",
+    "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-402",
+    "order": 1371
+  },
+  {
+    "name": "Prarthana Bhawan TV (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PRARTHANA_BHAWAN/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://fta.ektv.in/live/623/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-539",
+    "order": 1372
+  },
+  {
+    "name": "Prarthana Life (720p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Prarthana_Life.png",
+    "category": "Undefined",
+    "url": "https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-540",
+    "order": 1373
+  },
+  {
+    "name": "Pravasi Channel (1080p)",
+    "logo": "https://i.imgur.com/1dHarb7.png",
+    "category": "Undefined",
+    "url": "https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-544",
+    "order": 1374
+  },
+  {
+    "name": "Puthuyugam TV (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540",
+    "category": "Undefined",
+    "url": "https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-569",
+    "order": 1375
+  },
+  {
+    "name": "R Plus (1080p)",
+    "logo": "https://i.imgur.com/XUnWcZF.png",
+    "category": "Undefined",
+    "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-572",
+    "order": 1376
+  },
+  {
+    "name": "R Plus Gold (1080p)",
+    "logo": "https://i.imgur.com/dpI7XPC.png",
+    "category": "Undefined",
+    "url": "https://stream.ottlive.co.in/rplusgold/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-573",
+    "order": 1377
+  },
+  {
+    "name": "Raftaar Media (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAFTAAR_MEDIA/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://fta.ektv.in/live/306/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-575",
+    "order": 1378
+  },
+  {
+    "name": "Ramdhenu (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png?lock=720x540",
+    "category": "Undefined",
+    "url": "https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-586",
+    "order": 1379
+  },
+  {
+    "name": "Rang (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RANG/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://cdn.pishow.tv/ott/live/10017/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-587",
+    "order": 1380
+  },
+  {
+    "name": "Rengoni (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540",
+    "category": "Undefined",
+    "url": "https://fta.ektv.in/live/709/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-590",
+    "order": 1381
+  },
+  {
+    "name": "Rongeen TV (720p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Rongeen_TV.png",
+    "category": "Undefined",
+    "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-597",
+    "order": 1382
+  },
+  {
+    "name": "Saam TV (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAAM_TV/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://fta.ektv.in/live/650/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-601",
+    "order": 1383
+  },
+  {
+    "name": "Sai TV (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAI_TV/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://cdn.pishow.tv/ott/live/1235/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-612",
+    "order": 1384
+  },
+  {
+    "name": "Santvani Channel (720p)",
+    "logo": "https://dtil.tmsimg.com/assets/s143763_ld_h15_aa.png?lock=720x540",
+    "category": "Undefined",
+    "url": "https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-630",
+    "order": 1385
+  },
+  {
+    "name": "Sarv Dharm Sangam (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SARV_DHARAM_SANGAM/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sarvdharmsangam/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-631",
+    "order": 1386
+  },
+  {
+    "name": "Sharnam TV (576p)",
+    "logo": "https://papaji.freetvindia.com/media/channels/SarnamTV.png",
+    "category": "Undefined",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sharanamtv/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-635",
+    "order": 1387
+  },
+  {
+    "name": "Shekinah TV (576p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Shekinah.png",
+    "category": "Undefined",
+    "url": "https://cdn.pishow.tv/ott/live/447/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-636",
+    "order": 1388
+  },
+  {
+    "name": "Shemaroo Marathi Bana (720p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-639",
+    "order": 1389
+  },
+  {
+    "name": "Shubh TV (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHUBH_TV/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://d2g1vdc6ozl2o8.cloudfront.net/out/v1/0a0dc7d7911b4fddbb4dfc963fdd4b9e/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-647",
+    "order": 1390
+  },
+  {
+    "name": "Sristi TV (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png",
+    "category": "Undefined",
+    "url": "https://stream.ottlive.co.in/sristitv/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-665",
+    "order": 1391
+  },
+  {
+    "name": "Taaza TV (720p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taaza_TV.png",
+    "category": "Undefined",
+    "url": "https://live.we2live.in/taazatv/live/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-700",
+    "order": 1392
+  },
+  {
+    "name": "Tamilan TV (576p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png",
+    "category": "Undefined",
+    "url": "https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-703",
+    "order": 1393
+  },
+  {
+    "name": "TamilVision-TV (1080p)",
+    "logo": "https://i.imgur.com/DodsLuW.png",
+    "category": "Undefined",
+    "url": "https://live.cmr24.fm/TVI/HD/chunks.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-704",
+    "order": 1394
+  },
+  {
+    "name": "Tehzeeb TV (720p)",
+    "logo": "https://i.imgur.com/PCVOdup.png",
+    "category": "Undefined",
+    "url": "https://cdn.pishow.tv/ott/live/239/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-708",
+    "order": 1395
+  },
+  {
+    "name": "The Q India (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/s144002_ld_h15_aa.png?lock=720x540",
+    "category": "Undefined",
+    "url": "http://103.175.73.12:8080/live/25/25_0.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-719",
+    "order": 1396
+  },
+  {
+    "name": "Thendral TV (576p)",
+    "logo": "https://i.imgur.com/kQK80gB.png",
+    "category": "Undefined",
+    "url": "https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-722",
+    "order": 1397
+  },
+  {
+    "name": "Total TV Haryana (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TOTAL_TV/images/LOGO_HD/image.png",
+    "category": "Undefined",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/4836fb71b5764f70ab1f3815e0295dfd/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-730",
+    "order": 1398
+  },
+  {
+    "name": "TV 100 (India) (576p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TV_100.png",
+    "category": "Undefined",
+    "url": "https://fta.ektv.in/live/310/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-748",
+    "order": 1399
+  },
+  {
+    "name": "U Bangla (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png",
+    "category": "Undefined",
+    "url": "https://stream.ottlive.co.in/ubangla/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-752",
+    "order": 1400
+  },
+  {
+    "name": "Andy Haryana (576p)",
+    "logo": "https://i.imgur.com/rmCBD3e.png",
+    "category": "Culture;Music",
+    "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-49",
+    "order": 1401
+  },
+  {
+    "name": "Animax Asia India (1080p) [Geo-blocked]",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png",
+    "category": "Animation",
+    "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-51",
+    "order": 1402
+  },
+  {
+    "name": "Ayush Next Communication Network (576p)",
+    "logo": "https://i.imgur.com/g68oamL.jpeg",
+    "category": "Lifestyle",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-71",
+    "order": 1403
+  },
+  {
+    "name": "Ayush TV (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/s142692_ld_h15_aa.png?lock=720x540",
+    "category": "Lifestyle",
+    "url": "http://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-72",
+    "order": 1404
+  },
+  {
+    "name": "CVR Health (576p)",
+    "logo": "https://i.imgur.com/bCyW32I.png",
+    "category": "Lifestyle",
+    "url": "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-138",
+    "order": 1405
+  },
+  {
+    "name": "ETV Life (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_LIFE/images/LOGO_HD/image.png",
+    "category": "Lifestyle",
+    "url": "https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_LIFE_H264-5_cloud_in/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-223",
+    "order": 1406
+  },
+  {
+    "name": "FashionTV (India) (576p)",
+    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png",
+    "category": "Lifestyle",
+    "url": "https://fta.ektv.in/live/144/144_0.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-231",
+    "order": 1407
+  },
+  {
+    "name": "INFAST (1080p)",
+    "logo": "https://i.imgur.com/VwAMqA7.png",
+    "category": "Lifestyle",
+    "url": "https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-307",
+    "order": 1408
+  },
+  {
+    "name": "Kappa TV (576p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Kappa_TV.png",
+    "category": "Lifestyle",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-340",
+    "order": 1409
+  },
+  {
+    "name": "NDTV Good Times (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png",
+    "category": "Lifestyle",
+    "url": "https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-435",
+    "order": 1410
+  },
+  {
+    "name": "BT TV (720p)",
+    "logo": "https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png",
+    "category": "Business;News",
+    "url": "https://feeds.intoday.in/bttv/itgd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-101",
+    "order": 1411
+  },
+  {
+    "name": "BVG (576p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/BVG.png",
+    "category": "Education",
+    "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-103",
+    "order": 1412
+  },
+  {
+    "name": "Gyandarshan (720p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png",
+    "category": "Education",
+    "url": "https://cdn.pishow.tv/ott/live/14/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-262",
+    "order": 1413
+  },
+  {
+    "name": "Gyandarshan HD (576p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png",
+    "category": "Education",
+    "url": "https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-263",
+    "order": 1414
+  },
+  {
+    "name": "Kite Victers (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/kj4OEsb.png",
+    "category": "Education",
+    "url": "https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-354",
+    "order": 1415
+  },
+  {
+    "name": "Vyas Channel (576p)",
+    "logo": "https://www.yupptv.com/seo_img/UGC_GEC_big.jpg",
+    "category": "Education",
+    "url": "https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-777",
+    "order": 1416
+  },
+  {
+    "name": "DD Kisan (1080p)",
+    "logo": "https://i.imgur.com/x56WJEa.png",
+    "category": "Education;Outdoor",
+    "url": "https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-161",
+    "order": 1417
+  },
+  {
+    "name": "DD Mizoram (576p)",
+    "logo": "https://i.imgur.com/I5zT1DG.png",
+    "category": "Culture;News",
+    "url": "https://fta.ektv.in/live/381/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-166",
+    "order": 1418
+  },
+  {
+    "name": "Food Food (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Food_Food.png",
+    "category": "Cooking;Lifestyle",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-236",
+    "order": 1419
+  },
+  {
+    "name": "Hare Krsna Music (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_music.png",
+    "category": "Music;Religious",
+    "url": "https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-266",
+    "order": 1420
+  },
+  {
+    "name": "Indywood TV (720p)",
+    "logo": "https://i.ibb.co/jT3NCPp/logo-tv.png",
+    "category": "Movies;News",
+    "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-305",
+    "order": 1421
+  },
+  {
+    "name": "InWonder (1080p)",
+    "logo": "https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png",
+    "category": "Science",
+    "url": "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-311",
+    "order": 1422
+  },
+  {
+    "name": "JTBS Classic",
+    "logo": "https://jtbsclassic.dpdns.org/logo.png",
+    "category": "Culture;Religious",
+    "url": "https://jtbsclassic.dpdns.org/live.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-325",
+    "order": 1423
+  },
+  {
+    "name": "Sanskar TV (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSKAR/images/LOGO_HD/image.png",
+    "category": "Culture;Religious",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-629",
+    "order": 1424
+  },
+  {
+    "name": "KCM India (1080p) [Geo-blocked]",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+    "category": "Entertainment;Movies",
+    "url": "https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-347",
+    "order": 1425
+  },
+  {
+    "name": "MediBizTV (720p)",
+    "logo": "https://www.medibiztv.com/assets/logo-E76jcvP9.png",
+    "category": "Education;News;Science",
+    "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-403",
+    "order": 1426
+  },
+  {
+    "name": "Sansad TV 1 HD (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png",
+    "category": "Legislative",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-626",
+    "order": 1427
+  },
+  {
+    "name": "Sansad TV 2 (576p)",
+    "logo": "https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540",
+    "category": "Legislative",
+    "url": "https://cdn.pishow.tv/ott/live/39/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-627",
+    "order": 1428
+  },
+  {
+    "name": "Sansad TV 2 HD (1080p)",
+    "logo": "https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540",
+    "category": "Legislative",
+    "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-628",
+    "order": 1429
+  },
+  {
+    "name": "Shemaroo Filmi Gaane (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/0d5b07555b2d4415aa9f145273095ed7.png",
+    "category": "Movies;Music",
+    "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-637",
+    "order": 1430
+  },
+  {
+    "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
+    "category": "Travel",
+    "url": "https://deltatesttatasky.akamaized.net/out/i/968284.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-731",
+    "order": 1431
+  },
+  {
+    "name": "Travelxp HD (1080p) [Geo-blocked]",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
+    "category": "Travel",
+    "url": "https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-732",
+    "order": 1432
+  },
+  {
+    "name": "Unique TV (576p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
+    "category": "Entertainment;Kids",
+    "url": "https://fta.ektv.in/live/688/master.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-754",
+    "order": 1433
+  },
+  {
+    "name": "ZB Cinema (1080p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",
+    "category": "Classic;Movies",
+    "url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-790",
+    "order": 1434
+  },
+  {
+    "name": "Zee Cine Classic (1080p)",
+    "logo": "https://i.imgur.com/QCRhS1n.png",
+    "category": "Classic",
+    "url": "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-800",
+    "order": 1435
+  },
+  {
+    "name": "ZillarBarta News (720p)",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png",
+    "category": "Classic;News",
+    "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652919092-817",
     "order": 1436
   }
 ]
