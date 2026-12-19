@@ -27,12 +27,12 @@
     "savedAt": "2026-12-19T03:50:52.476Z"
   },
   {
-    "name": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u",
+    "name": "aynaott",
     "url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u",
     "format": "M3U Playlist",
     "channelCount": 235,
     "active": true,
     "id": "pl-1796130771450",
-    "savedAt": "2026-12-19T03:46:36.244Z"
+    "savedAt": "2026-12-19T03:54:08.396Z"
   }
 ]
