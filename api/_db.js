@@ -310,8 +310,19 @@ async function deleteChannel(id) {
 /**
  * Bulk import channels (replaces entire list). Persists to GitHub.
  * Automatically deduplicates channels by normalized name or URL.
+ *
+ * options.preserveExisting (playlist Refresh, 2026-12-19 fix):
+ * persist the list EXACTLY as given — no dedup deletion of
+ * existing channels (shared-URL / same-name entries survive)
+ * and no order renumbering. Refresh already matched/merged
+ * safely in api/playlist.js; deduping here was deleting
+ * existing channels and destroying curated order.
  */
-async function importChannels(newChannels) {
+async function importChannels(newChannels, options) {
+  if (options && options.preserveExisting) {
+    await persistChannels(newChannels, `Playlist refresh: ${newChannels.length} channels`);
+    return true;
+  }
   if (Array.isArray(newChannels)) {
     const seenNames = new Set();
     const seenUrls = new Set();

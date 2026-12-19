@@ -148,6 +148,110 @@ function parseUniversal(content, defaultName = 'Live Channel') {
   return { format: 'Unknown', channels: [] };
 }
 
+// ── Refresh safety helpers (2026-12-19 corruption fix) ────
+// Matching-only name normalisation: lowercase, trim, collapse
+// spaces, strip trailing HD/SD/FHD/4K quality suffixes.
+function normalizeChannelName(name) {
+  let n = String(name || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  let prev;
+  do {
+    prev = n;
+    n = n.replace(/[\s\-_|\[(]*(fhd|uhd|hd|sd|4k)[\s\-_|\])]*$/, '').trim();
+  } while (n && n !== prev);
+  return n || String(name || '').trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+// Matching-only URL normalisation: trim, drop nocache param,
+// lowercase scheme + host (path/query stay case-sensitive).
+function normalizeStreamUrl(url) {
+  const clean = String(url || '')
+    .replace(/([?&])nocache=\d+(&|$)/, '$1').replace(/[?&]$/, '').trim();
+  return clean.replace(/^([a-z][a-z0-9+.-]*):\/\/([^/?#]+)/i,
+    (m, scheme, host) => scheme.toLowerCase() + '://' + host.toLowerCase())
+    .replace(/\/$/, '');
+}
+
+// NEVER_TOUCH: T Sports* / Btv HD, plus any existing FTPBD link.
+function isNeverTouchName(name) {
+  const raw = String(name || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  return raw.startsWith('t sports') || raw === 'btv hd';
+}
+function isProtectedChannel(ch) {
+  return isNeverTouchName(ch && ch.name) ||
+    String((ch && ch.url) || '').toLowerCase().includes('live.ftpbdlive.com');
+}
+
+// Auto-categorise a genuinely NEW channel by READING ITS NAME
+// (Kauser, 2026-12-19: "নতুন চ্যানেল এড হলে অটো ক্যাটাগরি হয়ে যাবে").
+// Name keywords/brands first; playlist group-title only as a
+// fallback when the name says nothing. Existing channels are
+// never re-categorised by Refresh/import.
+const CATEGORY_ORDER = ['Sports','Bangla','News','English','Hindi','Movies',
+  'Entertainment','Documentary','Music','Religious','Urdu','General','Kids','Anime'];
+function guessCategory(incoming) {
+  const group = String(incoming.category || '').trim().toLowerCase();
+  const name  = String(incoming.name || '').trim().toLowerCase();
+  const rules = [
+    ['Anime',         /\banime\b|hidive|crunchyroll/],
+    ['Kids',          /\b(kids?|cartoon|children|junior)\b|cartoon network|disney|nickelodeon|\bnick\b|pogo|sonic|moonbug|baby ?tv/],
+    ['Religious',     /\b(religious|islam\w*|quran|madani|sunnah|makkah|medina|deen|azan|iqra|peace tv|eman|taqbeer)\b/],
+    ['Sports',        /\b(sports?|cricket|football|soccer|bein|espn|eurosport|willow|tsn|wwe|golf|tennis|fifa|olympic)\b|star sports|sony sports|sony ten|ptv sports|t sports|tnt sport|sky sports|dd sports|unite8|thepapare/],
+    ['News',          /\b(news|sangbad|khobor|al jazeera|cnn|bbc news|sky news|somoy|jamuna|ekattor|dbc|independent tv|channel 24|news24|france 24|dw news|cgtn|voa|voice of america|trt world|wion|india today|republic|bloomberg|cnbc|fox news|msnbc)\b/],
+    ['Documentary',   /\b(documentary|discovery|nat geo|national geographic|history|animal planet|travelxp|travel channel|wild)\b/],
+    ['Movies',        /\b(movies?|cinema|films?|hbo|star movies|star gold|zee cinema|sony pix|sony max|jalsha movies|goldmines|b4u kadak|& ?pictures|and pictures)\b/],
+    ['Music',         /\b(music|gaan|songs?|mtv|9xm|sangeet|mastiii|b4u music|zoom)\b/],
+    ['Bangla',        /\b(bangla|bengali|bangladesh|bangladeshi|bd|zee bangla|star jalsha|colors bangla|atn|ntv|rtv|banglavision|deepto|maasranga|ekushey|boishakhi|mohona|sa tv|channel i|btv|gazi|somoy|jamuna|ekattor|dbc|independent|desh tv|bijoy|ananda tv|asian tv|global tv|green tv|nexus|prime tv|sun bangla|sony aath|enter ?10 bangla|kolkata|dd bangla)\b/],
+    ['Hindi',         /\b(hindi|star plus|zee tv|colors|sony sab|sony set|& ?tv|and tv|dangal|dhinchaak|dhamaal|shemaroo|manoranjan|taaza|theq|hi ?dost)\b/],
+    ['Urdu',          /\b(urdu|hum tv|hum sitary|geo|ary)\b/],
+    ['English',       /\benglish\b/],
+    ['Entertainment', /\b(entertainment|drama|serial|comedy central|bravo|syfy|tbs|laff|axn|srk)\b/]
+  ];
+  for (const [category, re] of rules) if (re.test(name)) return category;
+  for (const [category, re] of rules) if (group && re.test(group)) return category;
+  return 'General';
+}
+
+// Insert ONE new channel at its category's A-Z position.
+// Pinned block stays first; Kids block stays before Anime;
+// Anime stays last. Existing channels keep category/order
+// values except the integer shift after the insertion point.
+function insertChannelAZ(existing, ch) {
+  const catIdx = CATEGORY_ORDER.indexOf(ch.category);
+  let pos = existing.length;
+  for (let i = 0; i < existing.length; i++) {
+    const e = existing[i];
+    if (e.is_pinned) continue;
+    const eIdx = CATEGORY_ORDER.indexOf(e.category);
+    if (eIdx > catIdx) { pos = i; break; }
+    if (eIdx === catIdx &&
+        String(e.name).toLowerCase() > String(ch.name).toLowerCase()) { pos = i; break; }
+  }
+  insertNewChannels(existing, [ch], pos);
+}
+
+function isKidsOrAnimeCategory(category) {
+  return /kid|cartoon|children|anime/.test(String(category || '').toLowerCase());
+}
+function isAnimeCategory(category) {
+  return /anime/.test(String(category || '').toLowerCase());
+}
+
+// Insert new channels at insertIndex of the order-sorted list.
+// Only channels at/after the insertion point shift their order
+// (by the number inserted); earlier orders stay exactly as-is.
+function insertNewChannels(existing, newChannels, insertIndex) {
+  if (!newChannels.length) return;
+  const maxOrder = existing.reduce((m, c) => Math.max(m, Number(c.order) || 0), 0);
+  const baseOrder = insertIndex < existing.length
+    ? (Number(existing[insertIndex].order) || maxOrder + 1)
+    : maxOrder + 1;
+  for (let i = insertIndex; i < existing.length; i++) {
+    existing[i].order = (Number(existing[i].order) || baseOrder) + newChannels.length;
+  }
+  newChannels.forEach((ch, i) => { ch.order = baseOrder + i; });
+  existing.splice(insertIndex, 0, ...newChannels);
+}
+
 module.exports = async (req, res) => {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
@@ -282,54 +386,116 @@ module.exports = async (req, res) => {
           });
         }
 
-        const existing = await db.getChannels();
+        // Refresh NEVER deletes existing channels and NEVER
+        // reorders/re-categorises them: a matched channel only
+        // gets its stream URL updated, everything else (order,
+        // category, is_pinned, use_proxy, logo, id) is preserved.
+        const existing = (await db.getChannels())
+          .slice()
+          .sort((a, b) => (Number(a.order) || 0) - (Number(b.order) || 0));
         let updatedCount = 0;
         let addedCount = 0;
+        const newChannels = [];
+
+        // Index existing channels for matching. First entry in
+        // order wins when the DB already holds name/URL variants.
+        const byName = new Map();
+        const byUrl = new Map();
+        const urlOwners = new Map(); // normalised URL -> [channels]
+        for (const ch of existing) {
+          const nName = normalizeChannelName(ch.name);
+          if (nName && !byName.has(nName)) byName.set(nName, ch);
+          const nUrl = normalizeStreamUrl(ch.url);
+          if (nUrl) {
+            if (!byUrl.has(nUrl)) byUrl.set(nUrl, ch);
+            if (!urlOwners.has(nUrl)) urlOwners.set(nUrl, []);
+            urlOwners.get(nUrl).push(ch);
+          }
+        }
+
+        // Playlist-internal duplicates: keep first occurrence only.
+        const seenIncomingNames = new Set();
+        const seenIncomingUrls = new Set();
 
         for (const incoming of parsed.channels) {
           if (!incoming.url) continue;
           const incomingCleanUrl = (incoming.url || '').replace(/([?&])nocache=\d+(&|$)/, '$1').replace(/[?&]$/, '').trim();
-          const normIncomingName = (incoming.name || '').trim().toLowerCase();
-          if (!normIncomingName) continue;
+          const normIncomingName = normalizeChannelName(incoming.name);
+          const normIncomingUrl = normalizeStreamUrl(incomingCleanUrl);
+          if (!normIncomingName || !normIncomingUrl) continue;
+          if (seenIncomingNames.has(normIncomingName) || seenIncomingUrls.has(normIncomingUrl)) continue;
+          seenIncomingNames.add(normIncomingName);
+          seenIncomingUrls.add(normIncomingUrl);
 
-          // STRICT MATCH BY NAME ONLY — NEVER match across different channel names by URL!
-          // Matching by URL was causing Channel A's logo and Channel B's link to cross-contaminate.
-          const match = existing.find(c => (c.name || '').trim().toLowerCase() === normIncomingName);
+          // NEVER_TOUCH by incoming name: never update, never add.
+          if (isNeverTouchName(incoming.name)) continue;
+
+          // Match by normalised name first; fall back to normalised
+          // URL only when exactly one existing channel owns it
+          // (ambiguous URL = already present, do not touch/add).
+          let match = byName.get(normIncomingName) || null;
+          if (!match && urlOwners.has(normIncomingUrl)) {
+            const owners = urlOwners.get(normIncomingUrl);
+            if (owners.length !== 1) continue;
+            match = owners[0];
+          }
 
           if (match) {
-            // If admin set manual_override on this channel, protect it from automated playlist overwrites
-            if (match.manual_override) continue;
+            // Protected (FTPBD / T Sports / Btv HD) and manually
+            // overridden channels are skipped entirely.
+            if (isProtectedChannel(match) || match.manual_override) continue;
 
-            // Update stream URL safely
-            if (incomingCleanUrl && match.url !== incomingCleanUrl) {
+            // Never create a duplicate URL: if another existing
+            // channel already owns the incoming URL, skip update.
+            const owner = byUrl.get(normIncomingUrl);
+            if (owner && owner !== match) continue;
+
+            // ONLY the stream URL changes. direct_url follows only
+            // when it was mirroring the old url exactly.
+            if (match.url !== incomingCleanUrl) {
+              if (match.direct_url &&
+                  normalizeStreamUrl(match.direct_url) === normalizeStreamUrl(match.url)) {
+                match.direct_url = incomingCleanUrl;
+              }
+              const oldNormUrl = normalizeStreamUrl(match.url);
               match.url = incomingCleanUrl;
+              if (byUrl.get(oldNormUrl) === match) byUrl.delete(oldNormUrl);
+              byUrl.set(normIncomingUrl, match);
               updatedCount++;
             }
-            // Update logo ONLY if incoming has a valid logo and existing is missing or from the same channel
-            if (incoming.logo && (!match.logo || match.logo.includes('placeholder'))) {
-              match.logo = incoming.logo;
-            }
-            if (incoming.category && (!match.category || match.category === 'General')) {
-              match.category = incoming.category;
-            }
-            // Preserve existing status and manual_override
           } else {
-            // Genuinely new channel
-            existing.push({
-              id: 'ch-' + Date.now() + '-' + addedCount,
-              name: incoming.name || 'Channel ' + (existing.length + 1),
+            // Genuinely new channel. Collected first, inserted
+            // before the Kids/Anime block below (never appended
+            // after it). Category is guessed, never raw group-title.
+            const category = guessCategory(incoming);
+            newChannels.push({
+              id: 'ch-' + Date.now() + '-' + addedCount + '-' + Math.random().toString(36).substr(2, 4),
+              name: String(incoming.name || '').trim() || 'Channel ' + (existing.length + addedCount + 1),
               url: incomingCleanUrl,
               logo: incoming.logo || '',
-              category: incoming.category || 'General',
-              order: existing.length + 1,
+              category,
+              order: 0, // assigned by insertNewChannels below
               status: incoming.status || 'ONLINE',
-              is_pinned: false
+              is_pinned: false,
+              manual_override: false,
+              use_proxy: incomingCleanUrl.includes('103.151.60.162:2122'),
+              proxy_referer: null,
+              proxy_user_agent: null
             });
             addedCount++;
           }
         }
 
-        await db.importChannels(existing);
+        // Insert each new channel at its auto-category A-Z
+        // position (pinned first, Kids bottom, Anime last).
+        newChannels.sort((a, b) =>
+          CATEGORY_ORDER.indexOf(a.category) - CATEGORY_ORDER.indexOf(b.category) ||
+          String(a.name).toLowerCase().localeCompare(String(b.name).toLowerCase()));
+        for (const ch of newChannels) insertChannelAZ(existing, ch);
+
+        // preserveExisting: persist exactly as-is — no dedup
+        // deletion, no order renumbering (see _db.js).
+        await db.importChannels(existing, { preserveExisting: true });
 
         // Update playlist in registry
         try {
@@ -364,24 +530,45 @@ module.exports = async (req, res) => {
         });
       }
 
-      // Assign IDs and order, then bulk commit to GitHub once
+      // Auto-categorise every imported channel by name
+      // (Kauser 2026-12-19), then bulk commit to GitHub once.
       const toImport = parsed.channels.map((ch, i) => ({
         ...ch,
         id: 'ch-' + Date.now() + '-' + i,
+        category: guessCategory(ch),
         order: i + 1,
         status: ch.status || 'ONLINE',
-        is_pinned: ch.is_pinned || false
+        is_pinned: ch.is_pinned || false,
+        use_proxy: ch.use_proxy || String(ch.url || '').includes('103.151.60.162:2122')
       }));
 
       let finalList = toImport;
       if (!replaceExisting) {
+        // Append import behaves like Refresh for new channels:
+        // duplicates (normalised name/URL) and protected
+        // entries are skipped, existing order/category never
+        // change, new channels land at category A-Z position.
         const existing = await db.getChannels();
-        const startOrder = existing.length;
-        const appended = toImport.map((ch, i) => ({ ...ch, order: startOrder + i + 1 }));
-        finalList = [...existing, ...appended];
+        const seenNames = new Set(existing.map(c => normalizeChannelName(c.name)));
+        const seenUrls = new Set(existing.map(c => normalizeStreamUrl(c.url)));
+        for (const ch of toImport) {
+          const nName = normalizeChannelName(ch.name);
+          const nUrl = normalizeStreamUrl(ch.url);
+          if (!nUrl || seenNames.has(nName) || seenUrls.has(nUrl)) continue;
+          if (isProtectedChannel(ch)) continue;
+          seenNames.add(nName); seenUrls.add(nUrl);
+          insertChannelAZ(existing, ch);
+        }
+        finalList = existing;
+      } else {
+        finalList.sort((a, b) =>
+          (b.is_pinned ? 1 : 0) - (a.is_pinned ? 1 : 0) ||
+          CATEGORY_ORDER.indexOf(a.category) - CATEGORY_ORDER.indexOf(b.category) ||
+          String(a.name).toLowerCase().localeCompare(String(b.name).toLowerCase()));
+        finalList.forEach((ch, i) => { ch.order = i + 1; });
       }
 
-      await db.importChannels(finalList);
+      await db.importChannels(finalList, replaceExisting ? {} : { preserveExisting: true });
       const count = toImport.length;
 
       // Also persist to playlists registry
