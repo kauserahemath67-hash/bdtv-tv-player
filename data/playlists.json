@@ -1,5 +1,14 @@
 [
   {
+    "name": "test_playlist",
+    "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/test_playlist.m3u",
+    "format": "M3U Playlist",
+    "channelCount": 207,
+    "active": true,
+    "id": "pl-1797653050338",
+    "savedAt": "2026-12-19T04:04:10.338Z"
+  },
+  {
     "name": "Sports",
     "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/ottpl_sm.m3u",
     "format": "M3U Playlist",
