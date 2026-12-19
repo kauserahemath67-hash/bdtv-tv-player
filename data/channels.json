@@ -3668,5 +3668,25 @@
     "is_pinned": false,
     "id": "ch-1797652520928-70",
     "order": 367
+  },
+  {
+    "name": "Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27",
+    "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
+    "category": "Cricket",
+    "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652564233-0",
+    "order": 368
+  },
+  {
+    "name": "World Championship Endurance Race - Match - FEI Endurance World Championships 2026",
+    "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797417147540x302.jpg",
+    "category": "Equestrian Sports",
+    "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652564233-1",
+    "order": 369
   }
 ]
