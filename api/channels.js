@@ -159,6 +159,10 @@ module.exports = async (req, res) => {
           // App direct play: raw stream URL for every channel, including
           // panel channels, so the app can play directly without proxy.
           direct_url: c.url,
+          // Panel 2122 stream id (null for non-panel) so the app can mint
+          // its own panel session token and play direct (stored token in
+          // direct_url is bound to the bot's network and 403s on phones).
+          panel_id: (() => { const m = String(c.url || '').match(/103\.151\.60\.162:2122\/play\/([^/]+)\//); return m ? m[1] : null; })(),
           headers: headers
         };
 
