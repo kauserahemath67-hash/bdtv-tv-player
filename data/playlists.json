@@ -1,14 +1,5 @@
 [
   {
-    "name": "Tapmad sm",
-    "url": "https://raw.githubusercontent.com/sm-monirulislam/Tapmad_Auto_Update_Playlist/refs/heads/main/tapmad_sm.m3u",
-    "format": "M3U Playlist",
-    "channelCount": 2,
-    "active": true,
-    "id": "pl-1797652567510",
-    "savedAt": "2026-12-19T03:56:12.574Z"
-  },
-  {
     "name": "https://raw.githubusercontent.com/kauserahamed424-debug/HDTV/main/playlists/live.m3u",
     "url": "https://raw.githubusercontent.com/kauserahamed424-debug/HDTV/main/playlists/live.m3u",
     "format": "M3U Playlist",
