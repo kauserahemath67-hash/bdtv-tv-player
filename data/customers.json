@@ -47,11 +47,11 @@
     "channels_enabled": true,
     "plan": "VIP",
     "starts_at": "2026-11-20",
-    "expires_at": "2026-12-03",
+    "expires_at": "2027-01-18",
     "payment_status": "PAID",
     "transaction_reference": "",
     "createdAt": "2026-11-03T14:09:51.373Z",
-    "updatedAt": "2026-11-20T09:03:44.061Z"
+    "updatedAt": "2026-12-19T06:59:36.763Z"
   },
   {
     "id": "cust-1793125203845",
