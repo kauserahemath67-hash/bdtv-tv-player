@@ -12858,5 +12858,335 @@
     "is_pinned": false,
     "id": "ch-1797652919092-817",
     "order": 1286
+  },
+  {
+    "name": "Ten Cricket HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-0",
+    "order": 1287
+  },
+  {
+    "name": "Sony Sports Ten 5 HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-1",
+    "order": 1288
+  },
+  {
+    "name": "Sony Sports Ten 2 HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_92ae3e1f9f72a23d7435dc75a32c98bf_goplay_thumbnail_0002_sony_sports_ten_2_hd.jpg",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-2",
+    "order": 1289
+  },
+  {
+    "name": "Sony Sports Ten 1 HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_af6fa94170db0440e5fb2e94d8e78ad2_goplay_thumbnail1.jpg",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-3",
+    "order": 1290
+  },
+  {
+    "name": "Euro Sport HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a4ea42a165b75f1bdc41852e20ebe446_goplay_euro_sports_hd.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-4",
+    "order": 1291
+  },
+  {
+    "name": "Star News HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_ac1c088b56d992a6644ceaf52c85037e_goplay_star_news_bangladesh_logo.webp",
+    "category": "General",
+    "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=star_news&sm=.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-5",
+    "order": 1292
+  },
+  {
+    "name": "KBS World",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_2451ada72fcf1bd5a847a83c3a3ae860_goplay_thumbnail_1.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-6",
+    "order": 1293
+  },
+  {
+    "name": "NHK World",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_a2f575cc18fd04612c17abb908b14a6c_goplay_nhk_world.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/nhk_world.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-7",
+    "order": 1294
+  },
+  {
+    "name": "CNA",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_d059425e25c48416a4c968db0c9b02c6_goplay_cna_new_logosvg.webp",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-8",
+    "order": 1295
+  },
+  {
+    "name": "Euro News",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_6cbab33ce2fd023aa84a1eefec8013c7_goplay_euro_news.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_news.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-14",
+    "order": 1296
+  },
+  {
+    "name": "TV5 Monde",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9250dd584e0d0121c45229a193c4d40e_goplay_tv5monde_logo.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/tv5_monde.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-16",
+    "order": 1297
+  },
+  {
+    "name": "DW TV ASIA",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_d0091751bd40d9a64143e905b3346143_goplay_dw.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/dw_tv_asia.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-19",
+    "order": 1298
+  },
+  {
+    "name": "RTR Planeta",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_0b2d3557dc4d9f2662efadb9babcbad7_goplay_rtr_planeta.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/rtr_planeta.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-20",
+    "order": 1299
+  },
+  {
+    "name": "Zee Cafe HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_3f444c12fb8036e614a6480fe0d98d6e_goplay_thumbnail.jpg",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-22",
+    "order": 1300
+  },
+  {
+    "name": "Sony Entertainmaint HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-26",
+    "order": 1301
+  },
+  {
+    "name": "Sony Entertainmaint SD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_bc7401c38451eefbe0fbc092f62d99cb_goplay_thumbnail.jpg",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_k7nm9px2qw4vz8a.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-27",
+    "order": 1302
+  },
+  {
+    "name": "Hum Sitarey",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_3e4d2bdc0a208332c7748f5376d1413d_goplay_hum_sitaray_logo.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-31",
+    "order": 1303
+  },
+  {
+    "name": "Channel 1 HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_3d9200857004e4c889256ff6a962dc83_goplay_czanel_oozaner_logo.png",
+    "category": "General",
+    "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-33",
+    "order": 1304
+  },
+  {
+    "name": "Channel S HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-34",
+    "order": 1305
+  },
+  {
+    "name": "Global TV HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_d0735772a6e1b08fdea02d331e5449f1_goplay_global_tv_hd.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-38",
+    "order": 1306
+  },
+  {
+    "name": "Bangla TV HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_59436f12f311b2604377b053404dec39_goplay_bangla_tv.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-41",
+    "order": 1307
+  },
+  {
+    "name": "Cartoon Network HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-44",
+    "order": 1308
+  },
+  {
+    "name": "Ifilm",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_051cb21d4a66fd2d5a8cc36df5fb3c5d_goplay_irib_ifilm.webp",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-46",
+    "order": 1309
+  },
+  {
+    "name": "Zing SD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1a3929a056d16fc2e291a1dbc6efe9bd_goplay_b7d41c66_4a92_4220_82f2_3b2dd2886560.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-47",
+    "order": 1310
+  },
+  {
+    "name": "B4u Movies",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_cff5bacfcff1a3652523af1bf377c3d4_goplay_b4u_movies_apac.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-53",
+    "order": 1311
+  },
+  {
+    "name": "And Picture",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c94b5f83043674fcdf5a635173a20c50_goplay_pictures_2025.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-55",
+    "order": 1312
+  },
+  {
+    "name": "Lotus Macau",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b14212708a6487d774cad15c8bfcfeb5_goplay_lotus_macau.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/lotus_macau_hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-57",
+    "order": 1313
+  },
+  {
+    "name": "Turbo India",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-63",
+    "order": 1314
+  },
+  {
+    "name": "ID HD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-65",
+    "order": 1315
+  },
+  {
+    "name": "Discovery SD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_4a20e6eebb14bce1ee3b22d19e85d362_goplay_discovery_sddiscovery_sd.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-68",
+    "order": 1316
+  },
+  {
+    "name": "Animal Planet SD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/images_bbc3dd14e9bca79b8c0f314416df4686_goplay_animal_planet_sd.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-69",
+    "order": 1317
+  },
+  {
+    "name": "Arirang World",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_6ae0597ba1143c5b93ab34ec6ef62742_goplay_arirang.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/arirang_world.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-70",
+    "order": 1318
+  },
+  {
+    "name": "TLC SD",
+    "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_97162cde99ec339f576e6b50bcb179c6_goplay_tlc_sd.png",
+    "category": "General",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8",
+    "status": "ONLINE",
+    "is_pinned": false,
+    "id": "ch-1797652967294-71",
+    "order": 1319
   }
 ]
