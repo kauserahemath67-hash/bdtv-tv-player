@@ -20316,16 +20316,18 @@
   {
     "name": "Anime x HIDIVE",
     "logo": "https://i.imgur.com/v0BlxCa.png",
-    "category": "Anime",
+    "category": "General",
     "url": "https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
     "status": "ONLINE",
     "is_pinned": false,
     "id": "ch-1797652762835-81",
     "order": 1452,
-    "use_proxy": false,
+    "use_proxy": true,
     "manual_override": false,
     "backup_url": null,
-    "headers": {}
+    "headers": {},
+    "proxy_referer": null,
+    "proxy_user_agent": null
   },
   {
     "name": "FilmRise Anime",
