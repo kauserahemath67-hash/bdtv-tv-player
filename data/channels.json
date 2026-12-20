@@ -19539,7 +19539,7 @@
     "id": "ch-1797652762835-81",
     "order": 1396,
     "use_proxy": false,
-    "manual_override": true,
+    "manual_override": false,
     "backup_url": null,
     "headers": {},
     "proxy_referer": null,
