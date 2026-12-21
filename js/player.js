@@ -5,6 +5,8 @@
 const INSTALLED_APP_VERSION = 123;
 const DEFAULT_TV_LOGO = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%231e293b'/%3E%3Ctext x='50%25' y='54%25' font-size='13' font-weight='bold' fill='%2394a3b8' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif'%3ETV%3C/text%3E%3C/svg%3E";
 
+const CATEGORY_ORDER = ['Sports','Bangla','News','English','Hindi','Movies','Entertainment','Documentary','Music','Religious','Urdu','General','Kids','Anime'];
+
 const FALLBACK_CHANNELS = [
   {
     id: "fb-1",
@@ -533,6 +535,30 @@ class IPTVPlayer {
     }
   }
 
+
+  renderCategoryBar() {
+    if (!this.categoryBar) return;
+    const counts = new Map();
+    (this.channels || []).forEach(ch => {
+      const cat = String(ch.category || 'General').trim() || 'General';
+      counts.set(cat, (counts.get(cat) || 0) + 1);
+    });
+    const known = CATEGORY_ORDER.filter(c => counts.has(c));
+    const unknown = [...counts.keys()].filter(c => !CATEGORY_ORDER.includes(c)).sort((a, b) => a.localeCompare(b));
+    const kidsAnime = known.filter(c => c === 'Kids' || c === 'Anime');
+    const main = known.filter(c => c !== 'Kids' && c !== 'Anime');
+    const cats = ['All', ...main, ...unknown, ...kidsAnime];
+    this.categoryBar.innerHTML = '';
+    cats.forEach(cat => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cat-pill' + (cat === (this.currentCategory || 'All') ? ' active' : '');
+      btn.dataset.cat = cat;
+      btn.textContent = cat === 'All' ? `All (${(this.channels || []).length})` : `${cat} (${counts.get(cat)})`;
+      this.categoryBar.appendChild(btn);
+    });
+  }
+
   // 3. Filter Channels
   filterChannels(cat) {
     this.currentCategory = cat;
@@ -560,6 +586,7 @@ class IPTVPlayer {
     this.focusedIndex = this.currentIndex >= 0 ? this.currentIndex : 0;
     if (this.focusedIndex >= this.filteredChannels.length) this.focusedIndex = 0;
 
+    this.renderCategoryBar();
     this.renderChannelGrid();
   }
 
