@@ -470,11 +470,32 @@ class AdminDashboard {
     }
   }
 
+
+  populateCategoryOptions(selected) {
+    const select = document.getElementById('form-ch-category');
+    if (!select) return;
+    const fixed = ['Sports','Bangla','News','English','Hindi','Movies','Entertainment','Documentary','Music','Religious','Urdu','General','International','Music & Radio','Kids','Anime'];
+    const existing = [...new Set((this.channels || []).map(ch => String(ch.category || '').trim()).filter(Boolean))];
+    const unknown = existing.filter(c => !fixed.includes(c)).sort((a, b) => a.localeCompare(b));
+    const kidsAnime = fixed.filter(c => c === 'Kids' || c === 'Anime');
+    const main = fixed.filter(c => c !== 'Kids' && c !== 'Anime');
+    const cats = [...main, ...unknown, ...kidsAnime];
+    if (selected && !cats.includes(selected)) cats.push(selected);
+    select.innerHTML = '';
+    cats.forEach(cat => {
+      const opt = document.createElement('option');
+      opt.value = cat;
+      opt.textContent = cat;
+      select.appendChild(opt);
+    });
+    if (selected) select.value = selected;
+  }
+
   openEditChannel(ch) {
     document.getElementById('channel-modal-title').textContent = 'Edit Channel';
     document.getElementById('channel-edit-id').value = ch.id;
     document.getElementById('form-ch-name').value = ch.name;
-    document.getElementById('form-ch-category').value = ch.category || 'News';
+    this.populateCategoryOptions(ch.category || 'General');
     document.getElementById('form-ch-logo').value = ch.logo || '';
     document.getElementById('form-ch-url').value = ch.url;
     const statusSelect = document.getElementById('form-ch-status');
