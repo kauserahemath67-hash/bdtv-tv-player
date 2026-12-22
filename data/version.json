@@ -1,9 +1,9 @@
 {
-  "versionCode": 322,
-  "versionName": "3.2.2",
+  "versionCode": 321,
+  "versionName": "3.2.1",
   "minSupportedVersion": 100,
   "apkUrl": "https://github.com/kauserahemath67-hash/bdtv-tv-player/releases/download/v3.2.1/BDTv.apk",
-  "updateTitle": "BDTv v3.2.2 Update Available",
+  "updateTitle": "BDTv v3.2.1 Update Available",
   "changelog": [
     "Refined live TV player interface",
     "Responsive notice ticker",
@@ -12,5 +12,5 @@
   ],
   "forceUpdate": true,
   "updateMessage": "v3.2.0 আপডেট: উন্নত UI এবং ইনস্ট্যান্ট লাইভ চ্যানেল প্লেব্যাক।",
-  "updatedAt": "2026-12-21T19:46:51.592Z"
+  "updatedAt": "2026-12-22T08:51:19.357Z"
 }
