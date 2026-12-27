@@ -30,10 +30,10 @@
     "name": "BD Playlist",
     "url": "https://iptv-org.github.io/iptv/countries/bd.m3u",
     "format": "M3U Playlist",
-    "channelCount": 37,
+    "channelCount": 38,
     "active": true,
     "id": "pl-1797652889964",
-    "savedAt": "2026-12-27T00:01:47.984Z"
+    "savedAt": "2026-12-27T01:00:34.888Z"
   },
   {
     "name": "GiTHub",
